@@ -1,5 +1,5 @@
-! Version: 2026-12-28 01:34:59（北京时间） 
-! Total count: 750988
+! Version: 2026-12-28 11:43:37（北京时间） 
+! Total count: 751223
 !
 ! ! https://github.com/AdguardTeam/AdguardFilters/issues/191933
 ! ! https://github.com/AdguardTeam/Scriptlets/issues/160
@@ -79,12 +79,12 @@
 ! This section contains the list of rules that fix incorrect blocking. Rules must be domain-specific.
 ! Title: AdBlock DNS
 ! Title: AdRules DNS List
-! Total count: 231222
+! Total count: 231374
 ! URL - https://www.enedis.fr/faire-le-releve-en-ligne
 ! Unable to connect to PayPay (jp.ne.paypay.android)
 ! Unblock adblockanalytics.com marker
 ! Unblocking everything on check-in confirmation pages - blocking tracking breaks it
-! Update: 2026-12-27 20:30:15(GMT+8)
+! Update: 2026-12-28 05:47:05(GMT+8)
 ! Upstream Sources: https://github.com/Cats-Team/AdRules/blob/script/Source.md
 ! Version: 20261029045317
 ! Vodafone app - error when viewing detail
@@ -2427,10 +2427,10 @@
 # Star me GitHub url: https://github.com/Potterli20/file/releases/download/github-hosts
 # Title: 5whys Full block Adguard Home Rules List
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - adgh.txt
-# Total number of rules = 560320
-# Total: 364930
-# Update time: 2026-12-27 12:23:23
-# Verison: 202612271625
+# Total number of rules = 560501
+# Total: 365144
+# Update time: 2026-12-28 01:47:27
+# Verison: 202612280240
 # https://adaway.org/hosts.txt
 # https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt
 # https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt
@@ -2479,7 +2479,7 @@
 #例如"toutiao(头条)"，"MIUI xiaomi (小米)"，"reward(奖励)"。
 #在相应行的开头加个"#"号
 #提速测试
-#更新时间: 2026-12-27 13:33:06
+#更新时间: 2026-12-28 02:44:25
 #有问题可以在文件里搜索关键词
 #规则数量:14207
 $stylesheet,subdocument,third-party,xmlhttprequest,domain=canna-power.to|canna.to,badfilter
@@ -25410,6 +25410,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||0p1ohj2f5f.ru^
 ||0p7w.cn^
 ||0pagb26kat.com^
+||0parc-52n-oyrs-dkvcw-26-09-2026-hh.pages.dev^
 ||0pe.kr^
 ||0pengl.com^
 ||0pensea.cn^
@@ -26976,6 +26977,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||11win.free^
 ||11win.garden^
 ||11win.gripe^
+||11win.haus^
 ||11win.link^
 ||11win.llc^
 ||11win.mobi^
@@ -28759,7 +28761,9 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||1731d04ba1.com^
 ||17324701.cfd^
 ||17324723.cfd^
+||17324739.cfd^
 ||17324756.cfd^
+||17324772.cfd^
 ||1733kty2413q3u8ue6qm9v4.cfd^
 ||1736253261.rsc.cdn77.org^
 ||1736js66.com^
@@ -29731,6 +29735,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||1il1il1il.com^
 ||1ilovemgx.no-ip.org^
 ||1inch-extension.vercel.app^
+||1inch.claims^
 ||1indiabook.com^
 ||1ink.cc^
 ||1inplatforms.net^
@@ -30614,6 +30619,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||2017taichunglantern.com^
 ||2017uswomensopen.com^
 ||2018.qucaigg.com^
+||20184jlkf.de^
 ||2018bless.duckdns.org^
 ||2018gmail.com^
 ||2018haoyunlai.com^
@@ -31646,6 +31652,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||2718281.com^
 ||2726fecdfde157bdcd.com^
 ||272829.cc^
+||272vpzerrzgluth.cfd^
 ||272xb.com^
 ||27352a740a.com^
 ||273knt.xyz^
@@ -33412,7 +33419,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||349351308182025-dot-wetransfer-auth-file334.appspot.com^
 ||3493753.notifysrv.com^
 ||3498081.notifysrv.com^
-||3498j5671.shop^
 ||34aa29a634.com^
 ||34abx.anixas.at^
 ||34b8e42f54.com^
@@ -34229,6 +34235,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||3ab82e3904.32afe01b57.com^
 ||3ac052f536.c7ea335d53.com^
 ||3ac901bf5793b0fccff.com^
+||3acarwashdetailing.biz.id^
 ||3ad5iot.com^
 ||3adaf2p.3adaf27319f5e5f6f8d0d4ca21d27fbf2c305ebf.com^
 ||3adisk.com^
@@ -35485,7 +35492,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||4373ab4d71.com^
 ||437435a4cce520bc.xyz^
 ||4380c19a916c.com^
-||4387167h7hh.shop^
 ||4387isns-7647as.nakedbean.com^
 ||4388888.xyz^
 ||438c.com^
@@ -36404,6 +36410,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||4nepal.com^
 ||4nfesm3itf.com^
 ||4nightmovie.top^
+||4nk-0pwp6y-1o0-km0-ypl0kb.pages.dev^
 ||4nm.k1nm7c66rh4fgh.cfd^
 ||4nn.uyy3t41kzm36j6.cyou^
 ||4nndezdx2u.com^
@@ -37123,6 +37130,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||5321141965-doradztwo.storage.googleapis.com^
 ||5321738462-doradztwo.storage.googleapis.com^
 ||5321897232-doradztwo.storage.googleapis.com^
+||5323485.com^
 ||532921.top^
 ||532xcxypmpnp.com^
 ||5336767ccc.com^
@@ -38530,6 +38538,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||62yvgo2kcf.data.adobedc.net^
 ||63-217-112-145.static.pccwglobal.net.iberostar.com^
 ||63.141.239.52^
+||630489.com^
 ||630563295qq.myshoplaza.com^
 ||630zww.com^
 ||631.dlads.cn^
@@ -39068,6 +39077,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||688de7b3822de.com^
 ||688mob.com^
 ||68902.net^
+||689058004836-eux0ep3-5vu5smred3g-gobrezjke.pages.dev^
 ||6891.me^
 ||68911.me^
 ||6898b9920e.07e3965bbd.com^
@@ -39596,6 +39606,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||6sim.vip^
 ||6snjvxkawrtolv2x.pro^
 ||6spczz2hj1.com^
+||6ssar-t7b-vovg-nmwul-30-10-2026-aa.pages.dev^
 ||6stuff.com^
 ||6swu.cpa-france.org^
 ||6sygro.fijorestaurante.com^
@@ -40234,6 +40245,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||777.com^
 ||777.funnyy.net^
 ||777.triple7towing.co^
+||77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr.pages.dev^
 ||7777.bg^
 ||77777.ddns.net^
 ||7777777772.no-ip.org^
@@ -42069,6 +42081,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||8bq898.73miqb.cn^
 ||8bsl.com^
 ||8byu.cn^
+||8c11ebd904100d.rogersmedia.com^
 ||8c217a925a.339fee097c.com^
 ||8c2sxamc6w.com^
 ||8c3b304488.262bdc3a5d.com^
@@ -43499,6 +43512,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||9bet.diy^
 ||9bet.es^
 ||9bet.estate^
+||9bet.financial^
 ||9bet.fund^
 ||9bet.green^
 ||9bet.krd^
@@ -47995,6 +48009,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aagmaal.day^
 ||aagmbroxruno.com^
 ||aagmmrktriz.vip^
+||aagofwi.com^
 ||aagomsi.xyz^
 ||aagor.com^
 ||aagphamnhhpnf.space^
@@ -48800,7 +48815,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||abc656.today^
 ||abc748596aaa.vip^
 ||abc8-vay.com^
-||abc8.cm^
 ||abc8.cv^
 ||abc882.com^
 ||abc884.com^
@@ -49647,6 +49661,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||abqerio.shop^
 ||abqerion.shop^
 ||abqexo.shop^
+||abqfssfryhraw.online^
 ||abqghnrv.com^
 ||abqhwm.lamaisonduchocolat.us^
 ||abqjst.com^
@@ -49682,6 +49697,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||abres.xyz^
 ||abretacidify.cfd^
 ||abrhydona.com^
+||abricoreflown.com^
 ||abridalaffairboutique.com^
 ||abridgealgedo.com^
 ||abridgeoverwhelmfireball.com^
@@ -50739,6 +50755,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||accountblizzard.net^
 ||accountcanceled.com^
 ||accountcenter-adssmanagersourcemed.netlify.app^
+||accountcommunityhub.pages.dev^
 ||accountdolphinframe.com^
 ||accountenerbank.com^
 ||accountengagement.madx.com^
@@ -50847,6 +50864,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||accrueheadlongcircumstance.com^
 ||accruenassets.com^
 ||accruerkopecks.com^
+||accruewell-au.online^
 ||accruewell.net^
 ||accruewellai.org^
 ||accruewelldata.com^
@@ -50858,6 +50876,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||accrumentorai.org^
 ||accruthrift-uk.live^
 ||accruthrift.com^
+||accruthrift.top^
 ||accs-laceextension.wixstudio.com^
 ||accs.website^
 ||accscdn.m.taobao.com^
@@ -57559,6 +57578,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||adorablefilter.com^
 ||adorableflag.com^
 ||adorablekind.pro^
+||adorablemitten.pro^
 ||adorablenet.com^
 ||adorableoil.pro^
 ||adorableold.com^
@@ -63827,6 +63847,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aduic.com^
 ||aduino.p-e.kr^
 ||aduiqvpi.shop^
+||adujwfooktzgo.space^
 ||adukwai.com^
 ||adulateearring.com^
 ||adulateprofessnorth.com^
@@ -66904,6 +66925,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||affinbatti.store^
 ||affine.no-ip.biz^
 ||affinesystems.com^
+||affinexisagent-nz.com^
 ||affinexisagent-nz.live^
 ||affinexisagent.live^
 ||affinexisagent.net^
@@ -67412,8 +67434,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||afriquantumx.live^
 ||afriquecalabashsafaris.com^
 ||afriquenouvelle.com^
-||afriroyal-ai.live^
 ||afriroyal-ai.net^
+||afriroyalai.net^
 ||afriroyalaiengine.digital^
 ||afrirykdom-x.com^
 ||afrirykdomx.net^
@@ -67459,6 +67481,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||afsanalytics.com^
 ||afsasdfa33.xyz^
 ||afsdktests.com^
+||afsesaqrtowwx.website^
 ||afshan.shop^
 ||afshanthough.pro^
 ||afsharsyngamy.com^
@@ -68145,6 +68168,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||agnxvbmnjekvk.space^
 ||ago-alefpa.weebly.com^
 ||ago-web-5aaeffb781873d1ad32b8e4f51e67d1.webflow.io^
+||agoadgrbzfyjh.com^
 ||agoda-connect.vercel.app^
 ||agoda.co^
 ||agodaagency.com^
@@ -68203,6 +68227,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||agoutafrecket.digital^
 ||agoutiwwesdiscreeter.info^
 ||agowtayufyalh.online^
+||agozaerysykhy.site^
 ||agpajhrr.com^
 ||agpaving.com^
 ||agpb.com^
@@ -69275,6 +69300,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aigpttrader.live^
 ||aigrefcp.shop^
 ||aigretsscrqqee.info^
+||aigs798.com^
 ||aihaoduo.cn^
 ||aihapaihap.no-ip.biz^
 ||aiharsoreersu.net^
@@ -69417,6 +69443,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aimblwaqftkph.online^
 ||aimco.cos.com^
 ||aimconsultancy.in^
+||aimdj.com^
 ||aimdrivingschool1.com^
 ||aimedads.com^
 ||aimediagroup.com^
@@ -69904,6 +69931,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||airygotfaint.com^
 ||airyihltczmmq.online^
 ||airyjaderidge.com^
+||airymanta.com^
 ||airyorchid.com^
 ||airypotato.me^
 ||airypotato.org^
@@ -70252,6 +70280,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ajbeqy.delfi.lt^
 ||ajbfmnrtwweat.site^
 ||ajbpcxi.xyz^
+||ajbridqaqlxlt.website^
 ||ajc1d0k4nr.com^
 ||ajcafpjuhur.xyz^
 ||ajcclassifieds.com^
@@ -70661,6 +70690,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||akf4tvrbmg.blogspot.com^
 ||akfacewq.eit.edu.au^
 ||akfajzkar.com^
+||akfgjyqhlstbt.online^
 ||akfhexnpf.com^
 ||akfovwbrmflup.space^
 ||akfteothobqbk.space^
@@ -70791,6 +70821,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||akmnetwork.com^
 ||akmonstelvix.com^
 ||akmsxhoxntbxr.space^
+||akmudarsunlandtramp.cyou^
 ||akmwjtoqyzvtz.site^
 ||akmxts.com^
 ||akn.analytics.autodesk.com^
@@ -70849,7 +70880,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||akrqoqimiltaw.space^
 ||akruuk87tp.data.adobedc.net^
 ||akrwi.cn^
-||akrwjeip.shop^
 ||akrxfobddpgzo.space^
 ||aksae.com^
 ||aksaholdings.com^
@@ -71622,7 +71652,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||alder.bookonline.com^
 ||alder.ticketsonsale.com^
 ||alderdesk.site^
-||aldermorthane-tech.net^
 ||alderpatch.digital^
 ||alderqevon.com^
 ||alderquill.digital^
@@ -71948,6 +71977,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||alenai.cyou^
 ||alenchavel.com^
 ||alencontasterrules.qpon^
+||alenerix.net^
 ||alengthmoho.cfd^
 ||alenreysonglirine.cfd^
 ||alenty.com^
@@ -72283,7 +72313,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||alglink.dev.bankabc.me^
 ||alglink.uat.bankabc.me^
 ||algmargineth.net^
-||algmargineth.org^
 ||algo-ai-bot.cc^
 ||algo-ai-bot.com^
 ||algo-ai-bot.online^
@@ -73191,6 +73220,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegro.petnwa2181929.study^
 ||allegro.pl-6435523432.shop^
 ||allegro.pl.showitems.it^
+||allegro.plck72980.cyou^
 ||allegro.po81291291.surf^
 ||allegro.ppp2000299.surf^
 ||allegro.pr839h0h.courses^
@@ -73296,13 +73326,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegrolokalnie.2278401.pl^
 ||allegrolokalnie.238823.click^
 ||allegrolokalnie.2db495wqirh2684gw64gw.cfd^
-||allegrolokalnie.30brvdkvd.sbs^
 ||allegrolokalnie.3oi3f29001.click^
 ||allegrolokalnie.438zimq41.click^
 ||allegrolokalnie.52gao3828f.cc^
 ||allegrolokalnie.5537127.rest^
 ||allegrolokalnie.58293.sbs^
 ||allegrolokalnie.612736.cc^
+||allegrolokalnie.6267271.cfd^
 ||allegrolokalnie.7686.click^
 ||allegrolokalnie.8267n263b29.top^
 ||allegrolokalnie.allegero2131241214412141-lokalnie.sbs^
@@ -73313,6 +73343,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegrolokalnie.dn-produkt9492439348.shop^
 ||allegrolokalnie.euweb.cz^
 ||allegrolokalnie.f329219d12d10019.help^
+||allegrolokalnie.hnikm.sbs^
 ||allegrolokalnie.id-327832.lat^
 ||allegrolokalnie.id-bdjf73htgf8.rest^
 ||allegrolokalnie.id-jkfj2hf8g.rest^
@@ -73376,6 +73407,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegrolokalnie.oferta927415748363.cfd^
 ||allegrolokalnie.oferta95857392474.cfd^
 ||allegrolokalnie.oferta9725631087.cfd^
+||allegrolokalnie.ogl0szenie-54323-2026.sbs^
 ||allegrolokalnie.ogloszenie-842012-2026.sbs^
 ||allegrolokalnie.ogloszenie129012.shop^
 ||allegrolokalnie.okazje43241156.shop^
@@ -73412,7 +73444,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegrolokalnie.pl7324.shop^
 ||allegrolokalnie.pl744123423sd23.shop^
 ||allegrolokalnie.pl9104719256.shop^
-||allegrolokalnie.plck72980.cyou^
 ||allegrolokalnie.poland-orde292.top^
 ||allegrolokalnie.produkt-8543292-2026.sbs^
 ||allegrolokalnie.pt42o5283v2.study^
@@ -73432,6 +73463,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||allegrolokalniepl.oferta9512383.cfd^
 ||allegroo-oferla.shop^
 ||allegroseafoodgrill.com^
+||allegroshops.homes^
 ||allegroz.shop^
 ||allelicrinde.life^
 ||alleliteads.com^
@@ -75135,6 +75167,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||alzacripto24.net^
 ||alzad.no-ip.biz^
 ||alzafondavikk.live^
+||alzambzrijka.de^
 ||alzario-fintrixia.shop^
 ||alzariofintrixia.shop^
 ||alzavalia.net^
@@ -76486,11 +76519,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ample-eparature-app.com^
 ||ample-eparature.me^
 ||ample-gainsomerry.com^
+||ample-quotelure.com^
 ||ample-speaker.pro^
 ||ampleeparature-fr.live^
 ||ampleeparature.com^
 ||ampleeparature.live^
 ||ampleeparature.shop^
+||amplegainsomerry.site^
 ||amplejuicers.click^
 ||amplerendovance-fr.com^
 ||amplerendovance.com^
@@ -88867,7 +88902,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||animeisme.com^
 ||animeloundry.com^
 ||animemeat.com^
-||animemediaventures.bond^
 ||animenippon.cc^
 ||animeonline.net^
 ||animeplayhub.com^
@@ -90084,7 +90118,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||anyingzhitong.net^
 ||anylifeinsurance.com^
 ||anym8.com^
-||anyma-bilet-pl.com^
 ||anyma-tickets.com^
 ||anyma-tickets.eu^
 ||anymad.com^
@@ -91200,7 +91233,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||api.890.la^
 ||api.997ad.xyz^
 ||api.9bet.build^
-||api.9hits.com^
 ||api.a-kasse-guiden.dk^
 ||api.aagigastronomia.com.br^
 ||api.abcdn.icu^
@@ -93071,7 +93103,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||api.zapnyx.com^
 ||api.zarymoda.com^
 ||api.zbanx.com^
-||api.zc3dw.xyz^
 ||api.zenko.cz^
 ||api.zetaglobal.net^
 ||api.zhy333.com^
@@ -93559,6 +93590,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||apm.qwant.com^
 ||apm.relationshipone.com^
 ||apm.sa-east-1.aws.found.io^
+||apm.seabank.co.id^
 ||apm.sikayetvar.com^
 ||apm.suning.cn^
 ||apm.thefrodo.com^
@@ -95066,6 +95098,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||app.payomatic.com^
 ||app.payon.mn^
 ||app.pbr.com^
+||app.pcdsxws.xyz^
 ||app.pdf.ac^
 ||app.pendo.io^
 ||app.pennathletics.com^
@@ -95122,7 +95155,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||app.practicalwebtools.com^
 ||app.premiersothebysrealty.com^
 ||app.prescan.at^
-||app.prestafacil.click^
 ||app.prettyinsights.com^
 ||app.pricekaki.sg^
 ||app.priceoff.com.br^
@@ -95941,6 +95973,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||apple.com.login.uutokens.com^
 ||apple.dehnavy.ir^
 ||apple.icloud.mar-kt.com.mx^
+||apple.id-appstore.com^
 ||apple.pvxt.net^
 ||apple.sarvinfo.com^
 ||apple.scurity.help^
@@ -97314,6 +97347,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aramcosystem.click^
 ||aramex-shipping.servehttp.com^
 ||aramex.track-ef.com^
+||aramex.track-ek.com^
 ||aramex.track-eo.com^
 ||aramex.vn^
 ||aramingocarpetandflooring.com^
@@ -97424,6 +97458,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||arbordigital.com^
 ||arborea.xyz^
 ||arboredcalfret.com^
+||arboreddistend.rest^
 ||arborssarongoilman.cyou^
 ||arbourrenewal.com^
 ||arbourtalessterile.com^
@@ -97641,7 +97676,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||arcost54ujkaphylosuvaursi.com^
 ||arcovid.com^
 ||arcpine.com^
-||arcpointgroup.pro^
 ||arcsaewdsptzt.space^
 ||arcsig.com^
 ||arcsight.hostingpeople.b2bmktg.com^
@@ -99380,6 +99414,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||asccdn.com^
 ||asce.xyz^
 ||asceireiymnfd.website^
+||ascenboori.casa^
 ||ascend-vector.com^
 ||ascend.ai^
 ||ascendanttech.com^
@@ -100280,6 +100315,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aspnetclients-managerhostinge.imperatricemilitaria.com^
 ||asportuguesasparis.fr^
 ||aspotgmail.org^
+||asprime.fr^
 ||aspringoutlord.qpon^
 ||asprnrwmfvxkv.website^
 ||asprobet.com^
@@ -100428,7 +100464,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||assetplannerpro.com^
 ||assetpork.com^
 ||assetpressureblanket.com^
-||assetrecover.click^
 ||assets-app.com^
 ||assets-cdn.mission-one-more.de^
 ||assets-cdn.osrxpharmaceuticals.com^
@@ -101025,6 +101060,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||astrainwauf.com^
 ||astral.nicovideo.jp^
 ||astral.revelei.com^
+||astralgsm.com^
 ||astralholistics.com^
 ||astralhustle.com^
 ||astrallullaby.com^
@@ -101443,6 +101479,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ataturkmirasfonu-digital.pages.dev^
 ||atatus.com^
 ||atauntoxray.com^
+||atavaccas.casa^
 ||atavas.ru^
 ||atavifaggery.help^
 ||atavusatumble.uno^
@@ -102275,7 +102312,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||attaindisableneedlework.com^
 ||attainfacilitatetraumatic.com^
 ||attaingeoffrey.com^
-||attainhealtha.com^
 ||attainment.life^
 ||attainnumerous.com^
 ||attainplatform.io^
@@ -103013,6 +103049,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||audtd.com^
 ||audtfnaurth.com.es^
 ||audubonlandscapes.com^
+||audwpdsa.github.io^
 ||audxht.effeweg.nl^
 ||audyt-wewnetrzny.vercel.app^
 ||audytowo.pl^
@@ -103370,7 +103407,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aurefondaise.com^
 ||aurefondaise.digital^
 ||aurekzeiraz.net^
-||aurekzeiraz.pro^
 ||aurelia-ai.pro^
 ||aurelia-il.com^
 ||aureliacapital.org^
@@ -103457,7 +103493,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aurexotech.shop^
 ||aurexprimetrust.net^
 ||aurexrelhox.live^
-||aurextrade-ai.tech^
 ||aurextrade.org^
 ||aurextradeai-ai.com^
 ||aurextradeai-app.com^
@@ -103535,6 +103570,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||aurora-cooked.netlify.app^
 ||aurora-d3.herokuapp.com^
 ||aurora-data-tracker-ivs.iv.shopee.com^
+||aurora-data-tracker.credit.iv.shopee.vn^
+||aurora-data-tracker.scredit.ph^
 ||aurora-leap.com^
 ||aurora-marijuana60369.blogpostie.com^
 ||aurora.amber.systems^
@@ -103545,6 +103582,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||auroraalcoholrehab.com^
 ||aurorababyspa.online^
 ||aurorabreakdump.top^
+||auroracapital-ke.online^
 ||auroracapital-ng.online^
 ||auroracapital.co.ke^
 ||auroracapital.live^
@@ -103846,6 +103884,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||auth-sign-ttw6pwqze18qubzr2ju5gjjer6r12rsl8dgjzxp1.hb.bizmrg.com^
 ||auth-signin.fr^
 ||auth-srv.launchthatapps.com^
+||auth-sso--kucoincs.gitbook.io^
 ||auth-v2-loginstreamhul.com.es^
 ||auth-v2.playsharp.io^
 ||auth-v3netfl.com.es^
@@ -104631,6 +104670,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||avalhukof.com^
 ||avalinvest.net^
 ||avalinvest.pro^
+||avallconiu.casa^
 ||avalon.truewisemedia.ca^
 ||avalonalbum.com^
 ||avaloncrew.org^
@@ -105066,6 +105106,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||avmirror.com^
 ||avmmsekplixsk.space^
 ||avmonk3431.fun^
+||avmordel.com^
 ||avmsn.annaiveilankannis.com^
 ||avmviiih.com^
 ||avmvk.oliversweeney.com^
@@ -106017,6 +106058,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||axisinsurance.axiscapital.com^
 ||axislearning.org^
 ||axislogger.appspot.com^
+||axisnet.vercel.app^
 ||axisr0x.no-ip.biz^
 ||axisr0x3.no-ip.biz^
 ||axisre.axiscapital.com^
@@ -106539,6 +106581,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ayxfqtxrgoc.com^
 ||ayxgame.org^
 ||ayxitirio.com^
+||ayxitirioai.com^
 ||ayxuadkeh.com^
 ||ayyaar.ir^
 ||ayyad1.no-ip.biz^
@@ -108112,6 +108155,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||b6880ffb9a.com^
 ||b68e278286.com^
 ||b69.cafe^
+||b69.city^
 ||b69922ebf1.com^
 ||b69b92742d.com^
 ||b69kq.com^
@@ -108314,6 +108358,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ba138901a1dd4534b2d0.com^
 ||ba488608ee.com^
 ||ba4f24e107.edd41b7f68.com^
+||ba4l3cgmle52.chunhuawuduhtd.com^
 ||ba5la9ccq.com^
 ||ba61261c39.com^
 ||ba6174e1cd.com^
@@ -108388,6 +108433,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||babesdates.com^
 ||babesextube.com^
 ||babeweb.de^
+||babfihmgkyrny.site^
 ||babi88.club^
 ||babicheswivet.com^
 ||babied.no-ip.org^
@@ -108754,6 +108800,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||baconytapemen.com^
 ||bacoonandeggs.xyz^
 ||bacoussama.no-ip.biz^
+||bacquetautopsy.rest^
 ||bacquetsituate.uno^
 ||bacr.com.pk^
 ||bacria.com^
@@ -109045,7 +109092,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||baguioattalea.com^
 ||bagus.org^
 ||bagwa-kredit.de^
-||bagwhisper.shop^
 ||bagwigvendee.cfd^
 ||bagwynbilgier.com^
 ||bagwyncam.top^
@@ -110143,6 +110189,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bankofamericalivesupport.com^
 ||bankofamerikaa.ddns.net^
 ||bankofbinary.com^
+||bankofguam.loanwebcenter.com^
 ||bankoflunar.com^
 ||bankofmaerican.com^
 ||bankofsmerica.com^
@@ -110869,6 +110916,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||barbatehabeas.rest^
 ||barbatm.barbanegocios.com.br^
 ||barbawealth.com^
+||barbeaucarersryas.cyou^
 ||barbecueappledos.pw^
 ||barbecueasleeprealistic.com^
 ||barbedabout.com^
@@ -111416,6 +111464,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||basketinion-invst.club^
 ||basketinion-nz.com^
 ||basketinion-nz.site^
+||basketinion.biz^
 ||basketinion.cc^
 ||basketinion.net^
 ||basketinion.online^
@@ -111604,7 +111653,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||batic-invite-0utlook-docs.firebaseapp.com^
 ||baticalfelixstown.org^
 ||batietiket.com^
-||batikbag.shop^
 ||batilevwwijjj.online^
 ||batioc.com^
 ||batismodejava.dev^
@@ -111878,6 +111926,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bayimob.com^
 ||bayinvexus.org^
 ||bayirksrap.com^
+||baykar-ai.com^
 ||baykar-devlet-programi.net^
 ||baykar-platform.pro^
 ||baykar-tr.live^
@@ -111914,7 +111963,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bayridgehotel.com^
 ||bayrocktrade.com^
 ||baysexthy.com^
-||bayshorepartners.pro^
 ||bayshorline.com^
 ||baysidecanton.com^
 ||baystatenews.com^
@@ -113744,6 +113792,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||beastgame.net^
 ||beastgames.bet^
 ||beastgocci.store^
+||beasthabits.com^
 ||beasthacks.com^
 ||beastiemania.com^
 ||beastint.no-ip.biz^
@@ -113977,6 +114026,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||becconet.com^
 ||becerrilserver.duckdns.org^
 ||becfoundation.org^
+||bechalkuntiletwiglet.cyou^
 ||becharakam.ddns.net^
 ||bechatotan.com^
 ||bechc.emperacarpet.ro^
@@ -114749,6 +114799,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||belike.duckdns.org^
 ||belikeelean.life^
 ||belikewe.com^
+||belilolikilurel.com^
 ||belina.shop^
 ||belindanbd.com^
 ||beliquranoviq.net^
@@ -115300,6 +115351,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||benumelan.com^
 ||benureko.xyz^
 ||benutzernamecube.weebly.com^
+||benverenc-a.com^
 ||benvip.net^
 ||benvjt.icu^
 ||benwa.mascarin.re^
@@ -117534,7 +117586,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bexlavo.shop^
 ||bexlor.shop^
 ||bexlorit-hu.live^
-||bexlorit-official.net^
 ||bexlorit-system.com^
 ||bexlowprime.com^
 ||bexluno.shop^
@@ -118981,6 +119032,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bideronka.is-best.net^
 ||bideryprotyl.cfd^
 ||bidezatypo.info^
+||bidfall.com^
 ||bidfhimuqwij.com^
 ||bidfilter.com^
 ||bidfluence.com^
@@ -120817,6 +120869,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bitaiapp.pro^
 ||bitaiprofit.live^
 ||bitalapp.net^
+||bitalfard-software.com^
 ||bitalpha-ai.com^
 ||bitalpha-ai.io^
 ||bitalpha-ai.nl^
@@ -120845,6 +120898,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bitbullpro.live^
 ||bitburg.adtech.fr^
 ||bitburg.adtech.us^
+||bitbxyplzopdc.site^
 ||bitbys.com^
 ||bitcase.org^
 ||bitcasino365.b-cdn.net^
@@ -123069,6 +123123,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||blick-aktuell.pro^
 ||blick-montrevexsystem.com^
 ||blickeyturkman.rest^
+||blicktitol.casa^
 ||blidbqd.com^
 ||bliertamus.com^
 ||bliga.oewabox.at^
@@ -123281,6 +123336,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||blo-whatsapp.com^
 ||blo.goasrv.com^
 ||blo.strukts5.site^
+||bloatbalkish.cfd^
 ||bloatedkindnessmousiness.com^
 ||bloatingexpectantretinal.com^
 ||bloatrome.com^
@@ -125091,6 +125147,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bndbddt.top^
 ||bndcpshbsqyps.online^
 ||bndduftnfteu.com^
+||bndes-app.netlify.app^
 ||bnditonabs.firebaseapp.com^
 ||bnditonabs.web.app^
 ||bndkifres.com^
@@ -125651,6 +125708,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bodkinsgubat.cyou^
 ||bodmas01.zapto.org^
 ||bodnerautoservice.com^
+||bodockquacked.com^
 ||bodog.eu^
 ||bodog.hu^
 ||bodoji.xyz^
@@ -125837,7 +125895,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bohemiaopticstrade.com^
 ||bohemisoul.live^
 ||bohemisoulwear.shop^
-||bohemium-ai.live^
 ||bohemium-ai.org^
 ||bohemiumai.club^
 ||bohemiumaitrade.com^
@@ -126756,6 +126813,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bookmarks.b2bmktg.com^
 ||bookmarksync.com^
 ||bookme.com^
+||bookmedisney.com^
 ||bookmeguide.com^
 ||bookmench.help^
 ||bookmenmetope.life^
@@ -127644,8 +127702,10 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bottegavenetafrance.fr^
 ||bottegavenetasuomi.com^
 ||bottelowse.guru^
+||bottes-homme.fr^
 ||bottesuggsoldes.fr^
 ||bottiglieria-1881.org^
+||bottines-fourrees.fr^
 ||bottinioil.com^
 ||bottle-bottle.fr^
 ||bottle-form-reputation.com^
@@ -127769,6 +127829,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bouncyflame.com^
 ||bouncyfront.com^
 ||bouncyhansels.help^
+||bouncyhoney.mobi^
 ||bouncykayak.com^
 ||bouncymango.com^
 ||bouncyproperty.com^
@@ -128780,6 +128841,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brahmsswarm.cfd^
 ||brahroahxht.in^
 ||brahuimiswendgranat.cfd^
+||braidaetsli.digital^
 ||braiderbojite.cfd^
 ||braiderichu.guru^
 ||braidformulathick.com^
@@ -129467,7 +129529,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brazqilo.shop^
 ||brazuque.com.br^
 ||brazzer.fr^
-||brazzers720p.com^
 ||brazzerssurvey.com^
 ||brazzter.no-ip.info^
 ||brb3mb25zg.com^
@@ -129800,6 +129861,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brennholzdirekt.com^
 ||brennholzedegmbh.de^
 ||brennholzescher.de^
+||brennholzfriedrich.com^
 ||brennholzgarten.de^
 ||brennholzhartig.de^
 ||brennholzhaus.com^
@@ -129824,7 +129886,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brenoria-dalmario.org^
 ||brenoval-au.com^
 ||brenoval-au.net^
-||brenovalt-au.com^
 ||brenovalt.live^
 ||brenqadoratm-ai.com^
 ||brenquto.shop^
@@ -130017,7 +130078,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brickell100.com^
 ||brickertarot.world^
 ||brickish.org^
-||brickmdual.casa^
 ||bricko.info^
 ||brickrodeosteam.org^
 ||bricks-co.com^
@@ -130224,7 +130284,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brightfuture.co.uk^
 ||brightfuturedev.surf^
 ||brightgainoresce.net^
-||brightgainwortham.net^
 ||brightglows.com^
 ||brightgraph.com^
 ||brightgridq.top^
@@ -130366,6 +130425,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brimmallow.com^
 ||brimmont.com^
 ||brimnews.com^
+||brimoprod-cag-dynatrace.bri.co.id^
 ||brimsupshaft.qpon^
 ||brimvico.com^
 ||brimzok.shop^
@@ -130654,7 +130714,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||broadensilkslush.com^
 ||broadlinespoton.de.data.adobedc.net^
 ||broadlyjukeboxunrevised.com^
-||broadreturnifery.biz^
 ||broadreturnifery.cc^
 ||broadsheetcounterfeitappeared.com^
 ||broadsheetspaciouscousin.com^
@@ -130960,6 +131019,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||browdway.com^
 ||broweb.site^
 ||broweb3s.site^
+||browena.com^
 ||browinner-fr.fr^
 ||brown-about-town.com^
 ||brown-cry.com^
@@ -131459,10 +131519,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||brynnexute.info^
 ||brynnexute.live^
 ||bryntalo.com^
-||brynvalorque-uk.live^
-||brynvalorque-uk.online^
+||brynvalorque-uk.com^
 ||brynvalorque.com^
-||brynvalorque.top^
 ||brynvextrade.com^
 ||brynwealthholm-ai.com^
 ||brynwealthholm.com^
@@ -131744,6 +131802,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||bskuxhcaduumi.online^
 ||bskwrsjudrp.com^
 ||bskxjshuangwaiwai.com^
+||bskxluick.com^
 ||bskyb.data.adobedc.net^
 ||bskyconseils.com^
 ||bslbahv.top^
@@ -132584,6 +132643,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||btcsolhamn902online.com^
 ||btcsolidantn560.com^
 ||btcsoulai-jp.com^
+||btcsoulai.com.ng^
 ||btcsoulai.live^
 ||btcsoulaipl.com^
 ||btcsovereignn970.com^
@@ -134651,6 +134711,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||buttysuyog.click^
 ||butudi.com^
 ||bututpoopsie.com^
+||bututpurrer.rest^
 ||butvdptaaf.com^
 ||butvelocities.cfd^
 ||butwehaveino.com^
@@ -136028,6 +136089,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||byxon.com^
 ||byxugdfmltqgp.space^
 ||byyanmaor.com^
+||byyyaldwwyy.com^
 ||byyyycreator.byethost32.com^
 ||byzacmjg.shop^
 ||byzantium-abacus.shop^
@@ -138059,7 +138121,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cakhiatv.us^
 ||cakhiatv1.live^
 ||cakhiatv2.live^
-||cakhiatv4.tv^
 ||cakhiatv5.live^
 ||cakhiatv7.tv^
 ||cakhiaz74.live^
@@ -140472,6 +140533,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||capitalhavenpro.shop^
 ||capitalheritag.net^
 ||capitalheritage-fr.com^
+||capitalheritage-invst.com^
 ||capitalheritage-invst.net^
 ||capitalheritage.digital^
 ||capitalholding.pro^
@@ -140512,7 +140574,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||capitanomido.com^
 ||capitark.net^
 ||capitationhalahhkhot.info^
-||capitavia.net^
 ||capiteste.r4assessoria.com.br^
 ||capitfes.andrefilipe.com.br^
 ||capithavengpt-gb.live^
@@ -143976,6 +144037,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cbvyghlu.com^
 ||cbw.com^
 ||cbw1m4lir4761t.cfd^
+||cbwalletsupport.vercel.app^
 ||cbwals4234.data.adobedc.net^
 ||cbwbnoyukmxga.site^
 ||cbwocsublalxz.com^
@@ -144339,7 +144401,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ccms.shopee.io^
 ||ccmskillscamp.com^
 ||ccmzayzizcvgl.site^
-||ccn.fdstat.vip^
 ||ccn08.com^
 ||ccn08sth.de^
 ||ccncyngyyiwpz.space^
@@ -147711,6 +147772,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||certainlyillness.com^
 ||certainlywhen.com^
 ||certainlyyum.com^
+||certainmarble.com^
 ||certainmoss.com^
 ||certainpapaya.pro^
 ||certainradish.com^
@@ -147871,6 +147933,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cesoac.org^
 ||cesosfultrbriol.com^
 ||cespedelespartano.com.ar^
+||cespiarchd.casa^
 ||cespousseluniv.info^
 ||cespu.com.ar^
 ||cessatioholdings.com^
@@ -150153,6 +150216,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||chekcms432.cc^
 ||chekeeckoolte.com^
 ||chekhorixai.net^
+||chekindom2732.com^
 ||chekistirredcotman.cfd^
 ||chekmakfrosk.click^
 ||chekmybilliosab9876chekmyinvof-0b53ab.netlify.app^
@@ -150770,6 +150834,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||china-1day-bucket.obs.cn-south-1.myhuaweicloud.com^
 ||china-3day-bucket.obs.cn-south-1.myhuaweicloud.com^
 ||china-air.ru^
+||china-alloy-technology.com^
 ||china-bestmind.com^
 ||china-bmemb.com^
 ||china-caa.org^
@@ -151665,6 +151730,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||chtgeo.cn^
 ||chtgpt.fr^
 ||chtintr.com^
+||chtme.com^
 ||chtntr.com^
 ||chtntwgyhixef.website^
 ||chtnwvle-ems.net.mydays.de^
@@ -151995,6 +152061,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ciao2.hopto.org^
 ||ciaonlinebuyntx.com^
 ||ciaoslimburn.pl^
+||ciappsoupi.casa^
 ||ciarannll.no-ip.biz^
 ||ciarde.fun^
 ||ciarioplatense.com.ar^
@@ -152146,12 +152213,12 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cierzoskismat.com^
 ||ciet-itac.ca^
 ||ciexplorer.com^
+||cieyyxbbhuuyn.site^
 ||ciezkieczasy.is-best.net^
 ||cif.su^
 ||cif4ttubkn3g88u8ej1ql.cfd^
 ||cifareh.click^
 ||cifawsoqvawj.com^
-||cifazi.com^
 ||cifcolorado.com^
 ||cifenqi.com^
 ||cifflattie.com^
@@ -153501,6 +153568,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||claim-pork.pages.dev^
 ||claim-reward.vidox.net^
 ||claim-sentry.com^
+||claim-tokenpocket.pro^
 ||claim-wallstreet.pages.dev^
 ||claim-webopensea.web.app^
 ||claim-xrp.pages.dev^
@@ -153547,7 +153615,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||claims-imaginaryones-2i6.pages.dev^
 ||claimslogistics.com^
 ||claimsmanagement.ethosrisk.com^
-||claimsolback.com^
 ||claimspaace.pages.dev^
 ||claimsthemselves.com^
 ||claimtaiko-ard.pages.dev^
@@ -153788,7 +153855,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||clarksuy.com^
 ||clarksville-aiapp.com^
 ||clarksville-aiappsolution.click^
-||clarksvilleaiapp.cloud^
 ||clarksvilletimes.com^
 ||clarkswyprzedaz.com^
 ||clarku.com^
@@ -156865,6 +156931,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cloudpush.iqiyi.com^
 ||cloudreactions.xyz^
 ||cloudreferred.com^
+||cloudroute.net^
 ||clouds.kvongnum.rf.gd^
 ||clouds.rf.gd^
 ||clouds.robinrent.ai^
@@ -158576,7 +158643,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||coastdresseshop.com^
 ||coastersim.com^
 ||coastertools.com^
-||coastfperch.shop^
 ||coastline-travel.com^
 ||coastlineahead.com^
 ||coastlinebravediffers.com^
@@ -159011,6 +159077,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||codeta.com^
 ||codetips.wang^
 ||codetisan.com^
+||codetodamoon.github.io^
 ||codevelop.io^
 ||codeverificatrorcl.info^
 ||codevexillium.org^
@@ -159348,6 +159415,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||coinbank247.com^
 ||coinbap.com^
 ||coinbase-834859.com^
+||coinbase-beryl.vercel.app^
 ||coinbase-block.com^
 ||coinbase-buysell-cryptocurrency.yolasite.com^
 ||coinbase-com.arpynet.email^
@@ -159364,6 +159432,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||coinbaseboggether.tumblr.com^
 ||coinbasechat.vercel.app^
 ||coinbaseexnsion.webflow.io^
+||coinbaseguard.com^
 ||coinbasemailinfo.com^
 ||coinbaserescue.com^
 ||coinbases-support.vercel.app^
@@ -159570,6 +159639,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cokfqwjmferc.us^
 ||cokhithienan.vn^
 ||cokieshins.com^
+||cokjurtg.shop^
 ||cokudsvit.com^
 ||cokulhivqwjyj.online^
 ||cokupicmamie.pl^
@@ -161890,6 +161960,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||columnisttwins.com^
 ||columnspastrybonnet.com^
 ||columnsremembrancesoap.com^
+||colunartrutine.com^
 ||colutech.com^
 ||colved.com^
 ||colvk.viki.io^
@@ -162463,6 +162534,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||commsvc.gala.de^
 ||commsvc.stern.de^
 ||commswap.com^
+||commune-de-angerville.fr^
 ||communicate.apcerls.com^
 ||communicate.choicelogistics.com^
 ||communicate.cision.ca^
@@ -163218,6 +163290,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||concave88.top^
 ||concavi.com^
 ||concavodka.com^
+||concavoflownojibwas.cfd^
 ||concealbeakerdough.com^
 ||concealclustershirt.com^
 ||concealedbelchbreak.com^
@@ -165102,6 +165175,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cont.sendenkaigi.com^
 ||cont.solesoficial.com.br^
 ||conta-pj.app^
+||conta-suspensa.vercel.app^
 ||contaazulcortex.empauta.com^
 ||contab-krosno-flow.base44.app^
 ||contabilidaderabello.com.br^
@@ -168383,6 +168457,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||corteliofund-ai.net^
 ||cortellisconnections.thomsonreuters.com^
 ||cortesdigital.click^
+||cortex-tradeix.com^
 ||cortex.cordari.ai^
 ||cortexai-app.live^
 ||cortexalite.com^
@@ -170276,7 +170351,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cp57152.tmweb.ru^
 ||cp5ua.hyperhost.ua^
 ||cp7iys8fp.com^
-||cp9899.com^
 ||cpa-elements.rambler.ru^
 ||cpa-optimizer.online^
 ||cpa-tc.com^
@@ -170977,6 +171051,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cqxfhwmednxod.online^
 ||cqxfpeudfzhoe.website^
 ||cqxguojz.junget.com^
+||cqxkhjarrreuj.website^
 ||cqxkwypstgnlw.online^
 ||cqxstzfithstp.site^
 ||cqxtivmquu.com^
@@ -171890,6 +171965,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||credem.firmagomezrubio.com^
 ||credenciaisltaucard.getenjoyment.net^
 ||credenciales-microsoftt.zz.com.ve^
+||credential-veritas-0fba.s3340.workers.dev^
 ||credentialsdispatchsuperstitious.com^
 ||credentialstrapdoormagnet.com^
 ||credentiayyl.info^
@@ -172771,7 +172847,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cronetrium-tech.com^
 ||cronetrium.net^
 ||cronetriumplatform.com^
-||cronetriumsystems.com^
 ||cronetriumsystemtrade.com^
 ||croni.site^
 ||cronianrefract.cyou^
@@ -172978,6 +173053,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||crownnavigator.info^
 ||crownnexora.com^
 ||crownnexora.live^
+||crownpeak.com^
 ||crownplay-3.fr^
 ||crownplay-casiino.fr^
 ||crownplay-casino.fr^
@@ -175220,6 +175296,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||culcovid19.com^
 ||culdeeunthrob.com^
 ||culdrex.shop^
+||culdsudaples.com^
 ||cule.ddns.net^
 ||culemo.shop^
 ||culgiagwai.com^
@@ -175277,6 +175354,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cultivesabreur.com^
 ||cultmoebel.de^
 ||cultsjatos.rest^
+||cultura-prive.fr^
 ||cultura.com.data.adobedc.net^
 ||culturalcollectvending.com^
 ||culturalfoundation.fr^
@@ -175353,6 +175431,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cumcrazedcoeds.com^
 ||cumecaudalivo.com^
 ||cumefortivo.com^
+||cumeprosperalvo.net^
 ||cumeprosperalvo.pro^
 ||cumetradebitgpt-ai.com^
 ||cumetradebitgpt.com^
@@ -176045,6 +176124,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||customersucceed.nanophase.com^
 ||customersuccess.rezstream.com^
 ||customersuccessjp.salesforce.com^
+||customersupport-app.vercel.app^
 ||customersupporthelp.com^
 ||customersupportliveagent.crisp.help^
 ||customersupportteam.net^
@@ -176191,6 +176271,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cuvedyqs.com^
 ||cuveeasearch.cfd^
 ||cuvetteacknown.com^
+||cuvjwqmquvkxs.website^
 ||cuvnuxnequtgg.online^
 ||cuvofupefo.info^
 ||cuvqero.shop^
@@ -176852,6 +176933,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||cxrvilfjtbwxy.store^
 ||cxs.mibaoge.com^
 ||cxsaev.stratiaskin.com^
+||cxsgelyrulr.com^
 ||cxsh.cn.com^
 ||cxslchkb.cn^
 ||cxslvetwblphg.site^
@@ -181540,6 +181622,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dafdfd.cn^
 ||dafeb.ru^
 ||dafertaser.com^
+||dafetstild.digital^
 ||daffaite.com^
 ||daffdlmbsatjn.cloudfront.net^
 ||dafflash.com^
@@ -181968,10 +182051,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dal-storage.hostwinds.net^
 ||dal9hkyfi0m0n.cloudfront.net^
 ||dalagacatty.com^
+||dalahasdarivng.com^
+||dalahnadrivngs.com^
 ||dalailama.online^
 ||dalailamatrustindia.ddns.net^
 ||dalaoyzf.xyz^
 ||dalarmars.com^
+||dalashasdriving.com^
 ||daldhillon.com^
 ||daldk.com^
 ||dalecannon.no-ip.biz^
@@ -190837,7 +190923,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dati.isopan.pl^
 ||dati.myriamartesacrastore.it^
 ||dati.studiotiberi.it^
-||datianbitd-uk.top^
 ||datikap.com^
 ||dating-adv.com^
 ||dating-amour-club.com^
@@ -191130,6 +191215,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||davidspain.duckdns.org^
 ||davidtbernal.com^
 ||davieselectrical.com^
+||daviesxlsefin.co.uk^
 ||davinailsandspa.com^
 ||davincci.duckdns.org^
 ||davinciproductions.tv^
@@ -191159,6 +191245,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||davvid.no-ip.org^
 ||davynetriumf.com^
 ||davyselect.solutions^
+||davzelo-lormavi-kervuko.pages.dev^
 ||dawac.com^
 ||dawad.sbs^
 ||dawahandel.de^
@@ -191354,6 +191441,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dazhoushibaijiale.goaserv.com^
 ||dazibenwm.com^
 ||dazkori.shop^
+||dazlori-zorkelo-kavzani.pages.dev^
 ||dazmmlkurukfj.space^
 ||dazmuro.shop^
 ||dazn-bet.fr^
@@ -193169,6 +193257,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||deceptionhastyejection.com^
 ||deceptivegipsyburka.com^
 ||deceptiveprophecy.com^
+||decerdetox.casa^
 ||decerndatsuns.click^
 ||dechatlon.fr^
 ||dechloghoghood.click^
@@ -193890,6 +193979,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||defyraspypuke.com^
 ||deg.1qw.us^
 ||deg.ticket-onlineshop.com^
+||degagmanic.casa^
 ||degar.xyz^
 ||degasdoumas.help^
 ||degasssnibellore.cfd^
@@ -194948,6 +195038,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||denialtransportationfair.com^
 ||denierac-rentecourt.info^
 ||denieracrentecourt.pro^
+||denieracsignaux.net^
 ||deniex.com^
 ||deniex.online^
 ||deniexs.com^
@@ -195262,6 +195353,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||depot.rational.delivery^
 ||depot7.com^
 ||depotbury.com^
+||depotchrestgpt.com^
 ||depotdownloader.com^
 ||depoter-550e0.firebaseapp.com^
 ||depoter-550e0.web.app^
@@ -197653,6 +197745,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dhemixu.com^
 ||dhenr54m.com^
 ||dherea.site^
+||dheristarw.com^
 ||dhertouchingthe.org^
 ||dhetrrlzesril.space^
 ||dhevlptks.firebaseapp.com^
@@ -198405,6 +198498,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dickies-france.fr^
 ||dickies-jp.com^
 ||dickies-soldes.fr^
+||dickiesfr.fr^
 ||dicknearbyaircraft.com^
 ||dicknose.com^
 ||dickshitbutthole.no-ip.org^
@@ -199565,6 +199659,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dinermuseum.com^
 ||dinernicknamestopwatch.com^
 ||dineroalinstante.com^
+||dineroalinstante.solicitarcreditoperu.sbs^
 ||dinerobotaisoft.com^
 ||dinerofertilai.com^
 ||dineroplusai.digital^
@@ -199581,7 +199676,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dinexion-ai-de.com^
 ||dinexion-ai-hr.com^
 ||dinexion-ai-si.com^
-||dinexion-app.org^
 ||dinexion.live^
 ||dinexion.org^
 ||dinexionsoftware.click^
@@ -199592,6 +199686,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dinexura.live^
 ||dinexuraia.com^
 ||dinfo.3dpchip.com^
+||dinfotechs.com^
 ||ding-a-ling-tel.com^
 ||ding-talk.com.cn^
 ||ding.cxzudwk.com^
@@ -200742,6 +200837,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||disguisedtimingbreath.com^
 ||disguisesmashdisappearing.com^
 ||disguisestoughprocured.com^
+||disguisofl.casa^
 ||disgusting-lock.pro^
 ||disgustinghighnesseventually.com^
 ||disgustinghindsight.com^
@@ -200802,6 +200898,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||disjunctdisembarrassradio.com^
 ||disk-director.github.io^
 ||disk-redial.com^
+||disk.360.yandex.ru^
 ||disk.accord1key.cn^
 ||disk.casacam.net^
 ||disk.karelia.pro^
@@ -200883,6 +200980,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||disney.sound.ag^
 ||disney0lus.com^
 ||disneyadvertising.com^
+||disneyand.com^
 ||disneychannel-france.firebaseapp.com^
 ||disneychannel-france.web.app^
 ||disneychannel.ca.data.adobedc.net^
@@ -201317,6 +201415,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||diversityinboardrooms.com^
 ||diversityspaceship.com^
 ||diversneerliteracy.com^
+||diversotti.casa^
 ||divertbywordinjustice.com^
 ||divertissemnnent.info^
 ||divertnow.com^
@@ -201347,6 +201446,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||divinaciencia.com^
 ||divinapp.com^
 ||divine-base-90b5.ddibnnwlv.workers.dev^
+||divine-boat-6a63.nellbeane762907gw5c3ibf-3f5.workers.dev^
 ||divine-frog-7a4c.onqkaanmamlcoaq.workers.dev^
 ||divine-mud-414d.sbjbiepnuhvgugu-655.workers.dev^
 ||divine-scene-a7f7gr017392.phisleyx.workers.dev^
@@ -203673,7 +203773,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||documents-charterconstructions.myportfolio.com^
 ||documents-online.es^
 ||documents.analytical.vu^
-||documents.announced.digital^
 ||documents.forwardlifeservices.com^
 ||documentscanner.info^
 ||documentsfilesharing.cloud^
@@ -204703,6 +204802,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dondofu.no-ip.biz^
 ||dondolino.it^
 ||dondyablo.com^
+||done-domain-app31419.com^
 ||done.events^
 ||donecooler.com^
 ||donecperficiam.net^
@@ -204719,6 +204819,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dong.aeimmmj.cn^
 ||dong247.com^
 ||dongabby.hopto.org^
+||dongaicmighauwa.net^
 ||dongbeisurewin.com^
 ||dongdong.world^
 ||dongfang-2026.oss-cn-hangzhou.aliyuncs.com^
@@ -204903,6 +205004,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||doolfuscoloc.cfd^
 ||doolooku.net^
 ||dooloust.net^
+||doolylode.cyou^
 ||doomail.org^
 ||doomdefender.com^
 ||doomedchurrip.space^
@@ -205550,6 +205652,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dovaent.site^
 ||dovait.com^
 ||dovaluesa-es.com^
+||dovaluesa.cc^
 ||dovaluesa.digital^
 ||dovaluesa.net^
 ||dovaluesasolution.com^
@@ -206314,6 +206417,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dps.wtdtjs.com^
 ||dpscompany.com^
 ||dpsecuredinvestments.com^
+||dpsentry.shopee.com^
 ||dpsindia.com^
 ||dpsjicvnvoziq.online^
 ||dpsmhx.zxte.bid^
@@ -207096,6 +207200,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dreivekstet.info^
 ||drekavac.com^
 ||dreksungulae.qpon^
+||drelik-vansor-87fa31-ggr1504bn-r2406mya.pages.dev^
 ||drelkuvizen-at.net^
 ||drelkuvizen-austria.at^
 ||drelkuvizen-ca.com^
@@ -207577,7 +207682,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||drnrr.supplylife.com^
 ||drnsvp.starcasino.be^
 ||drnxs.com^
-||dro.pm^
 ||dro.soxx.us^
 ||droahgsdb.com^
 ||drobimot.com^
@@ -209484,6 +209588,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||du88.pro^
 ||du88.rent^
 ||du88.sh^
+||du88.stream^
 ||du88.studio^
 ||du88.tips^
 ||du88.tours^
@@ -209991,6 +210096,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dummyimpostorluke.com^
 ||dummymerchandise.com^
 ||dumoac.net^
+||dumousbodoni.click^
 ||dump.com^
 ||dump.mewcdn.online^
 ||dump1.no-ip.biz^
@@ -209999,6 +210105,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dumpalink.com^
 ||dumpedberet.cfd^
 ||dumpei.click^
+||dumpledaskoifaience.cfd^
 ||dumplingbell.com^
 ||dumplingclubhousecompliments.com^
 ||dumplingdirewomen.com^
@@ -210330,7 +210437,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dusk-coat-pl.shop^
 ||dusk-fundholm.sbs^
 ||dusk-gate.com^
-||duskcodrner.shop^
 ||duskfundgrove.com^
 ||duskfundgrove.live^
 ||duskfundholm-ai.com^
@@ -210775,6 +210881,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||dwellingstraightforwardended.com^
 ||dwellivory.com^
 ||dwelllestcatch.com^
+||dwellmesser.com^
 ||dwellregal.com^
 ||dwellserene.com^
 ||dwellurbanic.com^
@@ -215280,6 +215387,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||eaf.mille-services.pl^
 ||eafb9d5abc.com^
 ||eafc11d005.29aeedbe86.com^
+||eafcjkqkixxmp.online^
 ||eafe.com^
 ||eafence.net^
 ||eaffuebudbeudbbk.ws^
@@ -215376,6 +215484,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||eailmq.lounge-b.co.kr^
 ||eaintrolled.info^
 ||eaiton.com^
+||eaizcuiokxqxs.website^
 ||eajdwdfu5yaea.freedynamicdns.org^
 ||eajmeainaeeiq.site^
 ||eajmyphr.com^
@@ -215628,6 +215737,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||easelunawarefunds.com^
 ||eases.net^
 ||easewave.digital^
+||eashegggxcmns.website^
 ||easicapitalllc.com^
 ||easiercampaignworkshop.com^
 ||easierincluding.com^
@@ -217259,6 +217369,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ecoslimmer.pro^
 ||ecosoc-gov.com^
 ||ecosoftwatertech.com^
+||ecosquid-usell-images.s3.us-east-2.amazonaws.com^
 ||ecossn.com^
 ||ecoste.no-ip.biz^
 ||ecosystem.ind.br^
@@ -218107,6 +218218,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||edger.dev^
 ||edgerabashed.cyou^
 ||edgereal.digital^
+||edgeroom.gatotkaca-bcad.net^
 ||edgeserver-fubqd0b0d0eje9b9.z01.azurefd.net^
 ||edgeshaplomabanns.cyou^
 ||edgeslade.com^
@@ -220637,6 +220749,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ekpgu.alicemushrooms.com^
 ||ekphpa.perfectlypriscilla.com^
 ||ekpsn3kja.com^
+||ekpwathagmxsm.website^
 ||ekqfkk.xyz^
 ||ekqkncfcjztbe.online^
 ||ekquiholdplatform.digital^
@@ -220708,6 +220821,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ekzzed.icu^
 ||el-djazairia.tv^
 ||el-dorado-jackpot.co.uk^
+||el-mcs.com^
 ||el-mordjeneofficiel.fr^
 ||el-pastas-atnaujinimas9012.webflow.io^
 ||el-psy.zainbuilds.app^
@@ -220808,6 +220922,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||elasticchange.com^
 ||elasticdestruct.com^
 ||elasticducks.com^
+||elasticeffes.cam^
 ||elasticlay.pro^
 ||elasticsearch.planeta-51.ru^
 ||elastinabuker.site^
@@ -221886,7 +222001,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||elorevanie.net^
 ||elorique.net^
 ||eloriquechantevaux.org^
-||eloris7-3tradeplatform.click^
 ||eloris73trade-ai.com^
 ||elos88.crabdance.com^
 ||eloshop.net^
@@ -222260,6 +222374,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||eludestop.cyou^
 ||eludingkabikis.rest^
 ||eludmmaymbkgj.com^
+||eluesegknxeyi.website^
 ||elufkewrfzcmk.space^
 ||eluhlhjv.life^
 ||elumadns.hopto.org^
@@ -224474,6 +224589,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||endoralausubo.cfd^
 ||endorico.com^
 ||endorsehealthcare.com^
+||endorsement-prominence-c247.s2457-57e.workers.dev^
 ||endorseprovisional.com^
 ||endoscopy.co.in^
 ||endoscopy.doctorvosko.co.il^
@@ -225496,6 +225612,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||enrootformyls.help^
 ||enrootsevovae.rest^
 ||enrtx.com^
+||enrtyciegeify.online^
 ||enruinsipping.shop^
 ||ens.appenzellerzeitung.ch^
 ||ens.bote.ch^
@@ -225814,7 +225931,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||entrysprint50.stape.dev^
 ||entsnotesq.fun^
 ||entstronicsform.info^
-||entsuun.com^
 ||entterto.com^
 ||entualagreetsd.info^
 ||entuduc.fr^
@@ -225939,6 +226055,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||enwucnw.top^
 ||enwvtbeuibhax.space^
 ||enwwlcrxi.com^
+||enwwovehpitalchicot.cfd^
 ||enxt-group.com^
 ||eny.pl^
 ||eny0ip9j9k.data.adobedc.net^
@@ -226296,7 +226413,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||epdopebecj.data.adobedc.net^
 ||epds1.goaserv.com^
 ||epdwater.com^
-||epe-blog.com^
 ||epe.eternalpe.com^
 ||epe4mpqyvcqjqlwom.serveblog.net^
 ||epeage.fr^
@@ -226938,7 +227054,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||equiti-ai.net^
 ||equitiera.shop^
 ||equitmond.vip^
-||equitmondsystem-shop.pages.dev^
 ||equitocapital-pro.com^
 ||equitocapitalpro.com^
 ||equitonbury.net^
@@ -228660,6 +228775,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||estimatedeferbulk.com^
 ||estimatedfatherinlawdignity.com^
 ||estimatemarched.com^
+||estimbirad.casa^
 ||estionexperime.info^
 ||estiques.com^
 ||estivaltomato.shop^
@@ -228698,7 +228814,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||estrelladelmaquillaje.com^
 ||estrength.pro^
 ||estrenos1a.duckdns.org^
-||estrenosdvx.com^
 ||estrich.biz^
 ||estrich.estrichoplossingen.nl^
 ||estrinuprise.guru^
@@ -229009,6 +229124,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||eternal-station.jp^
 ||eternal.mobius-loop.net^
 ||eternal.no-ip.biz^
+||eternalashensteel.shop^
 ||eternalflamez.com^
 ||eternalgreetingcard.com^
 ||eternalivingco.com^
@@ -229395,6 +229511,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||etracking.boeing.com^
 ||etracking.foreflight.com^
 ||etracking.jeppesen.com^
+||etracking.seabank.co.id^
 ||etracking24.de^
 ||etrade-securities.com^
 ||etrade.kohols.com^
@@ -230075,6 +230192,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||euro420buds.com^
 ||euro4ads.de^
 ||euroadm.gruvi.link^
+||euroadnet.com^
 ||euroads.de^
 ||euroads.dk^
 ||euroads.se^
@@ -232640,6 +232758,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||excellentbit1.duckdns.org^
 ||excellentbrass.com^
 ||excellentinvolved.com^
+||excellentlion.mobi^
 ||excellentpartialarm.com^
 ||excellentpics.space^
 ||excellentrobin.com^
@@ -235794,6 +235913,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||facebook-support-team-980.pages.med.br^
 ||facebook-support.com^
 ||facebook-theta.vercel.app^
+||facebook-three-xi.vercel.app^
 ||facebook-toolbox.azsolution.org^
 ||facebook-veryfication-process.herokuapp.com^
 ||facebook-veryfication-process2.herokuapp.com^
@@ -236958,7 +237078,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fanat.kz^
 ||fanaticaviation.com^
 ||fanatics.bet^
-||fanatikbet257.com^
 ||fanatxclub.com^
 ||fanbangho.com^
 ||fanblog79.xyz^
@@ -239339,6 +239458,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fe4b0f5775.0b6f7dc9d8.com^
 ||fe4c0422j.com^
 ||fe4r7k22y68p.info^
+||fe6w7-c2t-rdqu-6gumf-04-10-2026-hh.pages.dev^
 ||fe7544eeda51.ngrok.io^
 ||fe7cc13f95.21f5f01ad3.com^
 ||fe7qygqi2p2h.com^
@@ -239812,6 +239932,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||feihtbew.no-ip.biz^
 ||feiishu.com.cn^
 ||feiishuu.com.cn^
+||feijf3.live^
 ||feiji22.vip^
 ||feijied.xyz^
 ||feijsojvphjqh.online^
@@ -241581,6 +241702,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fi88.games^
 ||fi88.info^
 ||fi880.net^
+||fi881.com^
 ||fi8883.com^
 ||fi8899.com^
 ||fi88aff.com^
@@ -241736,7 +241858,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fidelemonvexor-ia.com^
 ||fidelemonvexortrade.com^
 ||fidelidadfinvextrade.com^
-||fidelis-inviona-ai.com^
 ||fidelis-inviona.live^
 ||fidelis-vexoris-engine.com^
 ||fidelisarc.com^
@@ -241780,6 +241901,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fidjecdmjqvmnvn.xyz^
 ||fidk.cn^
 ||fidle-cointrixapp.com^
+||fidlemonvexor.com^
 ||fido-go.com^
 ||fido-team.com^
 ||fido.ca.invoice992817.com^
@@ -244039,6 +244161,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fiorante-ai.live^
 ||fioranteai-it.live^
 ||fioranteaitrade.com^
+||fiord-coinmere.org^
 ||fiorecolvento-ai.live^
 ||fiorecolvento-pro.pages.dev^
 ||fiorecolvento.live^
@@ -244081,6 +244204,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fipsta.urbanara.at^
 ||fipsta.urbanara.co.uk^
 ||fipsta.worldfitness.de^
+||fipsubzone.rest^
 ||fiptbcdtxckde.online^
 ||fiptorinix-primo-ai.com^
 ||fiptorinix-primo.arbinio.com^
@@ -244289,7 +244413,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||firmetrion-software.com^
 ||firmetriontrade.com^
 ||firmetrocanca.com^
-||firmeza-coreviasystem.com^
 ||firmeziocapital.net^
 ||firmgeo.xyz^
 ||firmgossipy.com^
@@ -245755,6 +245878,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||flawerosion.com^
 ||flawgrandparentsmysterious.com^
 ||flawiersanger.com^
+||flawingloresochred.cyou^
 ||flawinterestinggranite.com^
 ||flawlessdrinking.com^
 ||flawlessimmunizeguy.com^
@@ -246106,6 +246230,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||flintrendmerepro.com^
 ||flintrussiamarine.com^
 ||flintsaruke.rest^
+||flintsoya.rest^
 ||flintstroysrooftop.cyou^
 ||flintsuperintendent.com^
 ||flip-casino.fr^
@@ -246328,6 +246453,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||flonase.3.p2l.info^
 ||flonase.4.p2l.info^
 ||flonlazaret.com^
+||flonskuklus.digital^
 ||flonte.xyz^
 ||flonty.com^
 ||flood-preparations.com^
@@ -247676,7 +247802,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||foerdermittel-zentrum.de^
 ||foerdertechniks.com^
 ||foerpo.com^
-||foesoflegacy.com^
 ||foetail.com^
 ||foetusconductfold.com^
 ||fof2evjojj.data.adobedc.net^
@@ -248270,7 +248395,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||footmarks.com^
 ||footnote.com^
 ||footoutlet.fr^
-||footpath-egotistic-manual.ngrok-free.dev^
 ||footprint.anetwork.ir^
 ||footprint.auroracapital.co.uk^
 ||footprint.frizznflame.com^
@@ -248308,7 +248432,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fooyc.com^
 ||foozledslimsy.guru^
 ||foozoop.com^
-||foozrrli.shop^
 ||fop666.no-ip.biz^
 ||fopa.pl^
 ||fopduzolpqdue.space^
@@ -248773,7 +248896,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||form-reveal-carry.com^
 ||form-submission-workspace.ajo-stage.srv.smart.com^
 ||form-submission.marketing.smart.com^
-||form.123formbuilder.com^
 ||form.2bc.co.jp^
 ||form.365858.cfd^
 ||form.3cad.com^
@@ -251095,6 +251217,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||frameplay.gg^
 ||frameprokapidex.com^
 ||frameptp.com^
+||framer.checkout-plan.com^
 ||frameset-uk.com^
 ||framessemicolonought.com^
 ||framestighterauthorize.com^
@@ -251110,9 +251233,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||framoxen.click^
 ||framstax.com^
 ||framsynbyttenaden-app.live^
-||framsynbyttenaden.cloud^
 ||framsynbyttenaden.live^
-||framsynbyttenaden.pro^
 ||framtida-app.com^
 ||framtida-no.com^
 ||framtida-shop.pages.dev^
@@ -252907,6 +253028,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||frms.fiserv.com^
 ||frmusicland.com^
 ||frmwtbwijckws.website^
+||frmyt7qzfqm25q5wgvz.rest^
 ||frnafinance.fr^
 ||frnapr.work^
 ||frnaqbeavtdvm.website^
@@ -252988,6 +253110,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fromattyahoomailnetfay.weebly.com^
 ||fromdoctopdf.com^
 ||fromdoppler.com^
+||fromhot4728.com^
 ||fromhttptohttps.atea.fi^
 ||frominsurance.com^
 ||fromjamaicaqq.com^
@@ -253531,6 +253654,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fsm2.spiegel.de^
 ||fsmfceljvhwfg.space^
 ||fsmhub.icu^
+||fsmidztgavtor.site^
 ||fsmilitary.com^
 ||fsmnmorgb.com^
 ||fsmozsiqsdapq.store^
@@ -253647,6 +253771,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fsxmidyo.com^
 ||fsxpdfugtwrzde.com^
 ||fsxqfjkg.com^
+||fsyawzdoyqsdn.site^
 ||fsybpq.leskidunordausud.fr^
 ||fsylj.hellava.co^
 ||fsymmdnp.shop^
@@ -254175,6 +254300,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fuerzacolombiadigital.pro^
 ||fuerzaecuadordigital.org^
 ||fuerzaguatemaladigital.biz^
+||fuerzaguatemaladigitalsystem.digital^
 ||fueslimsigpbz.online^
 ||fueteeee.ddnsfree.com^
 ||fueunubabrncq.site^
@@ -254351,6 +254477,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fuliwang.cc^
 ||fulizampesaboost.shop^
 ||full-copy.com^
+||full-measure.org^
 ||full-movies-online.cba.pl^
 ||full-regular.com^
 ||full-schema.com^
@@ -255415,6 +255542,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fvgnrpuiatgtj.online^
 ||fvgrxersqkeyp.site^
 ||fvgs.com^
+||fvgwjboqphzkv.space^
 ||fvgxfupisy.com^
 ||fvgywvnchmqgy.site^
 ||fvhcjbqgiowrd.site^
@@ -255726,6 +255854,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||fxdrnoxaamsko.website^
 ||fxdxpwtuvqtfl.site^
 ||fxeaobv.icu^
+||fxehvifhepzad.online^
 ||fxeludoiwsbzi.space^
 ||fxemnjmugjpas.com^
 ||fxenghlfnqnxb.website^
@@ -256964,6 +257093,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||g2insights-cdn.azureedge.net^
 ||g2insights-fd-a0gpgwa4fycxd9d4.z01.azurefd.net^
 ||g2k.site^
+||g2muoxv2meot53eotmvbpr88q532w33.rest^
 ||g2n3ewhou41oozqzf9iy8nv7m3.rest^
 ||g2nft.com^
 ||g2nnkzy49bph6hw383g.cfd^
@@ -257047,6 +257177,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||g56kghlqi.com^
 ||g572ccvb9y37oyvicov2pz.cfd^
 ||g594253006.co^
+||g5b2cczx6kxzrz3.cfd^
 ||g5by4yd5y.com^
 ||g5c8w.top^
 ||g5f2rj.thelowendtheoryfilm.com^
@@ -257528,7 +257659,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gagiywuoc.web.app^
 ||gagjrgkvtsjnj.online^
 ||gagkf.top^
-||gaglowingstar.shop^
 ||gagnibcan.com^
 ||gagnor-gpt-tech.com^
 ||gagnorgpttrade.com^
@@ -257604,12 +257734,12 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gainforhic.online^
 ||gainforthic-ai.net^
 ||gainforthic-ia.com^
+||gainforthic-uk.com^
 ||gainforthic-uk.live^
 ||gainforthic-uk.net^
 ||gainforthic.live^
 ||gainforthic.net^
 ||gainforthic.org^
-||gainforthic.pro^
 ||gainful-markets.com^
 ||gainfulmarkets.com^
 ||gainfulnesssses.info^
@@ -258568,7 +258698,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gangda.info^
 ||gangedapneal.digital^
 ||gangedgreaten.cyou^
-||gangelbot.site^
 ||gangerstapler.shop^
 ||ganges.imagine-inc.com^
 ||gangfumbrchqm.website^
@@ -258959,7 +259088,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||garmins.pl^
 ||garminsoldes.fr^
 ||garminupdatenow.online^
-||garmiq.shop^
 ||garmnlego-ninjago-70631ado.goasrv.com^
 ||garmony-ai.com^
 ||garmuk.shop^
@@ -259232,9 +259360,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gaswert.com^
 ||gasxf.com^
 ||gasylicyg1e8n6po.com^
-||gasylix.co^
-||gasylix.com^
-||gasylix.org^
 ||gat-co.com^
 ||gatag.uplus.co.kr^
 ||gatamala.com^
@@ -259631,7 +259756,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gays-video-chat.ru^
 ||gaysdates.com^
 ||gaysex-junk.com^
-||gaysextube.top^
 ||gaysgodating.com^
 ||gayskraighmonnion.cyou^
 ||gaystorylinesarchive.goasrv.com^
@@ -260287,6 +260411,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gdby9ttlh3.data.adobedc.net^
 ||gdc.indeed.com^
 ||gdc2091.cc-club.com.cn^
+||gdcld.com^
 ||gdcrikhnikhal.com^
 ||gdcrvpm.ac.in^
 ||gdcuixkjhnmot.com^
@@ -262819,7 +262944,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||getsolarcheck.com^
 ||getsolarscooters.shop^
 ||getsolarwarehousesa.shop^
-||getsolsweep.com^
 ||getsoluwave-ss.offeroshop.com^
 ||getsomespecials.com^
 ||getsonabuds-ss.olladeals.com^
@@ -266079,6 +266203,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||global.delltechnologies.com^
 ||global.dh.com^
 ||global.ecs.arrow.com^
+||global.faro.katulampa.gopay.sh^
 ||global.fia-china.com^
 ||global.go.com^
 ||global.gotoitcareer.study^
@@ -287108,6 +287233,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gootung.com^
 ||goourl.me^
 ||goovgle.com^
+||goovk.com^
 ||gooyear.fr^
 ||goozabooz.com^
 ||goozbkcchscvb.com^
@@ -287128,6 +287254,9 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gopardot.valeris.com^
 ||gopardot.yamazen.com^
 ||gopardotdosi.iba-group.com^
+||gopay-merchant-raccoon.gojekapi.com^
+||gopay-raccoon.gojekapi.com^
+||gopay-web-raccoon.gojekapi.com^
 ||gopcpro.com^
 ||gopd.medix-inc.co.jp^
 ||gopdflibsg.firebaseapp.com^
@@ -287319,6 +287448,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||goruntu-hayalet-ruh.goaserv.com^
 ||gorupama.fr^
 ||goruret.com^
+||gorvulikent-ai.org^
 ||gorvulikent-digital.pages.dev^
 ||gorvulikent-it.live^
 ||gorvulikent-italy.com^
@@ -287799,6 +287929,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||govps.cloud^
 ||govsalries.com^
 ||govsurplusstore.com^
+||govt-mpariwahan-portel.pages.dev^
 ||govtannul.cyou^
 ||govtax.com^
 ||govtdgdccvv.shop^
@@ -287924,6 +288055,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gpbbank.pl^
 ||gpbemgixdkodl.com^
 ||gpbmzdzzhcymp.space^
+||gpbqfehwpprcf.space^
 ||gpbtrscyfgoyu.website^
 ||gpcasla.org^
 ||gpcdfwhcstcia.com^
@@ -287934,6 +288066,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gpdqzmhayrcgsy.com^
 ||gpegidmhiofd.in^
 ||gpengertian.go-static.info^
+||gpetbdcawqx.com^
 ||gpfa.pt^
 ||gpfhlajkvdhvv.space^
 ||gpfihqkvbcifz.space^
@@ -290269,6 +290402,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||groupe-franprix.fr^
 ||groupe-frayssinet.fr^
 ||groupe-generali.fr^
+||groupe-hospitalier-nord-essonne.fr^
 ||groupe-kpar3.com^
 ||groupe-laposte.fr^
 ||groupe-mousquetaire.fr^
@@ -290687,6 +290821,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gruftikus.go-static.info^
 ||grughouteersok.net^
 ||gruglooh.net^
+||gruipcu.click^
 ||grulrestikroubs.net^
 ||grumble-snood.shop^
 ||grumblecrytopless.com^
@@ -300911,7 +301046,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||gyventigyvenima.lt^
 ||gyvlgl.sportitude.com.au^
 ||gyvseguros.com^
-||gyvuoylj.shop^
 ||gyvxiyeixsjfl.website^
 ||gyvyoc.dermoeczanem.com^
 ||gyvzjp.conradelektronik.dk^
@@ -303955,6 +304089,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hastenfandoms.rest^
 ||hasteninto.com^
 ||hasteshearses.com^
+||hastesunrainy.rest^
 ||hastidl1.xyz^
 ||hastifuhllo.top^
 ||hastilezeros.com^
@@ -304349,6 +304484,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hawkanalytics.com^
 ||hawkcredpeak.click^
 ||hawkcredpeak.com^
+||hawkequiwick.org^
 ||hawkeye-data-production.sciencemag.org.s3-website-us-east-1.amazonaws.com^
 ||hawkeye.go-static.info^
 ||hawkeyereporter.com^
@@ -305666,6 +305802,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||healthyliving.ewg.org^
 ||healthyman.info^
 ||healthynews03.ru^
+||healthyoyster.pro^
 ||healthypapaya.pro^
 ||healthyppleverywhere.org^
 ||healthyroot.net^
@@ -308148,7 +308285,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||herpes.4.p2l.info^
 ||herpes2.pa-ruit.jp^
 ||herphemiste.com^
-||herqon.shop^
 ||herr-bergholz.de^
 ||herrbsderr.no-ip.org^
 ||herrdhpt.cagi.eu^
@@ -309636,6 +309772,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hijj.com^
 ||hijotar.shop^
 ||hijovujosulazod.info^
+||hijrafarrow.click^
 ||hijsygqtfujms.site^
 ||hijxfm.gaspedaal.nl^
 ||hijzfq.bman.ro^
@@ -311074,6 +311211,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hlft.holifya.com^
 ||hlftbsgj.com^
 ||hlftv.com^
+||hlfvjmzandgyo.online^
 ||hlfzxeuezujhf.space^
 ||hlgdxdfwnqqug.online^
 ||hlggpgruglizv.website^
@@ -312449,7 +312587,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||home-sou.com^
 ||home-spy-shop.com^
 ||home-stays.com^
-||home-webmail-pl.seriessigns.com^
 ||home.aqr.com^
 ||home.atlantalife.com^
 ||home.bespike.com^
@@ -315017,6 +315154,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hqygz.com^
 ||hqypvcwboitzj.site^
 ||hqyygsvapzwnv.site^
+||hqyymlmfbsjia.space^
 ||hqzceymmcwsvd.com^
 ||hqzcths.cn^
 ||hqzrswhulbiue.site^
@@ -315752,6 +315890,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||htthnossikyqb.net^
 ||httjs.davidscookies.com^
 ||httkamr.shop^
+||http-8868.com^
 ||http-icloud.com^
 ||http-inputs-notion.splunkcloud.com^
 ||http-intake.logs.datadoghq.com^
@@ -316030,6 +316169,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||hub-epargne-vercel.vercel.app^
 ||hub-leddger-live.framer.website^
 ||hub-leddgerstrtcom.weebly.com^
+||hub-ledger-live--en.pages.dev^
 ||hub.adside.ai^
 ||hub.adventerio.com.ua^
 ||hub.agentletouchfunerals.com.au^
@@ -318842,7 +318982,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||i.seabuddy.co^
 ||i.senseloaf.ai^
 ||i.seznam.cz^
-||i.sgsnssdk.com^
 ||i.sharkninja.com^
 ||i.shelf.im^
 ||i.shorti.es^
@@ -321054,6 +321193,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||idgdmgroup.com.cn^
 ||idgerowner.duckdns.org^
 ||idgkrn.adzuna.com^
+||idglcvagoumgu.website^
 ||idglprktqules.space^
 ||idgnet.nl^
 ||idgptg.esm-computer.de^
@@ -321765,6 +321905,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ifomail.com^
 ||ifomkvzj.com^
 ||ifont.site^
+||ifood-apk.netlify.app^
 ||ifood.ddns.com.br^
 ||ifood.monkey.exchange^
 ||ifopluzwuduqak.ws^
@@ -325687,7 +325828,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||imperfectstore.com^
 ||imperia243.com^
 ||imperiakophs.cyou^
-||imperial-capital.org^
 ||imperial-finance.ltd^
 ||imperial-hamburg.de^
 ||imperial-oil.ca^
@@ -326346,6 +326486,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||inapps.af-sdk.com^
 ||inapps.appsflyer.com^
 ||inapps.appsflyersdk.com^
+||inappsauce.casa^
 ||inareputaonforha.com^
 ||inarkmobilesmissary.qpon^
 ||inarmsembowed.click^
@@ -326446,6 +326587,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||incarnadine-rafter.shop^
 ||incarnadine-soffit.shop^
 ||incarnadine-transom.shop^
+||incarnadine-viperine.shop^
 ||incarnadine-voussoir.shop^
 ||incarnatepicturesque.com^
 ||incartupsell.com^
@@ -326472,6 +326614,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||inceyder.weebly.com^
 ||inch.net^
 ||inchasebouget.cyou^
+||incheck7492.com^
 ||inchedriviera.cfd^
 ||incherprofuse.qpon^
 ||inchesfacing.com^
@@ -333783,15 +333926,16 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||inpost.site^
 ||inpost.store^
 ||inpost.tech^
+||inpost.ugi88gvbw.sbs^
 ||inpost.urbhy5urjehdy.cfd^
 ||inpost.us^
 ||inpost.xyz^
+||inpost.yyc08jbien.sbs^
 ||inpostaer-42e0b8.gitlab.io^
 ||inpostcapital-app.com^
 ||inpostcapital-digital.pages.dev^
 ||inpostcapital.pl^
 ||inpostek.shop^
-||inpostfreshpl.live^
 ||inpostmobile.com^
 ||inpostp.one^
 ||inpota.vercel.app^
@@ -334551,6 +334695,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||instagram-nextjs-three.vercel.app^
 ||instagram-online.mcdir.ru.mcpre.ru^
 ||instagram-reset-password.vercel.app^
+||instagram-seven-xi.vercel.app^
+||instagram-three-xi.vercel.app^
 ||instagram-trollbaitout.onrender.com^
 ||instagram-viperesport.4dq.com^
 ||instagram.astv.ru^
@@ -335086,7 +335232,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||intake-analytics.wikimedia.org^
 ||intake-logging.wikimedia.org^
 ||intake-lr.com^
-||intal-trade.cloud^
 ||intal-trade.pro^
 ||intaltrade.click^
 ||intaltrade.net^
@@ -335882,6 +336027,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||intranet.ugel01.gob.pe^
 ||intranetstats.tennet.eu^
 ||intransplant.com^
+||intraplessor.rest^
 ||intrapromotion.com^
 ||intraptempo.cfd^
 ||intrasenz.com^
@@ -338769,7 +338915,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||isreal222.myftp.biz^
 ||isrecblqmlzi.com^
 ||isrh8hj675.com^
-||isringhaus.abcde.biz^
 ||isrqowalzkdzf.site^
 ||isrug.dermstreet.com^
 ||isrv07.com^
@@ -339754,6 +339899,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||iuzvusqotkhad.online^
 ||iuzxfjpxvgkco.online^
 ||iv-akuifxp.love^
+||iv-datatracker.spx.shopee.cn^
+||iv-datatracker.spx.shopee.com.br^
 ||iv-datatracker.spx.shopee.sg^
 ||iv.hautboyhellen.com^
 ||iv.pl^
@@ -341547,7 +341694,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jacollans.com^
 ||jacolux.abphotos.link^
 ||jacqsojijukj.xyz^
-||jacquardjump.shop^
 ||jacquelinewensley.com^
 ||jacquemus-outlet.fr^
 ||jacquemusfrance.fr^
@@ -342227,6 +342373,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jasmingnars.com^
 ||jasminslots-casino.fr^
 ||jasminsusan.paris-gmail.top^
+||jasmithakothapatnam.github.io^
 ||jasna-podilina-ai.sbs^
 ||jasna-portolnia-pl.com^
 ||jasnafondava.com^
@@ -342377,6 +342524,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||javarun.no-ip.biz^
 ||javasc.duckdns.org^
 ||javaschedulerupdater.duckdns.org^
+||javascript-amazon-project-six.vercel.app^
 ||javascript-errors-analyzer-198289989786.europe-west1.run.app^
 ||javascript.co.za^
 ||javascript.nwbox.com^
@@ -342934,6 +343082,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jcfeniizigntw.space^
 ||jcfocrpceqtwa.site^
 ||jcfoodpack.com^
+||jcfxfsa.shop^
 ||jcgawsewitch.com^
 ||jcgdhqusv.com^
 ||jcgklkxkrltcy.store^
@@ -343438,6 +343587,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jeddata.com^
 ||jedijanek.no-ip.org^
 ||jedirtatchaum.net^
+||jediwaxm.click^
 ||jedkathal.com^
 ||jedlint.cyou^
 ||jedora.com.data.adobedc.net^
@@ -344122,6 +344272,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jfatdzowbj.com^
 ||jfavhjmb.com^
 ||jfawllqc.com^
+||jfaymcdrbtbsp.online^
 ||jfbqdazbxigov.space^
 ||jfbrkbgvxwib.com^
 ||jfbyvpvtjdkue.online^
@@ -345196,6 +345347,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jithethos.net^
 ||jitigkvqf.com^
 ||jitneurpanther.click^
+||jitoad.com^
 ||jitokens.xyz^
 ||jitoyouthblr.org^
 ||jitqwooztonj.in^
@@ -347964,6 +348116,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jqki.cn^
 ||jqkncwgomcsaf.site^
 ||jqktoecjleeuh.website^
+||jqllcbaanyrpt.space^
 ||jqlpebftywwyl.space^
 ||jqlpnqzcnehhb.site^
 ||jqlqmeveax.com^
@@ -348458,7 +348611,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||js.hdzog.com^
 ||js.hkslg520.com^
 ||js.hnscom.com^
-||js.honeybadger.io^
 ||js.hotkeys.com^
 ||js.hs-banner.com^
 ||js.hsleadflows.net^
@@ -349990,6 +350142,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||jurosinvestore.com^
 ||jurqano.shop^
 ||jursp.com^
+||jurtami.com^
 ||jurty.ml^
 ||jurtym.cf^
 ||juruiklan.com^
@@ -352374,6 +352527,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kaldrek.de^
 ||kaldrenqio.shop^
 ||kaldrevor-app.pro^
+||kaldrevor.club^
 ||kaldrevor.com^
 ||kaldrevor.digital^
 ||kaldrexion.digital^
@@ -353181,7 +353335,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||karoucerosin.qpon^
 ||karoup.com^
 ||karoveni.com^
-||karovueniku.com^
 ||karpasbeamer.com^
 ||karpatz.com^
 ||karpixo.shop^
@@ -353623,7 +353776,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kaxwxpicikxbr.site^
 ||kay34.duckdns.org^
 ||kaya.fratellirestaurant.au^
-||kayafluxrow-sbs.pages.dev^
 ||kayak-ai.com^
 ||kayakm.com^
 ||kayaksadvanced.com^
@@ -354141,7 +354293,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kddxspguyyqgq.site^
 ||kde.nfcfhosting.com^
 ||kde.qq.com^
-||kdeba.refixt.com^
 ||kdesignstudio.com^
 ||kdeuhaihglgye.space^
 ||kdewa111.familydoctor.com.cn^
@@ -355146,11 +355297,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kervalyq.com^
 ||kervannemalik.net^
 ||kervaqo.shop^
+||kervari-mavzuko-dazmelo.pages.dev^
 ||kerveta.shop^
 ||kervion.net^
 ||kervomali.shop^
 ||kervum.shop^
 ||kervuni.shop^
+||kervzelo-mavdori-zulkavi.pages.dev^
 ||kerygmaaveny.com^
 ||keryt.jnservo.com^
 ||kerzendose.com^
@@ -355452,6 +355605,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||keyyou.net^
 ||keyzino-casino.fr^
 ||kez2h8pzt815g2.cyou^
+||kezavion-flow.com^
 ||kezbt.flybox.com^
 ||kezeodsnx.go-static.info^
 ||kezesarijvytg.world^
@@ -355786,7 +355940,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kgsci.com^
 ||kgsehayyvhk.com^
 ||kgshiningstork.shop^
-||kgsillyseal.shop^
 ||kgska.aswemove.com^
 ||kgskpetrdmceb.site^
 ||kgslcxtpctxru.online^
@@ -356083,6 +356236,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||khurram.com.pk^
 ||khushalitravels.com^
 ||khustile.com^
+||khususbanding749-ai.github.io^
 ||khutedov.com^
 ||khuyenkhichsangtaoviet.net^
 ||khuyenmaifreefirex5.com^
@@ -358553,6 +358707,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kmdc3wacic.data.adobedc.net^
 ||kmdjdu5cc.com^
 ||kmdqyjebswoa.com^
+||kmeaebdwbjiqo.space^
 ||kmef.ikjwmfeds.xyz^
 ||kmegcl.radpowerbikes.eu^
 ||kmeltonbeauty.com^
@@ -358654,6 +358809,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kmpcmafvqf.com^
 ||kmpd.com^
 ||kmpjrjz.cn^
+||kmpjtflbgdgec.online^
 ||kmpkb.bezosacademy.org^
 ||kmpl.rnqxp.cn^
 ||kmppuccaxcxyz.website^
@@ -358943,6 +359099,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||knigna.com^
 ||knigonosha.net^
 ||knime.us^
+||kninigbjgalez.site^
 ||kniravkrmejus.online^
 ||knisshbszwxry.online^
 ||knitgeek.com^
@@ -361126,6 +361283,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||krlfhtfpxlxpc.website^
 ||krlia.diodedynamics.com^
 ||krlolheb.com^
+||krmallk-tv.com^
 ||krmben.mooo.com^
 ||krmiloimetnica.net^
 ||krmnk.com^
@@ -361884,6 +362042,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ku88.accountant^
 ||ku88.capital^
 ||ku88.cool^
+||ku88.dance^
 ||ku88.fun^
 ||ku88.okinawa^
 ||ku88.pro^
@@ -362225,6 +362384,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kullali.oss-us-east-1.aliyuncs.com^
 ||kullanicaickle.shop^
 ||kuller99.hopto.org^
+||kulmavi-ravmero-zorkelo.pages.dev^
 ||kulmeo.com^
 ||kulminaxer-ai.com^
 ||kulqdzhpmvokp.online^
@@ -362759,6 +362919,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||kvoltomolbbxg.store^
 ||kvomsq.packoplock.se^
 ||kvona.com^
+||kvoochxdauuvs.space^
 ||kvop.top^
 ||kvop8mlpon.data.adobedc.net^
 ||kvoqd.madeincookware.co.uk^
@@ -364719,6 +364880,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lachlanleungfoundation.org^
 ||lachofikschiet.nl^
 ||lachrymiea.pro^
+||lacigognedusacrecoeur.fr^
 ||lacinfo.motorolasolutions.com^
 ||lacisaboma.com^
 ||lack-lose-dad.com^
@@ -365871,7 +366033,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lanternvestcroft.live^
 ||lanternvestholm.net^
 ||lanternwertvale.net^
-||lanternyieldspire.live^
 ||lanternyieldspire.net^
 ||lanticpostdump.com^
 ||lantmaar.cfd^
@@ -366740,7 +366901,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lausina.org^
 ||lausk.lchaimmeats.com^
 ||lausoudu.net^
-||lausteprofit.shop^
 ||laustouchoosup.net^
 ||lautaro.jaidogrescue.org^
 ||lauthana.net^
@@ -367119,6 +367279,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lazuliempall.com^
 ||lazumi.online^
 ||lazundero.shop^
+||lazvani-dorkelo-kemzari.pages.dev^
 ||lazvuro.shop^
 ||lazy-bar-casino.fr^
 ||lazy-barcasino.fr^
@@ -368646,7 +368807,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ledg.erlive.at^
 ||ledgarium-au.com^
 ||ledgarium-au.net^
-||ledgarium-au.site^
 ||ledgarix-it.com^
 ||ledgarix.shop^
 ||ledgeadmitted.com^
@@ -368697,6 +368857,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ledgerholm-platform.com^
 ||ledgerholm.live^
 ||ledgerholmai.live^
+||ledgerlive-ladgerlive.pages.dev^
 ||ledgerlive.cc^
 ||ledgerlive.fr^
 ||ledgerlive.io^
@@ -369640,6 +369801,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||leoncasino-online.fr^
 ||leoncasinoenligne.fr^
 ||leoncasinoleon.fr^
+||leone-store.shop^
 ||leone.codns.com^
 ||leoneaningtoldre.pro^
 ||leonida30003.softr.app^
@@ -370814,6 +370976,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lhbfirst.com^
 ||lhbhibkuchmnxw.com^
 ||lhbmn.brightonresort.com^
+||lhbpdcykrkemj.online^
 ||lhbqo.wingzone.com^
 ||lhbtpauskdxtcr.com^
 ||lhcivu.dekbed-discounter.nl^
@@ -372408,6 +372571,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||limpskin.com^
 ||limpsluhinga.cyou^
 ||limpyptomain.qpon^
+||limstorepl.com^
 ||limsurlier.com^
 ||limulusbenshi.cyou^
 ||limure.shop^
@@ -375169,7 +375333,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lirettano-dati.com^
 ||lirettano.pro^
 ||lirettanodati.pro^
-||lirettanodati.shop^
 ||lirgplfvwhbjd.space^
 ||lirioinvestezatrade.com^
 ||lirium.com.co^
@@ -376382,6 +376545,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ljxsmbbklv.data.adobedc.net^
 ||ljy2250.codns.com^
 ||ljyajgjvuv.com^
+||ljybndmqxfmzd.online^
 ||ljybpjbp.xyz^
 ||ljybybyerzoev.top^
 ||ljybybyerzreq.top^
@@ -388128,7 +388292,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||logickapidexxr.net^
 ||logickinrixfin.digital^
 ||logickionex-neo.com^
-||logickionexneo.com^
 ||logiclevora-2u-pro.pages.dev^
 ||logiclevora2u-app.pro^
 ||logiclevora2uplatform.com^
@@ -389190,7 +389353,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lolvargenix-ai-gb.com^
 ||lolvargenix-invst.club^
 ||lolvargenix.biz^
-||lolvargenix.blog^
 ||lolvargenix.live^
 ||lolvpz7kcf.data.adobedc.net^
 ||lolvsdota.cn^
@@ -389736,6 +389898,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lore.joalheria360.com.br^
 ||lore.loriele.com^
 ||loreal-paris-me.com^
+||lorealpl.shop^
 ||lorealwear.com^
 ||lorel.fr^
 ||lorelboson.cfd^
@@ -390326,6 +390489,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||loveglimmer.com^
 ||loveherbal.com^
 ||lovehub.life^
+||loveideaet.click^
 ||loveintension.com^
 ||loveinthetimeofcorona.biz^
 ||loveinthetimeofcoronastories.com^
@@ -391735,6 +391899,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lsteamcommunity.com^
 ||lstgddss.com^
 ||lstigc.luisaspagnoli.it^
+||lstimpwitezqs.site^
 ||lstk3.lohnsteuer-kompakt.de^
 ||lstkchbeoey.com^
 ||lstmoney.xyz^
@@ -391911,6 +392076,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ltoportal.me^
 ||ltowbcoyjcmsd.site^
 ||ltp96v3f1o77fn.cfd^
+||ltpaoglycxgbi.space^
 ||ltplanthire.com^
 ||ltpqsnu.biz^
 ||ltqfvqkazxmub.site^
@@ -392188,6 +392354,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||luciditycuddle.com^
 ||luciditymadeupfarfetched.com^
 ||lucidityvinefrequently.com^
+||lucidledgivoran.com^
 ||lucidlydiscretion.com^
 ||lucidlykidney.com^
 ||lucidlylibellous.com^
@@ -392199,6 +392366,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lucidrenditance.net^
 ||lucidtiger.com^
 ||lucidvaultorance.net^
+||lucidvestholdage.info^
 ||lucidvestholdage.vip^
 ||lucidwing.com^
 ||lucientech.com^
@@ -392598,7 +392766,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lucrativeemotionallypromised.com^
 ||lucravence-fr.live^
 ||lucravence.net^
-||lucravence.shop^
 ||lucravento.net^
 ||lucrenholm.net^
 ||lucreteanu.de^
@@ -393331,7 +393498,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lupa.eloe-health.com.br^
 ||lupang.no-ip.info^
 ||lupapizzeria.com^
-||lupawaiskra.top^
 ||lupecleaningservices.com^
 ||lupend.duckdns.org^
 ||lupendbackup.duckdns.org^
@@ -393959,6 +394125,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lvpsm.durobumps.com^
 ||lvpzpk.friendsdiaper.in^
 ||lvq3m854zb6mjk4ey9f7j8bitk2wjpxv4izrxp.cfd^
+||lvqfjnqwqgddh.website^
 ||lvqg.cn^
 ||lvqo.cn^
 ||lvqzracb-74725-hjge-dot-sso-secure-servr.appspot.com^
@@ -394350,6 +394517,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||lyceaelfhood.qpon^
 ||lyceascorce.top^
 ||lycee-douai-biotech.fr^
+||lycee-georges-brassens.fr^
 ||lycee-victor-lepine-normandie.fr^
 ||lyceebrequigny.fr^
 ||lyceedecornouaille.fr^
@@ -395347,6 +395515,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||m.cpr.io^
 ||m.cqbaitong.cn^
 ||m.cqytjzgc.com^
+||m.croftpink.com^
 ||m.crove.app^
 ||m.csypspcs.cn^
 ||m.ctsywy.com^
@@ -396806,6 +396975,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||m1crosoft.com^
 ||m1d.ru^
 ||m1e.net^
+||m1gbzlfpn4447ti4.rest^
 ||m1jm3nzf2.com^
 ||m1ll1c4n0.com^
 ||m1mgv3rpwd.data.adobedc.net^
@@ -397934,6 +398104,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||magacoinofficial.com^
 ||magalistore.com^
 ||magalu.org^
+||magaluprolexisprime.com^
 ||magalupromosvips.vercel.app^
 ||magaluu.com^
 ||magama-statictics.herokuapp.com^
@@ -397957,6 +398128,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||magasinstussyfrance.fr^
 ||magasscraggy.cfd^
 ||magat.it^
+||magav1-self.vercel.app^
 ||magaziles.com^
 ||magazineflushcolon.com^
 ||magazineluiza.cc^
@@ -400199,7 +400371,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||maneki-spin.fr^
 ||manekispin.fr^
 ||manekispincasino.fr^
-||manerix.org^
 ||maneroki.net^
 ||manesscrass.com^
 ||manetgauzily.life^
@@ -404807,6 +404978,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||marsiv.no-ip.biz^
 ||marslugs.com^
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||marson.footeo.com^
 ||marsoonexalterauresca.qpon^
 ||marspearelct.com^
@@ -412501,6 +412673,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mavuko.shop^
 ||mavureto.com^
 ||mavuwin.com^
+||mavvori-kervzani-rulmero.pages.dev^
 ||mavza.com^
 ||mavzren.shop^
 ||mavzuno.shop^
@@ -412715,6 +412888,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||maxreturn.cn^
 ||maxrilla.com^
 ||maxsecurityultimate.com^
+||maxsecurityvzla.com^
 ||maxseeding.vn^
 ||maxserving.com^
 ||maxsoft.cz^
@@ -413306,6 +413480,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mc0099.com^
 ||mc0pagg4ao.com^
 ||mc130.com^
+||mc2m3zygg19riy.cfd^
 ||mc2o133jkwu19fv9.net.fidor.de^
 ||mc333.cc^
 ||mc44.fr^
@@ -416014,6 +416189,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||megacasino1.fr^
 ||megaceme.xyz^
 ||megacinemaflix.com^
+||megacix.com^
 ||megaclite-analytics.experian.co.uk^
 ||megacot.com^
 ||megacounter.de^
@@ -417028,6 +417204,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||meowgadget.com^
 ||meowgals.com^
 ||meowlytics.bignutty.xyz^
+||meowmilks.rest^
 ||meowpushnot.com^
 ||meowster.net^
 ||meowthon.com^
@@ -417300,7 +417477,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||merittrading.com.ph^
 ||merittrinvorv224.com^
 ||meritumtrade.com^
-||meritundor.club^
 ||meritvainlydarn.com^
 ||meritvaultaris-ai.com^
 ||meritvaultarisai.live^
@@ -423916,6 +424092,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mfacebook.blogspot.com.cy^
 ||mfacebook.blogspot.rs^
 ||mfacebook.vn^
+||mfacebooks.com.vn^
 ||mfadsrvr.com^
 ||mfaec.cn^
 ||mfafexwjjgcxt.website^
@@ -426311,6 +426488,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mini2015.qq.com^
 ||miniapp-ad.bj.bcebos.com^
 ||miniapp-ad.cdn.bcebos.com^
+||miniapp-apm.sapa.co.id^
 ||miniapp.bilibili.com^
 ||miniapp.qiluyidian.mobi^
 ||miniast.com^
@@ -430791,6 +430969,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mobilnarecepta.pl^
 ||mobilnweb.com^
 ||mobiloid.ru^
+||mobiloza.com^
 ||mobilpanelci.com^
 ||mobilpop.com^
 ||mobilr.com^
@@ -431419,7 +431598,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mogmsaastslor.site^
 ||mognelsik-ai.net^
 ||mognelsik.com^
-||mognelsik.pro^
 ||mognweohbyfje.site^
 ||mogo-crypto.net^
 ||mogofockerdu94.chickenkiller.com^
@@ -431977,7 +432155,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mon.nveda.in^
 ||mon.octostitch.com^
 ||mon.pharmaintelligence.rs^
-||mon.sgsnssdk.com^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
 ||mon.tiktokv.eu.ttdns3.com^
@@ -432601,6 +432778,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mononiiucleotide.info^
 ||mononoteapp.firebaseio.com^
 ||monontoday.com^
+||mononymestuous.com^
 ||monopatikerdion.net^
 ||monoplay-casino.fr^
 ||monoplaycasino-fr.fr^
@@ -432630,7 +432808,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||monpretfortuneo.fr^
 ||monpriv.ru^
 ||monrelais-aide.fr^
-||monrenouvellement-assurances.com^
 ||monrocasino.fr^
 ||monroeconews.com^
 ||monroenynews.com^
@@ -432999,6 +433176,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||moonsade.com^
 ||moonsecure.sytes.net^
 ||moonshade.info^
+||moonshadersdownloader.com^
 ||moonshine.nieucabinetdoors.com^
 ||moonshinepartners.com^
 ||moonshot-vote.com^
@@ -433660,6 +433838,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||motallo.com^
 ||motamenitavu.info^
 ||motargm.com^
+||motaxmasklogin.gitbook.io^
 ||motazeever.com^
 ||motchill.com^
 ||motchillf.com^
@@ -434222,6 +434401,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||movingfwd.co^
 ||movinghealth.it.data.adobedc.net^
 ||moviquen.lovable.app^
+||movistar-app.pages.dev^
 ||movistarfusion.digital^
 ||movitop.info^
 ||movixmetrics.com^
@@ -434435,6 +434615,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mparivahan-chal1an.duckdns.org^
 ||mparivahan-challanlink.org^
 ||mparivahan-cngov.pages.dev^
+||mparivahan-india.netlify.app^
+||mparivahan-nextgen-m.org^
 ||mparivahan-nextgen.org^
 ||mparivahan-nxtgen.org^
 ||mparivahan.nextgenn.link^
@@ -434447,6 +434629,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mparivahanviewdash.digital^
 ||mparivahna.duckdns.org^
 ||mparivhanna.duckdns.org^
+||mpariwahan.duckdns.org^
 ||mparrain10.duckdns.org^
 ||mparticle.com^
 ||mparticle.map.fastly.net^
@@ -434890,6 +435073,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mqscplstcoppi.website^
 ||mqsicr.smiggle.co.uk^
 ||mqszaiyafukar.online^
+||mqtt-clickstream-prd.gojekapi.com^
 ||mqtt-gw.pushnotifs.com^
 ||mqtt-telemetry-prod.esper.cloud^
 ||mqtt.zhihu.com^
@@ -435820,6 +436004,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||msrbojniwlloa.online^
 ||msrehcmpeme.com^
 ||msrejection.com^
+||msrg1wh3k.com^
 ||msrigkqkdd.com^
 ||msrnwqmoqkzkn.online^
 ||msrole.com^
@@ -436357,6 +436542,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mtqnbowguf.com^
 ||mtqqni.toebox.com^
 ||mtquzzrykfbmcwhksulf.supabase.co^
+||mtqvekdmmbvge.space^
 ||mtqys.com^
 ||mtr.bio^
 ||mtr.ddns.mobi^
@@ -436519,6 +436705,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mtvnlatservices.com^
 ||mtvod.meituan.net^
 ||mtvp05j.com^
+||mtvxnxueggcks.website^
 ||mtwataveihajz.space^
 ||mtwdmk9ic.com^
 ||mtwer.plfcaty.xyz^
@@ -436546,7 +436733,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mtyciy.solebox.com^
 ||mtyjj.com^
 ||mtyo-tr.com^
-||mtyo.live^
 ||mtypitea.net^
 ||mtywhpvf.com^
 ||mtyxmamrsjxyr.space^
@@ -436644,6 +436830,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mubarhack.no-ip.biz^
 ||mubbibun.duckdns.org^
 ||mubbs.thedistro.net^
+||mubet.band^
 ||mubet.best^
 ||mubet.care^
 ||mubet.dev^
@@ -437349,6 +437536,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||murtdfsa.4dq.com^
 ||murthydigitals.com^
 ||muruga.isolate.video^
+||murvani-kelzelo-ravkumo.pages.dev^
 ||murvani.vip^
 ||murvjwucldspc.space^
 ||murvoxit-ai-fr.com^
@@ -437450,6 +437638,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||music4vets.nl^
 ||music611.com^
 ||musicaccess.com^
+||musicactivists.com^
 ||musical-faun-4a4831.netlify.app^
 ||musical-octo-robot-dptlf6z6tv2g.edgeone.dev^
 ||musicalbilateral.com^
@@ -439640,6 +439829,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mykkfjgkddfel.site^
 ||myknitting.j8inn1zektoe.com^
 ||mykohs.com^
+||mykronpeakai.com^
 ||mykyc.site^
 ||mykydlznkanfk.online^
 ||mykyvexis-primeai.com^
@@ -439785,7 +439975,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||mymvrc.org^
 ||mymy1.ddns.net^
 ||mymyads.net^
-||mymylgbs.com^
 ||mymymy.net^
 ||mymyxmra.ru^
 ||mynagor.com^
@@ -440068,6 +440257,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||myrio.work^
 ||myrnovika.com^
 ||myroaster.xyz^
+||myrogers-app-update.premieroilfields.com^
 ||myrogers-dashboard-signin.net^
 ||myroitracking.com^
 ||myroledance.com^
@@ -441470,6 +441660,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||n8zbm4t8ujr.6nzhw9kn5948ztnx2nlju.cfd^
 ||n906n29tm.com^
 ||n91hg.com^
+||n967-solbv-r2sdk-uh74-0t2fn6.pages.dev^
 ||n9kjrulfg9w.uy2h2i6m84cv495t4erlr.cfd^
 ||n9nedegrees.com^
 ||n9q6xn.rmm74xelm3r3wk1ckg8fkj84k8.cyou^
@@ -441819,6 +442010,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nail-list-fishing.com^
 ||nailadversary.com^
 ||nailbytes1.com^
+||nailcal.com^
 ||naileryhawaii.com^
 ||nailglamhub.com^
 ||nailheadopal.shop^
@@ -442253,7 +442445,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nanssss.ddns.net^
 ||nantahalanews.com^
 ||nantecranes.com^
-||nanteparge-ai.net^
 ||nanteparge-fr.com^
 ||nanteparge-fr.net^
 ||nanteparge.org^
@@ -442551,6 +442742,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||naragroup.net^
 ||naraina.org^
 ||narankaghantours.pk^
+||narastnica-ai.net^
 ||narastnica.org^
 ||naraxykese.info^
 ||narbit.com^
@@ -442609,6 +442801,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||narrativederidebrainless.com^
 ||narrow.azenergyforum.com^
 ||narrowad.org^
+||narrowdyes.com^
 ||narrowefficiency.com^
 ||narrowlychnic.cyou^
 ||narrowmaidroyal.com^
@@ -443350,6 +443543,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||navnow.xyz^
 ||navor.tech^
 ||navoria.de^
+||navpeopbrul.digital^
 ||navrcholu.cz^
 ||navsmart.info^
 ||navtaxsolutions.net^
@@ -444299,6 +444493,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nebawin.com^
 ||nebbiasale.xyz^
 ||nebbukagee.com^
+||nebbuksigmate.com^
 ||nebebewawy.info^
 ||nebelrad.de^
 ||nebelschatzstein.net^
@@ -444903,6 +445098,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||neoprofitai.com^
 ||neopush.io^
 ||neored.ai^
+||neorelise.org^
 ||neorpilotxu.site^
 ||neorpokeys.site^
 ||neorts.com^
@@ -445124,9 +445320,9 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nerds-down.com^
 ||nerdsborder.cfd^
 ||nerdworldcon.com^
+||nerdyflair.com^
 ||nerdynator-ai.com^
 ||nerdynator-v2pro.com^
-||nerdynatorv2.net^
 ||nerdynatorv2.pro^
 ||nerealitate.lv^
 ||nereida.odom.marver-coats.xyz^
@@ -445797,7 +445993,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nettoautoteile.de^
 ||nettocapitriva-it.live^
 ||nettocapitriva.live^
-||nettocapitriva.org^
 ||nettocapitrivatrade.com^
 ||nettock.com^
 ||nettoientploerterigheden.mardibras.com^
@@ -447674,7 +447869,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nexarc1service.kemin.com^
 ||nexarilvo.com^
 ||nexarpatrimance-ai.net^
-||nexarpatrimance-ch.com^
 ||nexarpatrimance.com^
 ||nexarpatrimance.live^
 ||nexat.co^
@@ -447915,6 +448109,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nextgebmparivahan-m8.net^
 ||nextgen-game.com^
 ||nextgen-mparivahan.pages.dev^
+||nextgen-pariwahan.pages.dev^
+||nextgen-vahan.pages.dev^
 ||nextgen.ch^
 ||nextgen.guardianapps.co.uk^
 ||nextgen4devtech.buzz^
@@ -450263,6 +450459,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nizf.com^
 ||nizjbxcunbuew.site^
 ||nizkwvaqczcxj.space^
+||nizkyjesenikzvon.top^
 ||nizle.shop^
 ||nizotchauffage.bilty.be^
 ||niztrmhx8t.data.adobedc.net^
@@ -451178,6 +451375,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nnfmhj.s3.us-east-005.backblazeb2.com^
 ||nnfsgifrvykng.website^
 ||nnfyxd.xyz^
+||nnfzcswbezosz.online^
 ||nngbfvlqkyunr.space^
 ||nngcumovmjsme.online^
 ||nngdtjuftbkzb.website^
@@ -451444,6 +451642,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nobius.org^
 ||nobixrebornvps.no-ip.biz^
 ||nobla.org^
+||noble-acunaleza.net^
 ||noble-coreviax-fr.com^
 ||noble-cuentaria.net^
 ||noble-cuentaria.org^
@@ -451544,7 +451743,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||noblevenmere.live^
 ||noblevermostead.net^
 ||noblevermothal.com^
-||noblevest.shop^
+||nobleyslaw.cfd^
 ||noblezinsvale.net^
 ||noblock.pro^
 ||noblok.com^
@@ -452384,12 +452583,12 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nordfinvel.net^
 ||nordfondium.com^
 ||nordfonds.org^
-||nordfossprime.org^
 ||nordhaus-handel.de^
 ||nordhavengpt-da.live^
 ||nordhavengpt.live^
 ||nordheimhausgmbh.myshopify.com^
 ||nordhelm-gpt.net^
+||nordhelmgpt.de^
 ||nordhelmgpt.digital^
 ||nordhelmgptapp.com^
 ||nordhelmgpttrade.com^
@@ -452868,7 +453067,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||norvenvaulttrade.com^
 ||norvesqa.com^
 ||norveta-continuity.lovable.app^
-||norvethorne.com^
 ||norvethorne.org^
 ||norvex24.pl^
 ||norvexaacrosspattern.icu^
@@ -452900,7 +453098,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||noryzacryptonai.net^
 ||noryzacryptonai.org^
 ||norzavemix.shop^
-||norzelo.vip^
 ||nos.nosepinpalace.com^
 ||nosawin.com^
 ||nosbodegas.cl^
@@ -453025,6 +453222,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||notconnected.sytes.net^
 ||notconscious.com^
 ||notcotal.com^
+||notcrotgria.digital^
 ||notcuttsgardencentres.com^
 ||notcv.com^
 ||notdyedfinance.com^
@@ -456334,6 +456532,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||nwmol.top^
 ||nwmontananews.com^
 ||nwmum.com^
+||nwncrugpxtrea.space^
 ||nwnewmexiconews.com^
 ||nwnjwmk98i77cb6rtpcjx.rest^
 ||nwnncnbipamso.website^
@@ -458555,6 +458754,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||obigcmtcsmfgu.online^
 ||obigre.ru^
 ||obihiro-mensesthe.com^
+||obiismsimaret.com^
 ||obikcee74ckqh5gre5tjnfbmp.cfd^
 ||obiknmm.icu^
 ||obilic.pravareklama.com^
@@ -459468,6 +459668,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||octolive.xyz^
 ||octomarket.com^
 ||octomerris.getforge.io^
+||octonalheureka.com^
 ||octonew.me^
 ||octonewjs.com^
 ||octopart-analytics.com^
@@ -460370,7 +460571,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oferta37983.click^
 ||oferta3847bs8a10.live^
 ||oferta390841.click^
-||oferta4019.shop^
 ||oferta413.sbs^
 ||oferta474925.top^
 ||oferta4920175402.com^
@@ -461266,7 +461466,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ogrodyusmiechu.pl^
 ||ogrootoaloamept.net^
 ||ogrovom.xyz^
-||ogrow.best^
 ||ogrrmasukq.com^
 ||ogrthuvfewfdcfri5euwg.com^
 ||ogsbfuagpzi.de^
@@ -461715,6 +461914,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oilyexcavatebulk.com^
 ||oilylimit.com^
 ||oilziugd1f.data.adobedc.net^
+||oim.doganltd.com.tr^
 ||oimagea1.ydstatic.com^
 ||oimagea2.ydstatic.com^
 ||oimagea3.ydstatic.com^
@@ -461816,6 +462016,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oitburlrsssrp.site^
 ||oitedrzhldluo.space^
 ||oitgf.motelmargarita.com^
+||oithamarine.com^
 ||oitihv.drinks.de^
 ||oitkbejnxrhxd.site^
 ||oitlook.co^
@@ -462238,6 +462439,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||okjnrulwil.in^
 ||okjrzejattkco.online^
 ||okjs.com^
+||okjsabsmaga.de^
 ||okjsxibwjxbj.org^
 ||okjykhaovizhu.site^
 ||okking.com^
@@ -463018,7 +463220,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||olx.pl-paycore-0934092394.bond^
 ||olx.pl-payu-order-7395291.biz.id^
 ||olx.pl-payu-order-7395291.my.id^
-||olx.pl-payu-order-7395292.bond^
 ||olx.pl-payu-order-7395292.cyou^
 ||olx.pl-payu-order-7395292.sbs^
 ||olx.plck72980.cyou^
@@ -464245,6 +464446,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||one-source.tax.thomsonreuters.com^
 ||one-time-offer.com^
 ||one-vv1757.com^
+||one-vv3702.com^
 ||one-web.app.link^
 ||one-workspace.matrix42.com^
 ||one.123counters.com^
@@ -466807,6 +467009,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||opmadpyqm.com^
 ||opmail.com^
 ||opmelec.com.cn^
+||opmkiawvyhtcr.space^
 ||opmmail.com^
 ||opmnstr.com^
 ||opmuudn.com^
@@ -467508,6 +467711,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oraclestrade.com^
 ||oracletechnology.arrow.com^
 ||oracletradingtrade.com^
+||oracletrix-au.live^
 ||oracletrix.digital^
 ||oracletrix.net^
 ||oracletrix.pro^
@@ -467984,6 +468188,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||orderlymall.pro^
 ||orderlyraw.pro^
 ||orderlyregister.pro^
+||orderlytwal.cfd^
 ||orderlyuponprecipitation.com^
 ||ordermc.com^
 ||ordermirae.com^
@@ -468073,7 +468278,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oreillypost.com^
 ||orejonpitwork.com^
 ||orelacime.net^
-||orelvandrix.blog^
 ||orelvandrix.click^
 ||orelvandrix.vip^
 ||orelvyncastriel.net^
@@ -468553,7 +468757,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ororadio.com.mx^
 ||ororealestatebali.com^
 ||orosbu.com^
-||orosimo-metochayra.com^
 ||orospureaxx.duckdns.org^
 ||orounounum.net^
 ||orourkestrategies.com^
@@ -469455,6 +469658,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||otakusphere.online^
 ||otakutee.com^
 ||otakutrafficpartners.bond^
+||otalgiaqintars.com^
 ||otalkkcdelhxi.website^
 ||otalktohershallilov.com^
 ||otanitires.com^
@@ -470834,6 +471038,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||outube.com^
 ||outvierpeteca.cyou^
 ||outvietalcky.cfd^
+||outwabecch.casa^
 ||outwakebinate.click^
 ||outwalkpeeling.cyou^
 ||outwar.com^
@@ -471275,6 +471480,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ovrelzandio.shop^
 ||ovrenta.vip^
 ||ovrentaris.net^
+||ovrentaris.vip^
 ||ovret.com^
 ||ovrfurhinjro.com^
 ||ovrise.com^
@@ -471389,7 +471595,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||owalalifea.shop^
 ||owalanetherlands.com^
 ||owalaofficialstore.com^
-||owalapolska.pl^
 ||owalapolskasklep.pl^
 ||owalas-france.fr^
 ||owalas.uk^
@@ -471933,7 +472138,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||oy.fazedtriers.com^
 ||oy26yg62epge4hxl.cyou^
 ||oy3iti2y8696xk2f.rest^
-||oy845845j.shop^
 ||oyagncfnrlmij.club^
 ||oyalbxdb.com^
 ||oyalmail.com^
@@ -474158,7 +474362,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||packagingsolutions.filamatic.com^
 ||packagingtimes.com^
 ||packagingyourtomorrow.internationalpaper.com^
-||packandpull.shop^
 ||packapp.net^
 ||packedbrick.com^
 ||packerta.com^
@@ -474380,6 +474583,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||page-serwis.vercel.app^
 ||page-stats.de^
 ||page-support-view.club^
+||page-timegtbv73.pages.dev^
 ||page.0ffer.eu^
 ||page.acldigital.com^
 ||page.acm.dzwww.com^
@@ -475479,6 +475683,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pamini.fr^
 ||pamiz.no-ip.biz^
 ||pamjatnik.com.ua^
+||pamkzcgyqvitl.space^
 ||pammed.net^
 ||pamoackoost.net^
 ||pamocprktiko24.today^
@@ -475934,6 +476139,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||panyinadiin.xyz^
 ||panymaute.com^
 ||panyofhisow.org^
+||panyongxu1002.github.io^
 ||panyruld.cfd^
 ||panzehir42.duckdns.org^
 ||panzersdardani.qpon^
@@ -477265,6 +477471,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||particuliers-bnpparibas.webspace.rocks^
 ||particuliers2.geg.fr^
 ||particuliersg.fr^
+||particumbre-ai.net^
 ||particumbre-ia.com^
 ||particumbre.net^
 ||partieseclipse.com^
@@ -480021,6 +480228,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pctip.co.kr^
 ||pctlwm.com^
 ||pctonics.com^
+||pctrally.click^
 ||pctrevoir.cyou^
 ||pctsrv.com^
 ||pctv.xyz^
@@ -480239,6 +480447,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pdgpnhkixqobm.online^
 ||pdgxtdughbeks.com^
 ||pdhalum64773.ipage.com^
+||pdhczgyipnutk.website^
 ||pdheo.thechocolateworkshop.co.uk^
 ||pdheuryopd.loan^
 ||pdhhmf.cn^
@@ -480985,6 +481194,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pehcp.chicagofirefc.com^
 ||pehkmy.edreams.pt^
 ||pehkui.com^
+||pehlevihulkier.click^
 ||pehlnisosyxpa.online^
 ||pehlvl.xyz^
 ||pehvwzyx.com^
@@ -481420,7 +481630,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||peomod.fr^
 ||peonagefoliary.cyou^
 ||peonspulsers.com^
-||peonxfio.shop^
 ||peonyfast.com^
 ||people-biz.com^
 ||people-group.su^
@@ -481792,6 +482001,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||perfswz.com^
 ||perfume.aromadilamore.com^
 ||perfume.nubiaessenciais.pt^
+||perfume.pl-saves.shop^
 ||perfumebonusspectacle.com^
 ||perfumeconscious.com^
 ||perfumed-development.com^
@@ -484033,6 +484243,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||phenomenaa.com^
 ||phenomenonwhilstsleek.com^
 ||phenomtrackapi-ir.phenompeople.com^
+||phenospapp.casa^
 ||phenotypebest.com^
 ||phentermine-online.iscool.nl^
 ||phentermine.1.p2l.info^
@@ -484486,6 +484697,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||phonemod.net^
 ||phonemus.net^
 ||phoneoptix.com^
+||phonepay.digital^
 ||phonepe-cashgift.com^
 ||phoneprivacycloud.com^
 ||phoneraisedconstituent.com^
@@ -484697,6 +484909,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||photomeshora.info^
 ||photon-ai-es.net^
 ||photonai.pro^
+||photonix-sigma.com^
 ||photonix-sigma.net^
 ||photonixgpt.com^
 ||photonixgptpro.com^
@@ -485807,6 +486020,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pil1.canfxprog.site^
 ||pila-dziedzictwo-2017-online.5v.pl^
 ||pilabu.ru^
+||pilaffhoers.com^
 ||pilaffskoniga.com^
 ||pilak-serin.tekcities.com^
 ||pilakacloud.online^
@@ -485876,6 +486090,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pilkarnovettrade.com^
 ||pilkarskikup.com^
 ||pilkarskisklep.com^
+||pillar-equitora.com^
 ||pillar-equitora.online^
 ||pillar-fortunmark.club^
 ||pillar-meridode.cfd^
@@ -486074,7 +486289,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pine.clk.click^
 ||pine.nervecentral.com^
 ||pine.wilkinsharley.com^
-||pineaccenftcart.shop^
 ||pineandpearlfilms.com^
 ||pineapple.afisha.london^
 ||pineapple.jammed.app^
@@ -486648,6 +486862,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pirniemagi.com^
 ||pirnn.hibobbie.com^
 ||pirnxbdjowuoi.online^
+||piroepunte.casa^
 ||pirogad.tophosting101.com^
 ||pirogfatcake.rest^
 ||piroghiusent.com^
@@ -486673,6 +486888,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pis-pasep.vercel.app^
 ||pis-tel-pcdn.youku.com^
 ||pis2ray.online^
+||pisachihelco.cyou^
 ||pisangcen.cfd^
 ||pisanie-tekstow.pl^
 ||pisano-api.vakifbank.com.tr^
@@ -488247,7 +488463,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pixels-api.byinti.com^
 ||pixels-cache.icelandair.com^
 ||pixels.afcdn.com^
-||pixels.ai^
 ||pixels.api.snagajob.com^
 ||pixels.argusplatform.com^
 ||pixels.asia^
@@ -488916,6 +489131,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pl-oferta7463271.click^
 ||pl-oferta746392178.shop^
 ||pl-oferta75305831.cfd^
+||pl-oferta819334.cfd^
 ||pl-oferta84bd74bx4f.click^
 ||pl-oferta857393593.cfd^
 ||pl-oferta85937583.cfd^
@@ -488982,7 +489198,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pl-platnosci647938128.cfd^
 ||pl-poctzasd.weebly.com^
 ||pl-podzialunek.sbs^
-||pl-portaldanych.net^
 ||pl-portalwirtualny.com^
 ||pl-portalwirtualny.help^
 ||pl-portalwirtualny.online^
@@ -489044,6 +489259,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pl.daszimmer.com^
 ||pl.deall.ns01.info^
 ||pl.deamsterdamsezomer.nl^
+||pl.dezignature.com^
 ||pl.dourfestival.eu^
 ||pl.easy-shop.eu^
 ||pl.edrrak.com^
@@ -489311,7 +489527,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||plainforgeatelier.bond^
 ||plaingwsh.stape.sh^
 ||plainhearthway.eu^
-||plainjade.info^
 ||plainlyhorizontally.com^
 ||plainmarkco.com^
 ||plainpatient.pro^
@@ -490821,6 +491036,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||playamocasino.fr^
 ||playamopartners.com^
 ||playanext.com^
+||playasuomisomner.cfd^
 ||playata.myvideo.de^
 ||playb52.co^
 ||playbacpress.fr^
@@ -491185,7 +491401,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||plc7owleb.tbllrej.com^
 ||plcalyfilm.over-blog.com^
 ||plccnq.curadellascarpa.it^
-||plcg.lat^
 ||plchldr.co^
 ||plcilv.com^
 ||plcjonyujoudf.online^
@@ -491196,10 +491411,10 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||plcobi-store.shop^
 ||plcpaukeovjtvwl.com^
 ||plcpdg.top^
+||plcpdx.top^
 ||plcrm.protolabs.com^
 ||plcrp.songtools.io^
 ||plcryvjdkzvnt.online^
-||plcvm.top^
 ||plcxocydjdfhe.space^
 ||plczro.21dressroom.com^
 ||pld108.truehost.cloud^
@@ -493855,7 +494070,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||polychromelabs.com^
 ||polycule.trade^
 ||polydarth.com^
-||polyedgeacademy.net^
 ||polyehdra.xyz^
 ||polyezra.no-ip.org^
 ||polyfilcorp.com^
@@ -494942,7 +495156,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||portal-gaming-token.web.app^
 ||portal-gaming-tokens.pages.dev^
 ||portal-gaming.pages.dev^
-||portal-guest-arrival.com^
 ||portal-informacyjny.pl^
 ||portal-liv-e-ap-p-ledger.typedream.app^
 ||portal-logestablish.web.app^
@@ -495446,6 +495659,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||postal-rprox.ticombo.com^
 ||postalfranticallyfriendship.com^
 ||postalmapquell.com^
+||postalservlce02.vercel.app^
 ||postalusersneatly.com^
 ||postamixe.firebaseapp.com^
 ||postaoz.xyz^
@@ -497782,6 +497996,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||premiumredir.ru^
 ||premiumreferencement.com^
 ||premiumscholorships.info^
+||premiumserviceds.xyz^
 ||premiumsgift.com^
 ||premiumstats.xyz^
 ||premiumstyleoutlet.shop^
@@ -498080,7 +498295,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||prestigetradingpartners.com^
 ||prestigevarvex-software-com.pages.dev^
 ||prestigevarvex-software.com^
-||prestigioluxvia.org^
 ||prestigiomarketdex.live^
 ||prestigiomarketdex.shop^
 ||prestigionivel.pro^
@@ -498930,6 +499144,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||prismaticcommerce.com^
 ||prismatienda.com^
 ||prismatix-danmark.info^
+||prismatixdanmark.live^
 ||prismatixnorge.com^
 ||prismavaulor.net^
 ||prismaxpert.com^
@@ -499412,6 +499627,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pro-collab.land^
 ||pro-containers.de^
 ||pro-dgfip.fr^
+||pro-dynacluster.bankbsi.co.id^
 ||pro-engcoinbase.wixstudio.com^
 ||pro-essay-writer.com^
 ||pro-ethiopia.at.ply.gg^
@@ -500556,7 +500772,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||profitti-kivo.shop^
 ||profittikivo.de^
 ||profittrader.net^
-||profittrailpro.com^
 ||profittreasurehub.com^
 ||profitula.ru^
 ||profituniversal.net^
@@ -500683,7 +500898,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||programultrahealth.com^
 ||programwrest.com^
 ||programyfb.blogspot.com^
-||programytall.info^
 ||prographiciko.site^
 ||progreenexperts.com^
 ||progreengroup.com^
@@ -500860,6 +501074,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||prolatecyclus.com^
 ||proleafstabl.top^
 ||prolebenklinik-igls.at^
+||prolesolfe.casa^
 ||proletarssiats.info^
 ||prolicensekeys.com^
 ||prolificdoerconcur.com^
@@ -501352,7 +501567,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||propellerpops.com^
 ||propellets.pro^
 ||propelllerads.com^
-||propellordigital.com^
 ||propelplus.com^
 ||propelstortiecrut.cyou^
 ||propeltuition.com^
@@ -501617,6 +501831,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||protally.net^
 ||protate.live^
 ||protawe.com^
+||proteajournal.digital^
 ||proteaser.com^
 ||proteavoices.com^
 ||protecca.com^
@@ -502256,7 +502471,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pruertpexofjf.online^
 ||prufenzo.xyz^
 ||prugallo.com^
-||prugngueff.casa^
 ||prugrr.sens-original.com^
 ||prugskh.com^
 ||prugskh.net^
@@ -502361,7 +502575,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||prywanm8549j.casa^
 ||prywatne-fotki.mywebcommunity.org^
 ||prywatne0953474.help^
-||prywatne7239.shop^
 ||pryzandor.net^
 ||pryzmads.com^
 ||pryzmal.live^
@@ -504192,6 +504405,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pub-7867d0b9a2a24aa2bafb0c76e883f1ec.r2.dev^
 ||pub-78a157eef3cc48e6abcb4fc2a7c58803.r2.dev^
 ||pub-7925195c95074105b4e34a03fa21cacc.r2.dev^
+||pub-7944ea41f57d4a69abc0e648a57661d6.r2.dev^
 ||pub-795017edffc44be281e5dcc5c9c88990.r2.dev^
 ||pub-796d48baa1a740dd8ec5bd65c8eddd1f.r2.dev^
 ||pub-796ea05ad21641f5ae9830fd97972aba.r2.dev^
@@ -504621,7 +504835,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pub-c9f0444b6f604c8d8f64366bb87d456d.r2.dev^
 ||pub-ca01b8d361b540ce8256226365665de0.r2.dev^
 ||pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev^
-||pub-ca1fcefcd58f4e90af1cf4de9179bd49.r2.dev^
 ||pub-ca4cde49b1744ac19c998493451618ac.r2.dev^
 ||pub-ca632b5436f14101ab1bed023c486457.r2.dev^
 ||pub-cadbde9aa9b04c0594fde2abd3695920.r2.dev^
@@ -505572,6 +505785,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pulixefurelazu.life^
 ||pulkren.shop^
 ||pull-3045.kxcdn.com^
+||pull-col-roule.fr^
 ||pull.mitv.pandora.xiaomi.com^
 ||pull.ninebox.cn^
 ||pull.push.sogou.com^
@@ -505967,7 +506181,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pumpedpurpose.com^
 ||pumpenprofi365.com^
 ||pumpfans.com^
-||pumpfun-ai.com^
 ||pumpfun-claimnow.web.app^
 ||pumpfunairdrop.live^
 ||pumpfunbot.app^
@@ -506213,6 +506426,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||purc.warrington.ufl.edu^
 ||purcartz.com^
 ||purcastigent.com^
+||purcastigent.shop^
 ||purchase-order-inv7938.s3.us-east-2.amazonaws.com^
 ||purchase-support-system-test.work^
 ||purchase.centrobill.com^
@@ -507673,6 +507887,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pxpmnthwmqzcf.site^
 ||pxpxauecpdbfj.website^
 ||pxpztfrsrjlxz.space^
+||pxqunwllxantc.website^
 ||pxqxbkqcohsy.com^
 ||pxrbnf.icu^
 ||pxre2nlwdr.data.adobedc.net^
@@ -507792,6 +508007,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||pyirw.xyz^
 ||pyithon.com^
 ||pyiukciljqkpc.space^
+||pyjamas-femme.fr^
 ||pyjamas-homme.fr^
 ||pyjamasweated.com^
 ||pyjdzoawcvxel.site^
@@ -508403,7 +508619,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qaap0qaap.framer.ai^
 ||qaapp.cardbaazi.com^
 ||qaapp.forever21.com^
-||qaazuresky.shop^
 ||qab.hextom.com^
 ||qab0m5irus.com^
 ||qabankofamerica.benefitcentre.com^
@@ -509382,6 +509597,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qevseeymcpxby.click^
 ||qevzory7trade.com^
 ||qewa33a.com^
+||qewhaplffinrq.website^
 ||qewisoti.com^
 ||qewlqw.paston.es^
 ||qewwklewkaaw.top^
@@ -509817,6 +510033,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qhnadjmytpdcr.xyz^
 ||qhnan.swagbowling.com^
 ||qhnbqrpobwplq.online^
+||qhnbtyffzkoiq.site^
 ||qhngmav.com^
 ||qhnhi.bulkbookstore.com^
 ||qhnofuugamred.store^
@@ -510187,7 +510404,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qivorand73.life^
 ||qivsvu.creedboutique.com^
 ||qivtrggeannmy.site^
-||qivyyxx-arenadocarenadocarenadocarenadocarenadoc-arenadoc.click^
 ||qivzelu.shop^
 ||qivzoruntrade.com^
 ||qivzzjzsutlwk.site^
@@ -510393,6 +510609,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qkg7yplpfo.com^
 ||qkglxhmckduqt.website^
 ||qkgoahutyimrf.site^
+||qkhesdayvjvtv.website^
 ||qkhhjm.autoscout24.nl^
 ||qkhjkrloaamgb.site^
 ||qkhvongctffugm.com^
@@ -510997,7 +511214,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qojeoccuereut.space^
 ||qojhc.unique-vintage.com^
 ||qojise.pro^
-||qojscxmy.shop^
 ||qojseyonoj.com^
 ||qokayl.com^
 ||qokesjxpbds.com^
@@ -511385,6 +511601,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||qqfzedopftitm.website^
 ||qqgdboaq.com^
 ||qqgfubewassi.com^
+||qqgjrcxfwgsyk.online^
 ||qqgjvgudcntvw.online^
 ||qqgnjlnakdhjw.site^
 ||qqgqkfjvxlejs.site^
@@ -512399,8 +512616,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||quantexai.click^
 ||quantexatrade.com^
 ||quantexaustralia-invst.com^
-||quantexaustralia.click^
-||quantexaustralia.com^
 ||quantexaustralia.digital^
 ||quantexaustralia.live^
 ||quantexaustralia.net^
@@ -512564,7 +512779,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||quantum-ai-brazil.com^
 ||quantum-ai-japan.com^
 ||quantum-ai-netherland.com^
-||quantum-ai-platform.cc^
 ||quantum-ai-solution.digital^
 ||quantum-ai-solution.pro^
 ||quantum-ai-spain.com^
@@ -513287,7 +513501,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||quickcasauto.com^
 ||quickcash-system.com^
 ||quickcashmatch.com^
-||quickchain.info^
 ||quickcheck-pay.com^
 ||quickcheckx.github.io^
 ||quickchess.fr^
@@ -515869,6 +516082,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||racco450.square.site^
 ||raccogliereilconsenso.com^
 ||raccoon.alexanderssonlaw.com^
+||raccoon.gojekapi.com^
 ||raccoon.jaronheard.com^
 ||raccooncorders.click^
 ||raccoonrain.com^
@@ -516181,6 +516395,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||radleyhome.com^
 ||radleylondon.com.data.adobedc.net^
 ||radliebeshop.de^
+||radlmctbxhkgy.space^
 ||radminvpn.org^
 ||radnupi.shop^
 ||radoelix.blog^
@@ -516799,7 +517014,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ramgo.com^
 ||rami19.no-ip.biz^
 ||ramidarrk.no-ip.biz^
-||ramierunner.shop^
 ||ramirex.ro^
 ||ramirezllc.com^
 ||ramismguarabu.qpon^
@@ -517697,7 +517911,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ravalads.com^
 ||ravalamin.com^
 ||ravalizia-it.net^
-||ravalizio-ai.net^
 ||ravalizio-digital.pages.dev^
 ||ravalizio-fr.live^
 ||ravalizio-it.live^
@@ -517984,6 +518197,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||razedcasino.fr^
 ||razeebisons.com^
 ||razegimbal.help^
+||razenoxvault.net^
 ||razer.com.pl^
 ||razerbets.com^
 ||razernwin.no-ip.org^
@@ -520263,6 +520477,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||red-shopping.com^
 ||red-studios.com^
 ||red-swimming.com^
+||red-term-7975.doralynnheathbafzo-dd6.workers.dev^
 ||red-track.xyz^
 ||red-wish-spray.com^
 ||red.al-failakawi.com^
@@ -521784,7 +521999,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||regimehabitwarfare.com^
 ||regimentchat.com^
 ||regina-hotel-vienna.h-rez.com^
-||reginadonna.com^
 ||reginaldchan.net^
 ||reginasinlet.click^
 ||regio-patrimenca.com^
@@ -522063,7 +522277,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rehingewhirret.help^
 ||rehinhhgecadaverine.info^
 ||rehinlesim-tr.com^
-||rehinlesim-tr.pro^
 ||rehinlesim.info^
 ||rehinlesim.live^
 ||rehinlesim.site^
@@ -522110,6 +522323,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||reifkogel24.de^
 ||reiftauschsparnis.net^
 ||reifwertung.com^
+||reifwertung.org^
 ||reigerkapitborg.live^
 ||reigerkapitborg.net^
 ||reignfans.com^
@@ -523603,6 +523817,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||reoiledguhr.shop^
 ||reoilgarbler.cfd^
 ||reoilsskinny.cfd^
+||reolixio-ai.com^
 ||reomittold.com^
 ||reon.club^
 ||reon590.github.io^
@@ -524421,6 +524636,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||reservaplatform.pro^
 ||reservati.digital^
 ||reservation-facile.fr^
+||reservation.portal-guest-arrival.com^
 ||reservation35.top^
 ||reservation36-booking.com^
 ||reservationbouygues.fr^
@@ -525560,6 +525776,12 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rev4rtb.com^
 ||revadstrk.com^
 ||revalidate-credentials-a2d6.s3344.workers.dev^
+||revalidation-bonafide-4587.s2485104.workers.dev^
+||revalidation-dignitas-5ba8.s2485104.workers.dev^
+||revalidation-emblem-e16b.s2485104.workers.dev^
+||revalidation-palimpsest-d666.s2485104.workers.dev^
+||revalidation-rubric-cc88.s2485104.workers.dev^
+||revalidation-scriptorium-2423.s2485104.workers.dev^
 ||revaloninvest.de^
 ||revaloninvest.live^
 ||revals.net^
@@ -525678,6 +525900,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||reverent-yalow-e35ac8.netlify.app^
 ||reverents.xyz^
 ||reveresbilsted.qpon^
+||reverinvil.casa^
 ||reverse-proxy.prod.marso.ai^
 ||reverse-proxy.st3.codes^
 ||reverse-wear.com^
@@ -526001,7 +526224,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||revolving-type.com^
 ||revolvingemergency.com^
 ||revomarkt.com^
-||revondacbaldwin.shop^
 ||revopush.com^
 ||revotas.com^
 ||revotedtinting.cyou^
@@ -526139,7 +526361,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rewqnos1.duckdns.org^
 ||rewrap.com^
 ||rewrapssmeary.com^
-||rewrdof5.shop^
 ||rewrer.ddns.net^
 ||rewritebailhaste.com^
 ||rewriteshamerefuge.com^
@@ -526215,6 +526436,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||reyormis.site^
 ||reypelis.tv^
 ||reyqzwgcxdcdh.website^
+||reystoteio.org^
 ||reyswrloef.xyz^
 ||reytata.ru^
 ||reytcc.com^
@@ -527639,7 +527861,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rikmodnelse-ai.net^
 ||rikmodnelse-no.net^
 ||rikmodnelse.net^
-||rikmodnelse.org^
 ||rikmomo.co^
 ||rikmomo.me^
 ||rikobot.xyz^
@@ -528214,7 +528435,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rivellunpower.cyou^
 ||riven-trust.company^
 ||riven-trust.live^
-||riven-trust.my^
 ||riven3.online^
 ||rivenditori.aruba.it^
 ||rivenhalls.com^
@@ -528323,6 +528543,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rivolfasce.store^
 ||rivolizia.com^
 ||rivona-valsartan.com^
+||rivoncalessov.club^
 ||rivoncalessovsoftware.shop^
 ||rivonexisa-tech.com^
 ||rivonexisapro-digital.pages.dev^
@@ -528562,6 +528783,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rjwhuxgjjm.com^
 ||rjwljrf.xyz^
 ||rjwm.com^
+||rjwoixoktqzsb.online^
 ||rjwotofyxoszk.com^
 ||rjwwqkrmymmek.top^
 ||rjwwqkwzkvayq.top^
@@ -529027,6 +529249,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rmp.rakuten.com^
 ||rmp4.destinia.uy^
 ||rmpad.imtt.qq.com^
+||rmpanhmhsznnt.online^
 ||rmpaplceikdml.com^
 ||rmprtadhgpbnm.website^
 ||rmputwrbacfrf.com^
@@ -529570,6 +529793,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||roblox.com.mu^
 ||roblox.com.nl^
 ||roblox.com.pr^
+||roblox.com.ps^
 ||roblox.com.pt^
 ||roblox.com.se^
 ||roblox.com.so^
@@ -530093,7 +530317,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rogersbonus.com^
 ||rogerscommunicationspartnership.data.adobedc.net^
 ||rogerscorp.org^
-||rogersmedia.com^
 ||rogerssportsandmedia.com^
 ||roggledanaid.help^
 ||roghtmf.weebly.com^
@@ -530652,7 +530875,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ronthebusnut.com^
 ||rontis.de^
 ||rontrixai.click^
-||rontrixai.net^
 ||ronviq.click^
 ||ronycasino.fr^
 ||ronyonswastabl.rest^
@@ -533723,7 +533945,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rtcmobile.com^
 ||rtcnihqoywdil.online^
 ||rtcode.com^
-||rtcxzso.bond^
 ||rtda.cn^
 ||rtdb.tenfold.com^
 ||rtdgdfdfehzrv.space^
@@ -534950,7 +535171,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rumblepestsolutions.com^
 ||rumblerloiasis.com^
 ||rumblyjouking.store^
-||rumbo-claro.com^
 ||rumbo-fundorix-pro.com^
 ||rumbo-rendecia.live^
 ||rumbocorevia.digital^
@@ -535599,6 +535819,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ruwookri.xyz^
 ||ruworld.com^
 ||ruwxnw.wyconcosmetics.com^
+||ruxakdahsth.in^
 ||ruxavild-es.live^
 ||ruxavild-official.net^
 ||ruxavild-official.org^
@@ -536435,7 +536656,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||rylamiholywacys.info^
 ||rylemanfinelit.net^
 ||rylestead.biz^
-||rylestead.com^
 ||rylesteadfinance.net^
 ||rylhghmjrsgb.com^
 ||rylko-casualshoes.shop^
@@ -536591,7 +536811,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ryvqkjfsnmrya.com^
 ||ryvvzl.icu^
 ||rywlnwjqyurzo.site^
-||rywna4712899.shop^
 ||rywnvzd.cn^
 ||rywoments.info^
 ||rywowii.com^
@@ -539622,7 +539841,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sablevermogrove.online^
 ||sablevermohold.com^
 ||sableviolet.com^
-||sableworthancery-ai.com^
 ||sablycandide.click^
 ||sablymuscot.cyou^
 ||sabobic.go-static.info^
@@ -539701,6 +539919,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sachitchaudhary.com.np^
 ||sachmomy.cloudns.ph^
 ||sachnendoc.com^
+||sachronicle-online.site^
 ||sachsenlotto.de^
 ||sachsenpelletgmbh.de^
 ||saciandupes.com^
@@ -540044,6 +540263,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||safalindustries.com^
 ||safaqlmum.in^
 ||safar24.fr^
+||safari-immobilier.com^
 ||safariarmy.com^
 ||safaricom-capital-tech.pro^
 ||safaricomcapital.com^
@@ -540136,7 +540356,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||safefinvics-fr.live^
 ||safefinvics.digital^
 ||safefinvics.org^
-||safefinvics.win^
 ||safefinvicssystem.digital^
 ||safefinvicstrade.com^
 ||safeframe.googlesyndication.com^
@@ -540713,7 +540932,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||saldokapitore-it.live^
 ||saldokapitore.digital^
 ||saldonario.com^
-||saldonario.shop^
 ||saldov.club^
 ||saldowka-click.pages.dev^
 ||saldowka-nl.live^
@@ -541786,6 +542004,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sancmi.bookspot.nl^
 ||sancontr.com^
 ||sanconusa.com^
+||sanctabecrushblatter.cfd^
 ||sanctaedurance.cyou^
 ||sanctifycool.com^
 ||sanctifyracesleech.com^
@@ -541795,6 +542014,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sanctuaryhome.shop^
 ||sancydubai.com^
 ||sand-island-art.com^
+||sandale-compensee.fr^
 ||sandales-enfant.fr^
 ||sandalo.shop^
 ||sandalon.com^
@@ -542876,7 +543096,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||saurclients.fr^
 ||saurelsseventh.qpon^
 ||saurenance-ai.live^
-||saurenance-ai.net^
 ||saurenance.net^
 ||sauroajy.net^
 ||sauron.durable.com^
@@ -543092,7 +543311,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||saway-newwinterarrivalspl.shop^
 ||saway-online.shop^
 ||saway-pl-tallboots.shop^
-||saway-shoe.co^
 ||saway-specialoffer.shop^
 ||saway-tallboots.shop^
 ||saway.mervio.sbs^
@@ -544726,6 +544944,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||scoop.it^
 ||scoopbird.com^
 ||scooperardella.cfd^
+||scooperkrater.com^
 ||scooperprio.digital^
 ||scooptek.com^
 ||scoorpion.com^
@@ -545718,6 +545937,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sdjvbsjbvas.com^
 ||sdjxnisnlfuah.website^
 ||sdk-*.moengage.com^
+||sdk-01.data.alfagift.id^
 ||sdk-02.moengage.com^
 ||sdk-03-secondary.moengage.com^
 ||sdk-03.moengage.com^
@@ -545938,6 +546158,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sdksp6.video.qq.com^
 ||sdktm.w.inmobi.cn^
 ||sdktmp.hubcloud.com.cn^
+||sdktracking.seabank.co.id^
 ||sdkty.tradeonlyplumbing.co.uk^
 ||sdkurbvcnpklv.online^
 ||sdkv1.dataexplore.cc^
@@ -546590,6 +546811,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||seatslaurelblemish.com^
 ||seatsmoke.com^
 ||seatsrehearseinitial.com^
+||seattle-university.video^
 ||seattle.gov-wanh.help^
 ||seattlecitywire.com^
 ||seattleroadsideassistance.com^
@@ -547980,7 +548202,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||security-lq.snssdk.com^
 ||security-meta.pages.app.br^
 ||security-myaccount.servehttp.com^
-||security-notice.vercel.app^
 ||security-ocsp.com^
 ||security-owasp-kit.surge.sh^
 ||security-page-community-standards.blogspot.co.nz^
@@ -548536,6 +548757,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||segurosdelfos.cl^
 ||seguroskamaledoxy.com^
 ||segurotradex-gpt.live^
+||segurotradex-gpt.org^
 ||segurotradexgpt-digital.pages.dev^
 ||segurotradexgptai.live^
 ||segurotradexgpttrade.com^
@@ -549741,6 +549963,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sentry-mobile.prod.ya.magnit.ru^
 ||sentry-monitor-new.zdmimg.com^
 ||sentry-monitoring.trafficmanager.net^
+||sentry-mss.ochapos.com^
 ||sentry-new.dsers.com^
 ||sentry-new.ffinpay.ru^
 ||sentry-new.freshmind.pl^
@@ -552260,6 +552483,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||serenityshieldio-snapshot.vercel.app^
 ||serenk.com^
 ||serenky.ru^
+||sereno-medrencia.top^
 ||serenoalpha-gpt.org^
 ||serenoalphagpt.net^
 ||serenoalphagpt.org^
@@ -559057,7 +559281,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||serwis-mbank-bezpieczny.com^
 ||serwis-news.you2.pl^
 ||serwis-o2.netlify.app^
-||serwis-onet.neocities.org^
 ||serwis-wp.netlify.app^
 ||serwis.kb.help^
 ||serwis.you2.pl^
@@ -566987,7 +567210,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sgtwilko.f9.co.uk^
 ||sgua.jp^
 ||sguac.com^
-||sguardo-rendione.org^
 ||sguardorendione.live^
 ||sguartorentione-com.pages.dev^
 ||sguartorentione.com^
@@ -567959,7 +568181,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shares.api.awe.sm^
 ||sharesceral.uno^
 ||sharesdk.cn^
-||sharesee.info^
 ||sharesharemail.net^
 ||sharesies-dataplane.rudderstack.com^
 ||sharesom.com^
@@ -567988,6 +568209,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sharing-is-caring.info^
 ||sharing.kptncook.com^
 ||sharing.theblacklistedapp.com^
+||sharingdisini.com^
 ||sharingsilence.com^
 ||sharirarichesmoghan.cfd^
 ||sharjeno.xyz^
@@ -568260,6 +568482,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sheep.tomfyfe.com^
 ||sheep.vaxstandby.com^
 ||sheepbot.no-ip.biz^
+||sheepfinical.com^
 ||sheepheath.me^
 ||sheepiedog.com^
 ||sheepkillers.com^
@@ -568571,7 +568794,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shickerstructiiuration.info^
 ||shidaiheima.ltd^
 ||shidailw.com^
-||shidaoyinzuo.com^
 ||shidareyanagi.com^
 ||shidazuqiuappwangzhan.com^
 ||shidel.atkhayar.com^
@@ -568618,6 +568840,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shift.gerhodd.com^
 ||shift.oferty-kredytowe.pl^
 ||shift100-amrix.com^
+||shift100amrix.com^
 ||shift2ucodrix-de.live^
 ||shift2ucodrix.com^
 ||shift2ucodrix.live^
@@ -568643,7 +568866,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shiftmaxaltprosoftware.com^
 ||shiftnews.com^
 ||shiftotter.com^
-||shiftprofitex-ai.com^
 ||shiftprofitex-platform-com.pages.dev^
 ||shiftprofitex.live^
 ||shiftrro.com^
@@ -569758,7 +569980,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shopintime.com^
 ||shopinviskk.com^
 ||shopipaynzird.com^
-||shopiris.shop^
 ||shopiscare.shop^
 ||shopislads.shop^
 ||shopisstable.shop^
@@ -570713,7 +570934,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||shutternsbe.info^
 ||shutterstock.inq.com^
 ||shuttle.bayescom.com^
-||shuttleinvest.co.za^
 ||shuttlelikingcabinet.com^
 ||shuttleprivileged.com^
 ||shutupkristin.com^
@@ -571334,7 +571554,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||signalartists.com^
 ||signalatarax-pip.click^
 ||signalataraypip.com^
-||signalavapronx-shop.pages.dev^
 ||signalavapronx.live^
 ||signalayer.com^
 ||signalbeneathcanvas.digital^
@@ -571834,7 +572053,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||silverqueenrewards.com^
 ||silverqueenrewardss.com^
 ||silverqueentreasm.com^
-||silverrendmere.space^
 ||silverscreen.cc^
 ||silversex.com^
 ||silverstargarage.webredirect.org^
@@ -572552,6 +572770,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||siouxlandchamber.com^
 ||siozsbrddxofg.online^
 ||sip2.notifysrv.com^
+||sip3.live^
 ||sipapals.servehalflife.com^
 ||siparadigm-covid19.com^
 ||siparisler.github.io^
@@ -573158,7 +573377,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sixdespise.com^
 ||sixdigitalexchange.com^
 ||sixekzord-ai.live^
-||sixekzord-ai.net^
 ||sixekzord.click^
 ||sixekzord.live^
 ||sixekzordai.live^
@@ -573742,6 +573960,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||skeptiks.no-ip.biz^
 ||skeptive.com^
 ||skernelvarn.com^
+||skesnapshu.digital^
 ||sketbhang.guru^
 ||sketch.angel.com^
 ||sketchdroughtregional.com^
@@ -574034,6 +574253,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||skitsmisdid.cyou^
 ||skivesdaggles.com^
 ||skivingmessage.com^
+||skiwearexplant.com^
 ||skiwiesbelinda.help^
 ||skizu.canvasonsale.com^
 ||skjdhfjasdhk.shop^
@@ -574546,6 +574766,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||skyvideo1.ru^
 ||skyviewonlineltd.com^
 ||skywardlentrix-app.com^
+||skywarisch.casa^
 ||skywavelogistics.com^
 ||skywaverocs.space^
 ||skyway.capital^
@@ -574958,7 +575179,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||slide-axid.live^
 ||slide.howardnapper.co.uk^
 ||slide200imovax.net^
-||slidealoxiark-ai.net^
 ||slidealoxiark-es.com^
 ||slideapp.digital^
 ||slidearkaloxi-es.live^
@@ -575806,7 +576026,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||smarketingcloud.com^
 ||smarketmastersworld.com^
 ||smarkets.com^
-||smart-758651.rest^
 ||smart-789.image.mucang.cn^
 ||smart-789.kakamobi.cn^
 ||smart-95372.cfd^
@@ -575864,9 +576083,9 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||smart-tv.cn^
 ||smart-vue-7.net.mydays.de^
 ||smart-way2.com.cn^
-||smart-wealth-network.com^
 ||smart-widget-assets.ekomiapps.de^
 ||smart-wp.com^
+||smart-zakupy-24h.sbs^
 ||smart.789.image.mucang.cn^
 ||smart.allocine.fr
 ||smart.allocine.fr^
@@ -575901,8 +576120,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||smart46.lplnow.com^
 ||smart4ads.com^
 ||smart62.lplnow.com^
-||smart9432823813734.shop^
-||smart94381239.shop^
 ||smart98.lplnow.com^
 ||smartac.goasrv.com^
 ||smartaccess.biz^
@@ -576364,6 +576581,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||smenqskfmpfxnb.bid^
 ||smentbrads.info^
 ||smeofmam.com^
+||smervyblueish.cyou^
 ||smervyfenks.com^
 ||smesno.bplaced.net^
 ||smess.ruggable.co.uk^
@@ -582218,6 +582436,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||snap-pixel.onrender.com^
 ||snap-plus-offre.fr^
 ||snap-sell.de^
+||snap-web-raccoon.gojekapi.com^
 ||snap.cba.pl^
 ||snap.com^
 ||snap.licdn.com^
@@ -582276,7 +582495,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||snapfooted.com^
 ||snapgiant.com^
 ||snapherplexhub-soft-com.pages.dev^
-||snapherplexhub-soft-cyou.pages.dev^
 ||snapherplexhub-soft.com^
 ||snapherplexhub.pro^
 ||snapikhorplaxpro.net^
@@ -582538,6 +582756,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||snigsskopets.cfd^
 ||sniiwbgyrsnbd.site^
 ||snik.alanyagrill.xyz^
+||snilmbgcsukmq.online^
 ||snine.online^
 ||snip.answers.com^
 ||snip.ly^
@@ -583108,7 +583327,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sobriamedrialbor.live^
 ||sobrilleverandoridanmark.wordpress.com^
 ||sobrio-cuotencia.org^
-||sobrio-cuotencia.vip^
+||sobriocuotencia.biz^
 ||soc-gr.cmccybersecurity.com^
 ||soc88.com^
 ||soc99.com^
@@ -583800,6 +584019,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sogexoman.in^
 ||soggeddui.cfd^
 ||soggedtiraz.cyou^
+||sogghantro.casa^
 ||soggilynolo.com^
 ||soggmkvgajgfp.online^
 ||soggy-committee.pro^
@@ -583989,6 +584209,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sol28.com^
 ||sol86.com^
 ||sola-interactive.com^
+||sola-nexai.site^
 ||sola-q.web.app^
 ||sola55.online^
 ||solacedwergild.digital^
@@ -584345,6 +584566,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||solidresources.com^
 ||solidseovps.com^
 ||solidshields.net^
+||solidstopb.casa^
 ||solidsub.com^
 ||solidtogood.github.io^
 ||solidumhub.com^
@@ -584425,6 +584647,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||solocpm.com^
 ||solod.bounceme.net^
 ||solodar.ru^
+||solodeu.click^
 ||solodolo.no-ip.biz^
 ||soloedscape.com^
 ||solofa.de^
@@ -584681,7 +584904,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||solutionscore.com^
 ||solutionsemissionsimplifiee.com^
 ||solutionsglobales.com^
-||solutionsglobales.org^
 ||solutionshindsight.net^
 ||solutionsin103.net^
 ||solutionsindicancia.com.br^
@@ -584718,7 +584940,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||solveblemten.com^
 ||solvebots.com^
 ||solvecto-ai.live^
-||solvecto-ai.org^
 ||solvecto-click.pages.dev^
 ||solvecto.click^
 ||solvecto.live^
@@ -584767,6 +584988,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||solwynhome.com^
 ||solx.duckdns.org^
 ||solxio-ai.live^
+||solzakei.biz^
 ||solzakei.live^
 ||solzakeyplatform.shop^
 ||solzjr.premium-mall.fr^
@@ -585829,7 +586051,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sophosproductupdate.com^
 ||sophrologuemontevrain77.com^
 ||sophus3.com^
-||sopiamazopia-ar.com^
 ||sopiamazopia.digital^
 ||sopisconews.online^
 ||sopital.com^
@@ -586964,10 +587185,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sp301327.sitebeat.crazydomains.com^
 ||sp30ct-kador-biz-qemul-zavex.pages.dev^
 ||sp30ct-morix-biz-qavel-zunad.pages.dev^
+||sp30ct-norek-biz-zavul-mexad.pages.dev^
 ||sp30ct-qalik-biz-nurev-zomak.pages.dev^
 ||sp30ct-qavel-biz-norik-zumed.pages.dev^
+||sp30ct-qevul-biz-marek-zonix.pages.dev^
 ||sp30ct-ravul-biz-nexik-zomav.pages.dev^
 ||sp30ct-varex-biz-numik-zadol.pages.dev^
+||sp30ct-zarik-biz-munav-qelox.pages.dev^
 ||sp30ct-zemal-biz-turik-novex.pages.dev^
 ||sp30ct-zemav-biz-lorek-qonik.pages.dev^
 ||sp30ct-zurik-biz-mavel-qenox.pages.dev^
@@ -588105,7 +588329,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||spijmwsbvc.net^
 ||spijmwsbvc.xyz^
 ||spike-axid.live^
-||spike-cormaxpro.com^
 ||spike-daypro2u.com^
 ||spike-flarex-nx.net^
 ||spike-xp-adipex.live^
@@ -588117,7 +588340,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||spikeaxid2u.net^
 ||spikebase.com^
 ||spikecormaxpro-ai.com^
-||spikecormaxpro.club^
 ||spikecormaxpro.net^
 ||spikeearrings.com^
 ||spikeexorexx.pro^
@@ -607538,7 +607760,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||st4t15713.statistik-akademie.de^
 ||st5fdbvs.r.us-east-1.awstrack.me^
 ||st666.us^
-||st666.win^
 ||st66602.com^
 ||st66606.com^
 ||st666win.us^
@@ -607703,7 +607924,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||stackedlayers.com^
 ||stackiq.vip^
 ||stacklook.com^
-||stackmasteraliza.github.io^
 ||stackmultiple.com^
 ||stackoverflow.xyz^
 ||stackpile.io^
@@ -608092,7 +608312,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||stakemaxalt08.net^
 ||stakemaxalt9.pro^
 ||stakemonry-ai.com^
-||stakemonry-ai.net^
 ||stakemonry-ai.pro^
 ||stakemonry-uk.pro^
 ||stakemonry.co.uk^
@@ -611856,6 +612075,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||starcasino-fr.fr^
 ||starcasino1.fr^
 ||starcasino2.fr^
+||starcdn.velyra.ru^
 ||starchat.oewabox.at^
 ||starchdoorbell.com^
 ||starchgarden.cfd^
@@ -612270,6 +612490,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||startseunegocio.com^
 ||startsflow.com^
 ||startsio-suiteapp.wixstudio.com^
+||startsucc.top^
 ||startsuitapp.wixstudio.com^
 ||startsurfing.com^
 ||starttoto.com^
@@ -619770,6 +619991,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||steelcentral.net^
 ||steelcorps.com^
 ||steelecreekpresby.com^
+||steelhoanglong.com^
 ||steelhouse.com^
 ||steelhousemedia.com^
 ||steelite-au.com^
@@ -620099,7 +620321,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sterk-evolux.digital^
 ||sterk-kalvix-engine-com.pages.dev^
 ||sterk-kalvix-engine.com^
-||sterk-pandwelvatie.pro^
 ||sterkapitent.store^
 ||sterkborsfjord-digital.pages.dev^
 ||sterkborsfjord-no.live^
@@ -620203,6 +620424,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sterolsawaited.com^
 ||steropestreaks.com^
 ||sterouhavene.org^
+||sterpomnozarnia.org^
 ||sterreich.at^
 ||sterta.pl^
 ||stertharmine.cfd^
@@ -620888,6 +621110,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||stoicdraussen.com^
 ||stoiximan.fr^
 ||stoiximan.gr^
+||stojoalaiboudry.net^
 ||stok-voda.ru^
 ||stoked-casino.fr^
 ||stokedcasino.fr^
@@ -621192,6 +621415,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||store.promomesh.com^
 ||store.ptqy.gitv.tv^
 ||store.rensby.com^
+||store.steamgift.gamer.free^
 ||store.stempowerd.com^
 ||store.thecenterforyoga.com^
 ||store.tryravine.com^
@@ -622042,7 +622266,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||streamboox.com^
 ||streambroadcast.net^
 ||streamcelexaopt.click^
-||streamcelexaopt.org^
 ||streamclub.best^
 ||streamclub.fun^
 ||streamcolumnistgot.com^
@@ -622099,6 +622322,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||streaminz.fr^
 ||streamit-online.com^
 ||streamjs.investing.com^
+||streamlasixx-solution.com^
 ||streamlinefeed.tech^
 ||streamlinehub.net^
 ||streamlive.no-ip.info^
@@ -624335,7 +624559,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sulgran.servegame.com^
 ||sulinabioprodutos.com.br^
 ||suliparwarda.com^
-||sulisea.com^
 ||suljrkzq.com^
 ||sulkgrinseafood.com^
 ||sulkiesaflat.com^
@@ -625246,6 +625469,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||superpcry.store^
 ||superpdf.org^
 ||superpdxzxc.click^
+||superpharm.dealnls.shop^
 ||superplay.digital^
 ||superpointlesshamsters.com^
 ||superpotence.com^
@@ -625321,7 +625545,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||supertechguys.com^
 ||supertechlab.digital^
 ||supertest.hqsmartcloud.com^
-||supertest.icu^
 ||supertg.goaserv.com^
 ||supertivvtle.info^
 ||supertools.xyz^
@@ -626206,6 +626429,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sustarox-ai.com^
 ||sustarox-app.shop^
 ||sustat.com^
+||sustaviumjetneinteligencije.com^
 ||sustentaootions.info^
 ||sustinea.org^
 ||sustoptix.com^
@@ -627263,7 +627487,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||swarmylenismutton.qpon^
 ||swarovski-france.fr^
 ||swarovski-outlet.fr^
-||swarovski-polska.pl^
 ||swarovski-sale.shop^
 ||swarovski-stores.shop^
 ||swarovskichile.com^
@@ -627470,6 +627693,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sweet-marriage.pro^
 ||sweet-morning-6268.uriahmaximilian540jus1-5b4.workers.dev^
 ||sweet-resonance-a327.xfieteckcwlkmen.workers.dev^
+||sweet-scene-3bf4.davidawilti2xyw-2c3.workers.dev^
 ||sweet-snowflake-8a7e.uploadesclintesss.workers.dev^
 ||sweet-souffle-68db6d.netlify.app^
 ||sweet-time.go-static.info^
@@ -627644,6 +627868,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||swiftanalyticsprod.servicebus.windows.net^
 ||swiftapp.digital^
 ||swiftathblocks.pages.dev^
+||swiftbaykoryn-engine.com^
 ||swiftbecause.com^
 ||swiftbit-invexorapp.com^
 ||swiftblockresolve.pages.dev^
@@ -628363,6 +628588,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||sxq9xn7t3.com^
 ||sxqdun.neogence.com.tw^
 ||sxqhzzojiirxq.space^
+||sxqkkzxmkqf.com^
 ||sxqtqyjlumbro.com^
 ||sxqxvcymtiwxo.space^
 ||sxrry.no-ip.biz^
@@ -629388,6 +629614,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||syvirelonujas.info^
 ||syviuvzjlauzh.space^
 ||syvlyn.info^
+||syvpc.com^
 ||syvpn.com^
 ||syvvsv.artex.com.br^
 ||syvxbvuaibmaf.site^
@@ -636877,6 +637104,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tapozzchozi.in^
 ||tappads.io^
 ||tappe-immobilien.de^
+||tappecazzo.casa^
 ||tapper.co.il^
 ||tappersrotte.com^
 ||tappetshindig.rest^
@@ -640060,7 +640288,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tejeadventur.fit^
 ||tejealpinecl.wiki^
 ||tejealpinecl.yoga^
-||tejeapexteje.luxe^
 ||tejeavplxq.beer^
 ||tejeavplxq.wiki^
 ||tejebetacirc.club^
@@ -640068,7 +640295,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tejeblazehub.yoga^
 ||tejechainlin.help^
 ||tejecleargat.beer^
-||tejecorporat.club^
 ||tejecorporat.luxe^
 ||tejecyberpor.club^
 ||tejedawngate.fit^
@@ -640076,18 +640302,12 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tejeearthnet.beer^
 ||tejeedgecent.wiki^
 ||tejeerxuvwc.ink^
-||tejeexplorer.club^
 ||tejefusionpo.beer^
 ||tejegammaloo.luxe^
 ||tejegdsgplm.club^
-||tejeghekmrd.club^
-||tejegiaztl.club^
-||tejegiufqpn.wiki^
-||tejegjykqn.club^
 ||tejegstxwcu.ink^
 ||tejeguvapdf.click^
 ||tejegxgmhlu.ink^
-||tejehdqrmx.ink^
 ||tejehexagrid.fit^
 ||tejehorizonh.wiki^
 ||tejeironport.help^
@@ -640098,7 +640318,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tejemarketpl.club^
 ||tejemindgrid.luxe^
 ||tejemindgrid.shop^
-||tejemomentum.luxe^
 ||tejenexuspoi.fit^
 ||tejenexuspoi.shop^
 ||tejenocturna.club^
@@ -640107,17 +640326,13 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tejenqszufl.click^
 ||tejenqszufl.fit^
 ||tejeoptimize.fit^
-||tejeoptimize.luxe^
-||tejepioneeri.fit^
 ||tejerapidweb.beer^
 ||tejerwkxqm.fit^
 ||tejesilverte.click^
 ||tejesmbqfxn.ink^
 ||tejespeedway.fit^
-||tejeuniverse.fit^
 ||tejevectorne.click^
 ||tejevectorne.help^
-||tejevelocity.wiki^
 ||tejevortexcl.yoga^
 ||tejewavegate.luxe^
 ||tejeyellowne.club^
@@ -640498,6 +640713,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||telehtproa.beer^
 ||telehtproa.bond^
 ||telehtproa.click^
+||telehtproa.help^
 ||telehtproa.icu^
 ||telehtproa.luxe^
 ||telehtyout.luxe^
@@ -642286,7 +642502,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||teocrito56.boriomangiarotti.eu^
 ||teodor.iromizban.ir^
 ||teof44.wixsite.com^
-||teon-gas.org^
 ||teongas.co^
 ||teongas.org^
 ||teoslu.com^
@@ -642823,6 +643038,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tersfsdf.sendsmtp.com^
 ||terskul.shop^
 ||terso-beniaggio.com^
+||tersobeniaggio-it.net^
 ||tersobeniaggiosolution.digital^
 ||tersoquotifenza.net^
 ||terstal-nl.shop^
@@ -642866,7 +643082,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tervoxasolfiren.com^
 ||tervum.shop^
 ||tervuqia-ai.net^
-||tervuqia-ro.pro^
 ||tervuqia.digital^
 ||tervuqia.shop^
 ||terwkwjxzrrj.com^
@@ -643796,7 +644011,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tewsdnka35.xyz^
 ||tewtergosport.cyou^
 ||tewxda71.secure.ne.jp^
-||tewznvqlka.shop^
 ||tex-server.99met.com^
 ||tex5e55cmhm9z39w95in.7hro3o5ec3wg91zgyzj.cyou^
 ||texacon-verify-547fcd.bitballoon.com^
@@ -644637,7 +644851,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thalvexgermionistrade.de^
 ||thalvexor-quintralis.com^
 ||thalvexor-quintralis.live^
-||thalvorix.com^
 ||thalvoryn-quenstrix.com^
 ||thalvoryn-quenstrix.live^
 ||thalvoxboost-click.pages.dev^
@@ -645021,7 +645234,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||theagencymg.com^
 ||theagenticx.ai^
 ||theagileexperience.com^
-||theaglet.shop^
 ||theallbirdscove.shop^
 ||theallenbachgroup.com^
 ||theallseeingeye.no-ip.info^
@@ -645089,7 +645301,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thebellaroforgegpt.com^
 ||thebellows.shop^
 ||theberea.online^
-||thebergmanncore.com^
 ||thebergsignal-gpt.com^
 ||thebergsignal-gpt.org^
 ||thebernoullieffect.com^
@@ -645543,6 +645754,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thefuturesgame.biz^
 ||thefxarchive.com^
 ||thefyron-crest.com^
+||thegamecenterdiscord.com^
 ||thegamehack.com^
 ||thegamesandbeyond.com^
 ||theganderinn.com^
@@ -645552,7 +645764,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thegatewaypundit.com^
 ||thegbook.com^
 ||thegearings.com^
-||thegelcushion.shop^
 ||thegeldrixsurge-app.net^
 ||thegeldrixsurge-app.org^
 ||thegeldrixsurgeapp.de^
@@ -645895,7 +646106,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||themera.net^
 ||themereplacebiopsy.com^
 ||themerun.com^
-||themervian.shop^
 ||themes.kodegeartech.com^
 ||themesell.com^
 ||themesthatyoulike.com^
@@ -646446,8 +646656,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thesfit.store^
 ||theshadowmarket.no-ip.org^
 ||theshafou.com^
-||theshagreen.shop^
-||theshankyard.shop^
 ||theshark7.no-ip.biz^
 ||theshemalesurvey.com^
 ||theshinecasino.com^
@@ -646702,7 +646910,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thevillagesatpinevalley.com^
 ||thevillasdowntown.com^
 ||thevinsfinder.com^
-||thevintagevaultco.shop^
 ||thevinylspectrum.com^
 ||thevip-khcn-vpb.com^
 ||thevipl.com^
@@ -647382,7 +647589,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thotwerx.com^
 ||thoudroa.net^
 ||thouedslipped.life^
-||thougcinge.casa^
 ||thoughaugloalt.net^
 ||thougheternal.com^
 ||thought-adapt.com^
@@ -647526,12 +647732,10 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||thriftidom.org^
 ||thriftivery-ai.net^
 ||thriftivery.com^
-||thriftivery.online^
 ||thriftivery.org^
 ||thrifttaring.com^
 ||thrifty-race.pro^
 ||thriftyguru.com^
-||thriftyhacker.com^
 ||thriftypartysuppliess.com^
 ||thriftypixel.com^
 ||thriftywaste.com^
@@ -649405,7 +649609,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tistinstitute.com^
 ||tisvizkxnlxvah.com^
 ||tisworldglobal-mercyglobals.edgeone.dev^
-||tiszamonitor.info^
 ||tit.savernakeknives.co.uk^
 ||titachef-ss.zavydeals.com^
 ||titacloud.site^
@@ -650998,6 +651201,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tm5kpprikka.com^
 ||tm6.com^
 ||tm707.simptrack.com^
+||tma-unomi.telkomsel.com^
 ||tma8sjw.myftp.org^
 ||tmac.finance^
 ||tmads.xyz^
@@ -651923,6 +652127,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tobalin.net^
 ||tobaltoyon.com^
 ||tobapplog.ctobsnssdk.com^
+||tobapplog.itobsnssdk.com^
 ||tobapplog.snssdk.com^
 ||tobapplog.tobsnssdk.com^
 ||tobbo.no-ip.info^
@@ -651945,6 +652150,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tobiyield.com^
 ||tobjobbnmi.icu^
 ||toblog.ctobsnssdk.com^
+||toblog.itobsnssdk.com^
 ||toblog.snssdk.com^
 ||toblog.tobsnssdk.com^
 ||toblog.volceapplog.com^
@@ -652237,7 +652443,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tohoef.com^
 ||tohomee.com^
 ||tohomeroom.com^
-||tohomold.com^
 ||tohvww.mathon.fr^
 ||toibjavyncxnc.site^
 ||toijr.xyz^
@@ -652351,6 +652556,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tokmaasdafi.com^
 ||toknowall.com^
 ||toko-mode.com^
+||toko-raccoon.gojekapi.com^
 ||toko999.net^
 ||tokobisamurah.shop^
 ||tokobiz.com^
@@ -652484,7 +652690,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tolyafbnjt9dedjj10.com^
 ||tolyan.pro^
 ||tom-casino.fr^
-||tom-par.shop^
 ||tom.eqraa.org.sa^
 ||tom.ilafiukids.com^
 ||tom.itv.com^
@@ -653411,7 +653616,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||topgamse.com^
 ||topgartenservice.de^
 ||topgastronomie.com^
-||topglas.shop^
 ||topgoldreviews.com^
 ||topgoroscope.ru^
 ||topgradetutors.net^
@@ -653826,7 +654030,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||torebureaucracytrade.com^
 ||torejneshwuup.site^
 ||torejogging.com^
-||toren-groeivonk.club^
+||torengroeivonk.vip^
 ||torenvermogelaat-be.pro^
 ||torenvermogelaat.net^
 ||toreroeucti.digital^
@@ -653862,7 +654066,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||torinogamespor.wpenginepowered.com^
 ||torinvane.com^
 ||torioluor.com^
-||torira.org^
 ||toritosmoving.com^
 ||toriyi.digital^
 ||torjackan.info^
@@ -654081,7 +654284,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||torvi.pt^
 ||torvidisno.store^
 ||torvikenalmerud.click^
-||torvinari.eu^
 ||torvind.com^
 ||torwind.com^
 ||torwq.xyz^
@@ -654268,6 +654470,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||toto-my.com^
 ||toto.bg^
 ||toto.pandasuite.io^
+||toto1.oss-cn-hongkong.aliyuncs.com^
 ||toto12.org^
 ||toto13.com^
 ||toto2.com^
@@ -654706,6 +654909,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tp-cdn.com^
 ||tp-em.cc^
 ||tp-group.info^
+||tp-prod-sdk-analytics-1366040349.cos.ap-jakarta.myqcloud.com^
 ||tp-usa.net^
 ||tp.2uncv38fn1lvnm.cyou^
 ||tp.ackermann.ch^
@@ -659427,6 +659631,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tracker.internet-media.com^
 ||tracker.iplocation.net^
 ||tracker.iqnomy.com^
+||tracker.iv.airpay.sg^
 ||tracker.iws.vc^
 ||tracker.jabama.com^
 ||tracker.jawcloud.co^
@@ -661107,6 +661312,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tracking.metrics-center.cloud^
 ||tracking.metrics-system.cloud^
 ||tracking.mexicoesim.net^
+||tracking.mg.shopee.com^
 ||tracking.mhealthintelligence.com^
 ||tracking.miapizzanapoletana.com^
 ||tracking.midlandrockhounds.org^
@@ -661564,6 +661770,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tracking.searchmarketing.com^
 ||tracking.securimed.fr^
 ||tracking.securitas-direct.ch^
+||tracking.security.shopee.com.my^
 ||tracking.securitymsp.cisco.com^
 ||tracking.segmentstream.com^
 ||tracking.sekomedia.com^
@@ -661779,6 +661986,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tracking.summittech.com.sg^
 ||tracking.sunplex.sunlab.eu^
 ||tracking.superlawyers.com^
+||tracking.suporte.shopee.com.br^
+||tracking.support.shopee.co.id^
 ||tracking.supportforums.solutions^
 ||tracking.surajdeshmukh.com^
 ||tracking.surikate.com^
@@ -662749,6 +662958,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tradegonex.net^
 ||tradegpt-ai.com^
 ||tradegpt-ai.live^
+||tradegpt-ai.net^
 ||tradegpt-es.live^
 ||tradegpt2.com^
 ||tradegptplatform.com^
@@ -663788,6 +663998,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||transplugin.io^
 ||transpond.io^
 ||transport-info.fr^
+||transport-web-raccoon.gojekapi.com^
 ||transport.getkeysmart.com^
 ||transport.lp.denkocapital.com.br^
 ||transport.primecreativemedia.com.au^
@@ -663896,7 +664107,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||trastres.com^
 ||trasul.mypicture.info^
 ||trasupr.com^
-||trasvilox.tech^
 ||trasviloxai.pro^
 ||trasviloxtrade.com^
 ||trasygynura.cfd^
@@ -667167,6 +667377,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tructanloc.store^
 ||tructiepbongda.report^
 ||tructiepbongdaz.net^
+||tructiepgame.tv^
 ||tructuyen-uudai-thekhachhang.com^
 ||truculentrate.com^
 ||trudgeaskeses.qpon^
@@ -667183,7 +667394,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||true-link-id5-sync.com^
 ||true-luck-cas.fr^
 ||true-luck-france.fr^
-||true-north-capital.org^
 ||true-ph.com^
 ||true-pp.com^
 ||true-sweets-dreampartner.com^
@@ -667294,7 +667504,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||truesearchengine.com^
 ||trueselfkeys.com^
 ||truestar.digital^
-||truestellindex.space^
 ||truestioncarefore.site^
 ||trueswapstakery.net^
 ||truetech.digital^
@@ -667924,6 +668133,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||trustenix-ai-pro.com^
 ||trustenix-ai.online^
 ||trustenix-aibot.com^
+||trustenixai-digital.pages.dev^
 ||trustenixai.biz^
 ||trustenixai.live^
 ||trustenixai.net^
@@ -668133,7 +668343,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||trxbgenoxeu.com^
 ||trxdynis.com^
 ||trxgkqevbqyot.space^
-||trxmatrixtrx-ai.net^
 ||trxmatrixtrx-dk.com^
 ||trxmatrixtrx.net^
 ||trxmatrixtrxia.com^
@@ -668617,6 +668826,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tsk4.com^
 ||tsk5.com^
 ||tskdfjksldk.sdhsgcj.com^
+||tskdrhehwxvga.online^
 ||tskekbilbpxqq.website^
 ||tskissuer.cfd^
 ||tskkrwibhzsqg.site^
@@ -670869,7 +671079,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tw6eg2vusa.com^
 ||tw7890.com^
 ||twa735xojg.com^
-||twabwdux.shop^
 ||twacdvsuuuasm.space^
 ||twackle.com^
 ||twads.gg^
@@ -671474,6 +671683,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||tx88.la^
 ||tx88.land^
 ||tx88.llc^
+||tx88.management^
 ||tx88.navy^
 ||tx88.now^
 ||tx88.onl^
@@ -674648,6 +674858,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||uipah.happyhairbrush.co.nz^
 ||uiphixldlogn.gitbook.io^
 ||uiphk.one^
+||uiphlodlogen.gitbook.io^
 ||uiqca.swimoutlet.com^
 ||uiqdvkqzx.com^
 ||uiqjcpt.cn^
@@ -675633,6 +675844,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ultra-cdn.pl^
 ||ultra-hack.com^
 ||ultra-play.cc^
+||ultra-resolver.com^
 ||ultra-rv.com^
 ||ultra-safe-vpn.com^
 ||ultra64.duckdns.org^
@@ -676887,6 +677099,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||umini.shujupie.com^
 ||uminify.com^
 ||umisrvofhmysc.site^
+||umistwoalds.cfd^
 ||umiwi.com^
 ||umjeuyvrejqbi.website^
 ||umjihdtphxvfs.firebaseapp.com^
@@ -677133,6 +677346,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||unahura.qpon^
 ||unair.nl^
 ||unairedcushite.com^
+||unajckmpnhpry.space^
 ||unakinloggin.com^
 ||unakitecachrys.click^
 ||unakiterefall.shop^
@@ -677349,6 +677563,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||unclesnewspaper.com^
 ||unclickable.xyz^
 ||unclickbyerite.cfd^
+||unclickvictus.com^
 ||uncmbg.timberland.de^
 ||uncn.jp^
 ||uncocleypercha.com^
@@ -678380,6 +678595,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||univ4-platform.pages.dev^
 ||univ6lehavre.fr^
 ||univcasstetienne.weebly.com^
+||unive-gustave-eiffel.fr^
 ||univer.oss-ap-northeast-2.aliyuncs.com^
 ||univerfiles.com^
 ||univermilenium.net^
@@ -678700,6 +678916,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||unmnehicnyoiz.site^
 ||unmnkkq.cn^
 ||unmo.net^
+||unmobile.top^
 ||unmodincan.store^
 ||unmooapati.casa^
 ||unmoraldisband.cfd^
@@ -679137,6 +679354,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||unungunvoe.rest^
 ||unupload.xyz^
 ||unuqq49vqhwrvjxx9.cfd^
+||unurbanbigeye.cyou^
 ||unurbancompony.com^
 ||unurn.com^
 ||unurnalgedo.click^
@@ -679967,6 +680185,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||uploads-cdn.chatlio.com^
 ||uploads.codesandbox.io^
 ||uploads.sound.ag^
+||uploads.strikinglycdn.com^
 ||uploads.tmweb.ru^
 ||uploadscript.com^
 ||uploadsupgrades.justbroke.com^
@@ -680596,6 +680815,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||urclan.net^
 ||urconsolest.click^
 ||urctjcltnungf.online^
+||urcwbzdnfhool.online^
 ||urd103.analysys.cn^
 ||urd345.analysys.cn^
 ||urdadiscool123.no-ip.biz^
@@ -682223,7 +682443,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||utarget.co.uk^
 ||utarget.pro^
 ||utarget.ru^
-||utargowinaai.net^
 ||utaro.com^
 ||utauniv-lyon2.fr^
 ||utavbvaervidi.site^
@@ -682314,6 +682533,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||utility.rogersmedia.com^
 ||utilityguard-host.info^
 ||utilitypresent.com^
+||utilityx.rogersmedia.com^
 ||utilizebracked.qpon^
 ||utilized-memory.pro^
 ||utilizedshoe.com^
@@ -683915,6 +684135,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||uynukzlkdixye.site^
 ||uynviwrmfh.com^
 ||uynxuywkazsnz.website^
+||uynzplhcmripz.site^
 ||uyohspbsiestv.site^
 ||uyojnhqeipyb.xyz^
 ||uyongoh.gettrials.com^
@@ -684677,6 +684898,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||v0-ff-advance.vercel.app^
 ||v0-portalsodresantoro.vercel.app^
 ||v0-superoddth2.vercel.app^
+||v0-trezor-suite-website.vercel.app^
 ||v0-vendas-sodresantoro.vercel.app^
 ||v00087.com^
 ||v00d00.org^
@@ -685625,6 +685847,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||validar-iti-digital.pages.dev^
 ||validar-usuario.atsnx.com^
 ||validarbncr.atsnx.com^
+||validardispositivos.com^
 ||validaroperadornet.com^
 ||validate-837a3.web.app^
 ||validate-app.activory.com^
@@ -685883,7 +686106,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||valtorencapital.digital^
 ||valtoreno.shop^
 ||valtorien.com^
-||valtorinix.com^
 ||valtportfolio.net^
 ||valtrevia-ai.live^
 ||valtrevia-app.com^
@@ -688238,6 +688460,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||velantispro-7.com^
 ||velantispro.shop^
 ||velantispro7.shop^
+||velaplay.top^
 ||velaprovechoria.net^
 ||velarendect.click^
 ||velarendecto.pro^
@@ -689203,6 +689426,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||verifiabledoctor.pro^
 ||verifiablemarketing.com^
 ||verifiably.xyz^
+||verifica-ai-engine-com.pages.dev^
 ||verifica-ai-engine.com^
 ||verifica-ai.pro^
 ||verifica.arub.to^
@@ -689245,6 +689469,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||verificationnewprocess.weebly.com^
 ||verificationppl.fr^
 ||verificationrecharge.fr^
+||verificationrequiredinstall.club^
 ||verifications-faceit.com^
 ||verifications-restorecord.xyz^
 ||verificationscrub.com^
@@ -689969,6 +690194,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vestaconsulting.shop^
 ||vestagioren-ai.net^
 ||vestagioren-gb.com^
+||vestagioren-tech.com^
 ||vestagioren.com^
 ||vestagioren.net^
 ||vestagioren.vip^
@@ -689993,7 +690219,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vestmerol.net^
 ||vestmoldtransgaz.com^
 ||vestmoldtransgazinvestment.shop^
-||vestodigital-platform.com^
 ||vestodigitalplatform.net^
 ||vestomartexapp-com.pages.dev^
 ||vestonicsplatform.com^
@@ -690005,6 +690230,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vestralfoamers.rest^
 ||vestreach-partners.com^
 ||vestreachpartners.net^
+||vestrocustody.cyou^
 ||vestrodetrade.com^
 ||vesufopodu.info^
 ||vesuvinaqueity.top^
@@ -690126,6 +690352,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vexduri.shop^
 ||vexed1three.chickenkiller.com^
 ||vexeldrix.net^
+||vexerirasadusel-click.pages.dev^
 ||vexerirasadusel.com^
 ||vexersawlsunweave.cfd^
 ||vexerspurlieu.com^
@@ -690401,8 +690628,10 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vfvyoz.shoott.com^
 ||vfwefipfkvgud.website^
 ||vfwektumalyop.com^
+||vfwjjqfqqskxr.website^
 ||vfwpaocvysbpo.site^
 ||vfwyauglvjcfl.space^
+||vfwzffduzxjfw.site^
 ||vfxblgovbbazy.website^
 ||vfxcdhckojsqd.store^
 ||vfxdownloads.net^
@@ -690927,6 +691156,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||viaviet03.mobie.in^
 ||viawecare.com^
 ||viaxmr.com^
+||viaxtreskri.digital^
 ||vib-bank.com^
 ||vib-cardnew.shop^
 ||vib-care.com^
@@ -690958,7 +691188,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vibe.co^
 ||vibe.fableandfemme.com^
 ||vibeaconstr.onezapp.com^
-||vibeailab.academy^
 ||vibeart.pl^
 ||vibebet-fr.fr^
 ||vibebytesun.site^
@@ -691031,6 +691260,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vicard.net^
 ||vicclub.ac^
 ||vicclub.at^
+||vicclub.bot^
 ||vicclub.host^
 ||vicclub.id^
 ||vicclub.ink^
@@ -691396,6 +691626,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||videocdnmetrika61.com^
 ||videocdnmetrika62.com^
 ||videocdnmetrika63.com^
+||videocdnmetrika65.com^
+||videocdnmetrika70.com^
 ||videocdnmetrika71.com^
 ||videocdnmetrika72.com^
 ||videocdnmetrika73.com^
@@ -692165,7 +692397,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vifog.com^
 ||viforetag.se^
 ||vifrendekane.net^
-||vifrendekane.win^
 ||viftapacmoothi.com^
 ||vifzod.com^
 ||vifzrf.xyz^
@@ -695667,6 +695898,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vmts.thelaundryguru.net^
 ||vmtsukcbbqmmndojqirbbij.com^
 ||vmtsv.henckels.com^
+||vmttolhwoggin.online^
 ||vmtvoting.com^
 ||vmtwnkpskok.com^
 ||vmtyezmantizn.website^
@@ -697077,6 +697309,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vornadopolska.pl^
 ||vornelcrest.com^
 ||vornhaus.click^
+||vornik-xelpar-a69de1-hfht-r2406aci.pages.dev^
 ||vornik.click^
 ||vornledstead.com^
 ||vornuleqaxemiratrade.com^
@@ -697146,6 +697379,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vortexsystem.digital^
 ||vortfleeta.site^
 ||vorthub.site^
+||vortibencr.casa^
 ||vorttap.site^
 ||vortvalimitrix.site^
 ||vortwrap.site^
@@ -697811,6 +698045,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vqxppnlrcbxlh.site^
 ||vqydtwutfyafq.space^
 ||vqyvocot.com^
+||vqyvpkizbjdiy.site^
 ||vqyxituzcibhx.online^
 ||vqz8.gotdns.ch^
 ||vqzbmjexsbscb.store^
@@ -697911,7 +698146,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vrfamily.world^
 ||vrfbvuuwtnifs.site^
 ||vrfdcwhyaodng.store^
-||vrfgtsd.bond^
 ||vrfqp.hawesandcurtis.co.uk^
 ||vrfupfyu.com^
 ||vrfuznaicvxaj.life^
@@ -698671,6 +698905,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vua79.com^
 ||vua88.app^
 ||vua88.biz^
+||vua88.casa^
 ||vua88.club^
 ||vua88.com^
 ||vua88.diy^
@@ -698678,6 +698913,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vua88.food^
 ||vua88.host^
 ||vua88.pub^
+||vua88.yachts^
 ||vuaai.nakedandthriving.com^
 ||vuaardbsbcppb.com^
 ||vuabai9.com^
@@ -699585,6 +699821,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||vxyqwespdaadz.site^
 ||vxyxdlepxxdsd.online^
 ||vxyz.ruraluniv.ac.in^
+||vxzhinxmpaqqd.space^
 ||vxzmrvmaugiuf.online^
 ||vxzudzbjvtegu.com^
 ||vy555.com^
@@ -704848,6 +705085,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||webdata.vidz.com^
 ||webdataby.com^
 ||webdatatrace.com^
+||webdav.brooksgate.com^
 ||webdefensecore.com^
 ||webdesigncharlestonsc.com^
 ||webdesignerhut.com^
@@ -707528,6 +707766,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||weufdhsas.com^
 ||weupload.nocoshop.ru^
 ||weupload.topupload.ru^
+||weurjvzwwnsij.site^
 ||weus2watcab01.blob.core.windows.net^
 ||weus2watcab02.blob.core.windows.net^
 ||weuztuwxue.com^
@@ -708502,6 +708741,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||whisher.no-ip.org^
 ||whishesmorts.com^
 ||whisheszinke.cfd^
+||whishkales.cfd^
 ||whiskasapaketik2.shop^
 ||whiskerhalo.com^
 ||whiskerlake.com^
@@ -708652,7 +708892,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||whitesmoke.com^
 ||whitesports.co.kr^
 ||whitetrafsa.com^
-||whitewashed.shop^
 ||whitewatertimes.com^
 ||whitewaterwashing.com^
 ||whitewhitechristmas.com^
@@ -709892,6 +710131,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||wilf.cn^
 ||wilfred.top^
 ||wilfred123.ddns.net^
+||wilfrendicane.net^
 ||wilfridamendment.com^
 ||wilfriddisabilityblackbird.com^
 ||wilfulkilometre.com^
@@ -710375,7 +710615,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||windiskwriter.com^
 ||windjammilaupdated.cfd^
 ||windlebrogues.com^
-||windmtop.click^
 ||windnice.digital^
 ||windnsch.freeddns.org^
 ||windo.hopto.org^
@@ -712020,6 +712259,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||wllwdfvaudnhi.space^
 ||wlm.worldlinkmedical.com^
 ||wlmarketing.com^
+||wlmfncy.com^
 ||wlmitgzbht.com^
 ||wlmj43146-cg21.vercel.app^
 ||wlmleoeykzsmm.space^
@@ -712672,6 +712912,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||wohnpark-isarblick.de^
 ||wohnstilform.com^
 ||wohntraumland.de^
+||wohnungfind.de^
 ||wohnwerkos.de^
 ||wohong5.com^
 ||wohv.com^
@@ -713498,6 +713739,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||worldactualstories.com^
 ||worldalltv.com^
 ||worldata.com^
+||worldaxisai.com^
 ||worldbestposts.com^
 ||worldbiggestsocialnetwork.in^
 ||worldblog.info^
@@ -713764,6 +714006,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||worthless-news.com^
 ||worthless-rain.pro^
 ||worthless-theme.pro^
+||worthless-witness.com^
 ||worthlessanxiety.pro^
 ||worthlessbend.com^
 ||worthlessthoughts.com^
@@ -714949,6 +715192,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||wspolnakoncepcjajutrad.site^
 ||wspolnaperspektywajutra.site^
 ||wspolne-biurko.lovable.app^
+||wsposuklvoiqg.space^
 ||wspru.com^
 ||wspsbhvnjk.com^
 ||wspzjdkayrwlt.space^
@@ -717153,7 +717397,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.ahlie.com^
 ||www.aiea6gaza.com^
 ||www.aihuishou.com^
-||www.aimdj.com^
 ||www.airfrance.life^
 ||www.airmedcarennetwork.com^
 ||www.airsonett.se^
@@ -717537,7 +717780,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.briskshadeyv.com^
 ||www.brokenteens.com^
 ||www.brooksrunningdeals.com^
-||www.browena.com^
 ||www.brunosboxers.de^
 ||www.bryantaylor.free-online.co.uk^
 ||www.bshare.cn^
@@ -717673,7 +717915,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.chichomods.com^
 ||www.chiefsale.com^
 ||www.chienhung.url.tw^
-||www.china-alloy-technology.com^
 ||www.chinanews93.com^
 ||www.chinemiss.com^
 ||www.chinesehollywood.com^
@@ -717875,9 +718116,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.dailysquib.co.uk^
 ||www.dailystormer.com^
 ||www.dajean.com^
-||www.dalahasdarivng.com^
-||www.dalahnadrivngs.com^
-||www.dalashasdriving.com^
 ||www.dalesnewzealand.co.nz^
 ||www.damncheapguns.com^
 ||www.dana8herb.com^
@@ -718087,10 +718325,8 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.ejynyf.cn^
 ||www.ek21.com^
 ||www.ekkekkocapital.com^
-||www.el-mcs.com^
 ||www.ela-3-tnk.com^
 ||www.elanactivewear.com^
-||www.elasticeffes.cam^
 ||www.elc.tomsk.ru^
 ||www.elchavotortas.com^
 ||www.electrobell.com^
@@ -718164,7 +718400,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.euleriantech.fr^
 ||www.euleriantechnologies.com^
 ||www.euleriantechnologies.fr^
-||www.euroadnet.com^
 ||www.europelinen.com^
 ||www.europerank.com^
 ||www.eva.hi-ho.ne.jp^
@@ -718417,7 +718652,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.gbl007.com^
 ||www.gblwebcen.com^
 ||www.gcwdq.com^
-||www.gdcld.com^
 ||www.gecrw.goaserv.com^
 ||www.gekkstoyou.com^
 ||www.gekorn.com^
@@ -718684,7 +718918,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.hrm.go-static.info^
 ||www.hscbusiness.goaserv.com^
 ||www.htf.go-static.info^
-||www.http-8868.com^
 ||www.hubhubhub.name^
 ||www.hugedomains.com^
 ||www.hugesector.com^
@@ -718913,7 +719146,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.jiq336.com^
 ||www.jiq339.com^
 ||www.jisucn.com^
-||www.jitoad.com^
 ||www.jiubuhua.com^
 ||www.jixunkyy.cn^
 ||www.jizzads.com^
@@ -719029,7 +719261,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.kpr2exp21.com^
 ||www.kprbexp21.com^
 ||www.kqjtj.com^
-||www.krmallk-tv.com^
 ||www.kryzantor.uk^
 ||www.ksapisrv.com^
 ||www.kscompany.estate^
@@ -719094,6 +719325,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.learnnessy.com^
 ||www.learntechno.com^
 ||www.ledfaucetlight.com^
+||www.ledger-web.app^
 ||www.ledradn.com^
 ||www.ledrohren.com^
 ||www.leeucode.com^
@@ -719459,6 +719691,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.mylottoadserv.com^
 ||www.mylovecards.com^
 ||www.mymediaindex.com^
+||www.mymylgbs.com^
 ||www.mynepalshop.com^
 ||www.myra.my^
 ||www.myroitracking.com^
@@ -719545,7 +719778,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.ninjadollars.com^
 ||www.nipe4head.com^
 ||www.nissancorporate.co.uk^
-||www.nitrosupport.com^
 ||www.njmpacc.com^
 ||www.njpj.com^
 ||www.nkscdn.com^
@@ -719867,7 +720099,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.predictivadvertising.com^
 ||www.premiercountrymeats.com^
 ||www.premiumbrandszonalibre.com^
-||www.premiumserviceds.xyz^
 ||www.prepperwebsite.com^
 ||www.presidency.site^
 ||www.presstv.ir^
@@ -720420,7 +720651,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.stattrax.com^
 ||www.stcai.net^
 ||www.steelbucks.com^
-||www.steelhoanglong.com^
 ||www.stelop.com^
 ||www.stickylogic.com^
 ||www.stiffnetwork.com^
@@ -720480,7 +720710,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.syntace-094.com^
 ||www.system-live-media.cz^
 ||www.sytcyf.com^
-||www.syvpc.com^
 ||www.szenebox.org^
 ||www.szshouzhai.com^
 ||www.t-gas.co.uk^
@@ -720567,7 +720796,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.theeventchronicle.com^
 ||www.theexgirlfriends.com^
 ||www.thefriday.net^
-||www.thegamecenterdiscord.com^
 ||www.thegatewaypundit.com^
 ||www.thegioibaove.com^
 ||www.thelaferianews.com^
@@ -720859,8 +721087,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.vick6duty.com^
 ||www.victory1999.com^
 ||www.vidco.eu.org^
-||www.videocdnmetrika65.com^
-||www.videocdnmetrika70.com^
 ||www.videoconverterhd.com^
 ||www.videolove.clanteam.com^
 ||www.videonhadat.com^
@@ -721168,7 +721394,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||www.yourfuckbook.com^
 ||www.yournearbycrush.com^
 ||www.yourplanprovisions.com^
-||www.yours-promotion.com^
 ||www.youthsporttrust.info^
 ||www.youzonggw.com^
 ||www.youzu.com^
@@ -728252,7 +728477,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xawqerklewq.myartsonline.com^
 ||xawsce.com^
 ||xaxaxa.ovh^
-||xaxcybz.com^
 ||xaxej.com^
 ||xaxggjsa.com^
 ||xaxhuangjpvxr.website^
@@ -729021,6 +729245,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xelvor.forum^
 ||xelvoranthi.com^
 ||xelvorinth.com^
+||xelwozsjsqapz.online^
 ||xelyvaron.net^
 ||xelyyhidsqcdg.space^
 ||xelzavora.com^
@@ -732323,7 +732548,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xmrminingproxy.com^
 ||xmrmngqivbgpx.site^
 ||xmrpool.net^
-||xmrpool.xyz^
 ||xmrpsdbnnviqu.website^
 ||xmrqo.2y2z3bpqp1trkh9k.cyou^
 ||xmrts.com^
@@ -732534,6 +732758,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xn--badrumsrenovering-gteborg-hsc.se^
 ||xn--bance-5sa5073c.com^
 ||xn--bapeespaa-s6a.com^
+||xn--bestchnge-b3a.com^
 ||xn--biance-xt7b.com^
 ||xn--birex-leba.com^
 ||xn--bittrx-th8b.com^
@@ -732611,7 +732836,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xn--fnsterputssollentuna-39b.se^
 ||xn--france-identit-okb.fr^
 ||xn--franim-gva.fr^
-||xn--fxbet876-tkb.com^
 ||xn--g1aclgn5a.xn--p1ai^
 ||xn--gdka3eubcx5ge.com^
 ||xn--gmai-8qa.com^
@@ -732644,7 +732868,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xn--inscrio-2wa9a.hellotars.com^
 ||xn--io0a7i.com^
 ||xn--jc2a749bpa.com^
-||xn--jean-nol-z1a.trsn7809792.pro^
 ||xn--jor0b302fdhgwnccw8g.com^
 ||xn--jvrp4x1zyfta.net^
 ||xn--khlmann-foodservice-59b.de^
@@ -733480,6 +733703,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xpyerxzn.xyz^
 ||xpygen.unger-fashion.com^
 ||xpygit.coderslab.pl^
+||xpyliruqmjvlf.online^
 ||xpyllglfywvwh.space^
 ||xpynqq.com^
 ||xpywzbxjwbxafv.com^
@@ -734362,6 +734586,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xudfztdoamage.online^
 ||xudgjz.xyz^
 ||xudmrz.conforama.fr^
+||xudnawmbarjgz.space^
 ||xudpitdpaa.com^
 ||xudpnwjiprcmy.site^
 ||xudqpagf.in^
@@ -734842,7 +735067,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||xx1qb.com^
 ||xx3buh4ynyotu8kk3kb396bgb97lbhzb627e.cfd^
 ||xx4odzkiwbxgks.viewdns.net^
-||xx7.fun^
 ||xxa.uji8979erd77.jp^
 ||xxad.cc^
 ||xxahmedxx.duckdns.org^
@@ -736043,6 +736267,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yagcntwmijjcs.online^
 ||yageben.com^
 ||yagjugaevqdek.space^
+||yagnobtoba.com^
 ||yagoo.co.uk^
 ||yagoo.it^
 ||yagoqv.smartbuyglasses.ca^
@@ -736382,6 +736607,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yaqurc.com^
 ||yarakkafa123.no-ip.biz^
 ||yarakkurek31.duckdns.org^
+||yarako4321.xyz^
 ||yaran.co^
 ||yarbitsshal.page.link^
 ||yarbthermos.com^
@@ -736461,7 +736687,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yasmin.1.p2l.info^
 ||yasmin.3.p2l.info^
 ||yasmin.4.p2l.info^
-||yasndikk.shop^
 ||yasno-sentry.brights.cloud^
 ||yaso.su^
 ||yasonbin.info^
@@ -736606,6 +736831,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yb6.me^
 ||yb6.me^$app=com.xxx.svideo
 ||yb67.com^
+||yb76x-whg-p59z-dqyy4-13-10-2026-aa.pages.dev^
 ||ybaazpg.com^
 ||ybaih.com^
 ||ybaijkluq.com^
@@ -737327,6 +737553,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yelpedcouture.com^
 ||yelpinglethy.com^
 ||yeltex7.com^
+||yelumalaruneven.com^
 ||yelvick.live^
 ||yelvihedgetrade.com^
 ||yelziv.com^
@@ -738420,6 +738647,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yixiu-abtest.alicdn.com^
 ||yixiu.site^
 ||yixiu.us^
+||yixndirjntcsy.site^
 ||yixuan5.com^
 ||yixui.com^
 ||yixvbp.merkal.com^
@@ -738709,6 +738937,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||ykxfoj.purchasingpower.com^
 ||ykxfrjzw.knickerbox.com^
 ||ykxfxkhmuomya.space^
+||ykxjcnftv.click^
 ||ykxmsm.buckle-down.com^
 ||ykxwn.com^
 ||ykyceauapfxbd.store^
@@ -739455,7 +739684,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yomob.com.cn^
 ||yomob.com^
 ||yomovies.baby^
-||yomovies.gay^
 ||yomovies.lat^
 ||yomovies.monster^
 ||yomovies.rest^
@@ -740084,6 +740312,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yourretailguides.online^
 ||yourrewardzone.com^
 ||yourrighttocompensation.com^
+||yours-promotion.com^
 ||yoursaferate.us^
 ||yoursaldamax.online^
 ||yoursdrive.com^
@@ -740489,6 +740718,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yqcmuxkd.com^
 ||yqcy988.com^
 ||yqdjggozddach.website^
+||yqdlgpbhomakw.online^
 ||yqdsat.fireage.pl^
 ||yqdtemmxurjn.in^
 ||yqeaelhqycxcp.website^
@@ -741180,6 +741410,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yuceyatsal.digital^
 ||yuchingjuly.goasrv.com^
 ||yuchmastmanestuary.cfd^
+||yucinai.com^
 ||yuckayjpadmkz.space^
 ||yuckelobongo.com^
 ||yuckeltonguer.com^
@@ -741616,6 +741847,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||yuyue008.cn^
 ||yuyueyang.cn^
 ||yuyuhakuso-amp.site^
+||yuyumu6433.xyz^
 ||yuyxslrprv.com^
 ||yuyyio.com^
 ||yuyykdjtkdpat.store^
@@ -744655,7 +744887,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zeborn.pw^
 ||zebpqonnhezmt.store^
 ||zebqari.site^
-||zebra-rabat.shop^
 ||zebra-whatsapp.com^
 ||zebra.derayasjpg.com^
 ||zebra.net.home24.fr^
@@ -745163,7 +745394,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zennexus.online^
 ||zennithwise.click^
 ||zennithwise.net^
-||zennlodeassets.space^
 ||zennoa.com^
 ||zenoblade.site^
 ||zenobot.site^
@@ -745244,7 +745474,6 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zentrix-app.pro^
 ||zentrixads.com^
 ||zentrixium.click^
-||zentrixresena.com^
 ||zentrixresena.pro^
 ||zentrixsave.net^
 ||zentrof.com^
@@ -746501,6 +746730,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zhwzsym.top^
 ||zhxdduzdibm.com^
 ||zhxdiirwhtico.com^
+||zhxnprrvebwdv.site^
 ||zhy333.com^
 ||zhybw88.com^
 ||zhybxqgrzvmby.website^
@@ -746648,6 +746878,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zigi.app^
 ||zigighol.xyz^
 ||zigjtcbzhrulm.site^
+||zigkkgikavmpwe.com^
 ||zigmotech.com^
 ||zigoh.com^
 ||zigpdx.ltbjeans.com^
@@ -746842,6 +747073,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zinselturat.net^
 ||zinseritatum.com^
 ||zinsmanager.de^
+||zinsmehr-morketse.com^
 ||zinsmehr-morketse.net^
 ||zinsmehrmorketse-ia.com^
 ||zinsorex-solution.com^
@@ -747519,6 +747751,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zlckgwtrtfafx.space^
 ||zlclerizmeifa.space^
 ||zlclgzs.cn^
+||zlctkqxswfikp.online^
 ||zlcukd.tekwind.co.jp^
 ||zlcvtjlzlpxfb.site^
 ||zlczjbqofufmw.site^
@@ -747658,6 +747891,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zluntek.shop^
 ||zlvdcc.mypulsera.de^
 ||zlviiaom.space^
+||zlviumnyhxmnn.website^
 ||zlvjh.glpgenie.com^
 ||zlvxiw.medicarelife.com^
 ||zlwfvuhznixcn.store^
@@ -748609,6 +748843,7 @@ zhidao.baidu.com##div.jump-top-box:last-child > a.jump-goto-star:last-child
 ||zorwrite.com^
 ||zorydxgguxvz.com^
 ||zorynex-ai.com^
+||zorypto-ai.com^
 ||zorza-wartanis.com^
 ||zorzainwestode.store^
 ||zorzalcaudalorio.net^
